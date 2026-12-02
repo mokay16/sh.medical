@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import dynamic from 'next/dynamic'
+import { OpenNow } from '@/components/OpenNow'
 import { useMemo, useState } from 'react'
 import { MAIN_PHONE } from '@/lib/phone'
 
@@ -146,6 +147,7 @@ export function OfficeFinder({ offices, cares, initialQuery = '', initialCare = 
               Ten offices, <em>close to home.</em>
             </h1>
             <p className="lede">From Sonoma to Mountain View. Every office is open Monday to Friday, 8am to 5pm.</p>
+            <OpenNow className="open-now--lg" />
             <form
               className="stack"
               style={{ gap: 10 }}

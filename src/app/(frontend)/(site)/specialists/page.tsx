@@ -156,7 +156,10 @@ export default async function Specialists({ searchParams }: Props) {
               <p style={{ margin: 0, color: 'var(--on-dark)' }}>Tell us what’s going on and our care team will match you with the right specialist and the office nearest you.</p>
             </div>
             <div className="btn-row">
-              <Link className="btn btn--light" href="/book?care=not-sure">
+              <Link className="btn btn--light" href="/find-care">
+                Find the right care
+              </Link>
+              <Link className="btn btn--outline" href="/book?care=not-sure" style={{ color: 'var(--linen)', boxShadow: 'inset 0 0 0 1.5px var(--linen)' }}>
                 Get matched
               </Link>
               <a className="btn btn--outline" href={tel(MAIN_PHONE)} style={{ color: 'var(--linen)', boxShadow: 'inset 0 0 0 1.5px var(--linen)' }}>

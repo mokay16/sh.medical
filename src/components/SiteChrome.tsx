@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { OpenNow } from './OpenNow'
 import Link from 'next/link'
 import { NavLinks } from './NavLinks'
 import { StickyHeader } from './StickyHeader'
@@ -61,6 +62,7 @@ export function SiteHeader() {
               {MAIN_PHONE}
             </a>
             <span className="utility-hours">Mon–Fri 8am–5pm</span>
+            <OpenNow className="utility-open" />
             <span className="utility-divider" aria-hidden="true" />
             <SocialLinks className="utility-social" />
           </div>
@@ -133,6 +135,8 @@ export async function SiteFooter() {
             <div className="footer-col">
               <p className="eyebrow">Patients</p>
               <Link href="/book">Book an appointment</Link>
+              <Link href="/find-care">Find the right care</Link>
+              <Link href="/faq">FAQs</Link>
               <a href={MYCHART_URL}>MyChart</a>
               <Link href="/patients#insurance">Insurance</Link>
               <Link href="/patients#records">Medical records</Link>

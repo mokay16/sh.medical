@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { getDepartments, getOffices, getSpecialists, sitePages } from '@/lib/content'
 import { SiteSearch, type SearchItem } from './SiteSearch'
+import { faqId } from '../faq/faq-id'
 
 export const metadata: Metadata = {
   title: 'Search',
@@ -24,7 +25,7 @@ export default async function Search({ searchParams }: { searchParams: Promise<{
       for (const g of c.groups || []) for (const it of g.items || []) items.push({ type: 'Condition', title: it.title, text: it.body || '', href: href('conditions'), where: d.name })
     for (const it of d.treatments?.items || [])
       items.push({ type: d.treatments?.navLabel || 'Treatment', title: it.title, text: it.description, href: pages.some((p) => p.key === 'treatments') ? href('treatments') : `${href('conditions')}#treatment`, where: d.name })
-    for (const q of d.faq || []) items.push({ type: 'Question', title: q.question, text: q.answer, href: href('patients'), where: d.name })
+    for (const q of d.faq || []) items.push({ type: 'Question', title: q.question, text: q.answer, href: `/faq#${faqId(d.slug, q.question)}`, where: d.name })
   }
   for (const s of specialists) items.push({ type: 'Specialist', title: s.name, text: [s.role, s.title].filter(Boolean).join(' · '), href: `/specialists/${s.slug}` })
   for (const o of offices) items.push({ type: 'Office', title: o.name, text: `${o.street}, ${o.city}`, href: '/locations' })

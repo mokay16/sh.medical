@@ -4,7 +4,8 @@ import Link from 'next/link'
 import { Checks, CtaBand } from '@/components/sections'
 import { InsuranceExplorer } from '@/components/InsuranceNetwork'
 import { Icon } from '@/components/ui'
-import { MAIN_PHONE, MYCHART_URL, getDepartment, tel } from '@/lib/content'
+import { VisitPlanner } from '@/components/VisitPlanner'
+import { MAIN_PHONE, MYCHART_URL, getDepartment, getOffices, tel } from '@/lib/content'
 
 export const metadata: Metadata = { title: 'Patients', description: 'For SH Medical patients: MyChart, insurance, medical records, forms and what to bring to your visit.' }
 
@@ -39,7 +40,7 @@ function Photo({ src, alt, width, height, position }: { src: string; alt: string
 
 export default async function Patients() {
   // Insurance details come from the ENT department, whose billing page lists the plans for the group.
-  const ent = await getDepartment('ent')
+  const [ent, offices] = await Promise.all([getDepartment('ent'), getOffices()])
   const plans = (ent?.feature?.bullets || []).map((b) => b.text)
 
   return (
@@ -52,6 +53,9 @@ export default async function Patients() {
           <nav aria-label="On this page" className="chips">
             {[
               ['#new', 'New patients'],
+              ['#plan', 'Plan your visit'],
+              ['/find-care', 'Find the right care'],
+              ['/faq', 'FAQs'],
               ['#insurance', 'Insurance'],
               ['#records', 'Forms & records'],
               ['#video', 'Video visits'],
@@ -83,6 +87,24 @@ export default async function Patients() {
             </h3>
             <Checks items={BRING} />
           </aside>
+        </div>
+        <div id="plan" className="wrap planner-wrap">
+          <div className="stack" style={{ gap: 10 }}>
+            <p className="eyebrow" style={{ margin: 0 }}>
+              Already booked?
+            </p>
+            <h3 className="h3" style={{ fontSize: 'clamp(26px, 2.4vw, 32px)', margin: 0 }}>
+              Plan your visit
+            </h3>
+            <p className="muted" style={{ margin: 0 }}>
+              Add your appointment to your calendar with the address, phone and what to bring, get directions, or print a checklist.
+            </p>
+          </div>
+          <VisitPlanner
+            offices={offices.map((o) => ({ slug: o.slug, name: o.name, street: o.street, city: o.city, phone: o.phone ?? null }))}
+            bring={BRING}
+            mainPhone={MAIN_PHONE}
+          />
         </div>
       </section>
 
