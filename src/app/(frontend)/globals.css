@@ -1049,6 +1049,7 @@ a.card:hover {
 }
 .feature > img {
   width: min(520px, 42%);
+  height: auto;
   aspect-ratio: 520 / 440;
   object-fit: cover;
   border-radius: 28px;
@@ -1119,6 +1120,7 @@ a.card:hover {
   }
   .feature > img {
     width: 100%;
+    aspect-ratio: 4 / 3;
   }
   .checks--2 {
     grid-template-columns: 1fr;
@@ -4884,7 +4886,7 @@ html.motion .reveal.is-in {
 .program-img {
   position: relative;
   aspect-ratio: 16 / 9;
-  margin: 0 calc(-1 * var(--card-pad, 28px)) 22px;
+  margin: 0 -36px 22px;
   background: var(--mist);
 }
 .program-img img {
