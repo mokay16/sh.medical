@@ -35,10 +35,18 @@ export function FaqHub({ faqs, departments }: { faqs: Faq[]; departments: { slug
   const [dept, setDept] = useState('all')
   const [open, setOpen] = useState<string | null>(null)
 
-  // /faq#<id> opens that answer
+  // /faq#<id> opens that answer, on arrival and whenever the link target changes
   useEffect(() => {
-    const id = decodeURIComponent(window.location.hash.slice(1))
-    if (id && faqs.some((f) => f.id === id)) setOpen(id) // eslint-disable-line react-hooks/set-state-in-effect -- read once from the URL
+    const read = () => {
+      const id = decodeURIComponent(window.location.hash.slice(1))
+      if (!id || !faqs.some((f) => f.id === id)) return
+      setOpen(id)
+      setDept('all')
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: 'start' }))
+    }
+    read()
+    window.addEventListener('hashchange', read)
+    return () => window.removeEventListener('hashchange', read)
   }, [faqs])
 
   const words = norm(q).split(/\s+/).filter((w) => w.length > 1)

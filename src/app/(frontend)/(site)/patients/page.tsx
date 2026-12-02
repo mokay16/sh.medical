@@ -88,7 +88,8 @@ export default async function Patients() {
             <Checks items={BRING} />
           </aside>
         </div>
-        <div id="plan" className="wrap planner-wrap">
+        <div id="plan" className="wrap">
+          <div className="planner-wrap">
           <div className="stack" style={{ gap: 10 }}>
             <p className="eyebrow" style={{ margin: 0 }}>
               Already booked?
@@ -105,6 +106,7 @@ export default async function Patients() {
             bring={BRING}
             mainPhone={MAIN_PHONE}
           />
+          </div>
         </div>
       </section>
 
