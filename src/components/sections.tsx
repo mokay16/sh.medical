@@ -291,9 +291,21 @@ const anchor = (title: string) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '')
 
+// Write-ups whose name differs from their condition card (the card holds the photo)
+const SAME_CONDITION: Record<string, string> = {
+  vocalfoldmotionimpairment: 'vocalfoldparalysisandparesis',
+  spasmodicdysphonia: 'spasmodicdysphoniaandvocaltremor',
+  vocalfoldatrophyagingvoice: 'agingvoice',
+  oropharyngealdysphagia: 'swallowingdifficultydysphagia',
+}
+const titleKey = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, '')
+
 /** Image cards (e.g. Voice & Swallowing, Airway) that jump to full write-ups further down the page. */
 function ConditionCategories({ d }: D) {
   const cats = d.conditions?.categories || []
+  // each write-up shows the photo from its condition card
+  const photos = new Map((d.conditions?.items || []).filter((it) => media(it.image)?.url).map((it) => [titleKey(it.title), it]))
+  const photoFor = (title: string) => photos.get(titleKey(title)) || photos.get(SAME_CONDITION[titleKey(title)] || '')
   return (
     <>
       <section className="section" style={{ paddingTop: 72, paddingBottom: 24 }}>
@@ -318,14 +330,22 @@ function ConditionCategories({ d }: D) {
               <div key={g.id} className="cat-group">
                 {g.heading ? <h3 className="cat-group-title">{g.heading}</h3> : null}
                 <div className="cat-items">
-                  {(g.items || []).map((it) => (
-                    <article key={it.id} className="cat-item">
-                      <h4 className="h3">{it.title}</h4>
-                      {it.body.split(/\n\s*\n/).map((para, i) => (
-                        <p key={i}>{para}</p>
-                      ))}
-                    </article>
-                  ))}
+                  {(g.items || []).map((it) => {
+                    const photo = photoFor(it.title)
+                    return (
+                      <article key={it.id} className={`cat-item${photo ? ' has-photo' : ''}`}>
+                        {photo ? (
+                          <div className="cat-item-img">
+                            <Img media={media(photo.image)} sizes="(max-width: 860px) 100vw, 600px" position={photo.imagePosition} />
+                          </div>
+                        ) : null}
+                        <h4 className="h3">{it.title}</h4>
+                        {it.body.split(/\n\s*\n/).map((para, i) => (
+                          <p key={i}>{para}</p>
+                        ))}
+                      </article>
+                    )
+                  })}
                 </div>
               </div>
             ))}

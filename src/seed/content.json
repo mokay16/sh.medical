@@ -291,46 +291,79 @@
     "items": [
      [
       "Balloon sinuplasty",
-      "A small balloon gently widens blocked sinus openings, often without removing tissue or bone. Many people return to normal activities within 24 hours."
+      "A small balloon gently widens blocked sinus openings, often without removing tissue or bone. Many people return to normal activities within 24 hours.",
+      "ent-tx-balloon",
+      "center 35%",
+      "Man Receiving Nasal Examination in a Medical Office"
      ],
      [
       "In-office sinus CT (MiniCAT)",
-      "An upright scanner made for sinuses and ears. Your doctor reviews the images with you in minutes, at 10 to 50 times less radiation than a standard head CT."
+      "An upright scanner made for sinuses and ears. Your doctor reviews the images with you in minutes, at 10 to 50 times less radiation than a standard head CT.",
+      "ent-tx-ct",
+      "center 35%",
+      "Medical Professional Talking to Patient Before CT Scan"
      ],
      [
       "ClariFix cryotherapy",
-      "Cold therapy for chronic runny nose and congestion, 30–45 seconds per side. Most people improve within 2–6 weeks, with relief lasting up to two years."
+      "Cold therapy for chronic runny nose and congestion, 30–45 seconds per side. Most people improve within 2–6 weeks, with relief lasting up to two years.",
+      "ent-tx-clarifix",
+      "center 35%",
+      "Woman Holding Tissue to Nose on Couch"
      ],
      [
       "LATERA implant",
-      "An absorbable implant that supports the side of the nose when weak cartilage collapses. 86% of patients reported better breathing."
+      "An absorbable implant that supports the side of the nose when weak cartilage collapses. 86% of patients reported better breathing.",
+      "ent-tx-latera",
+      "center 35%",
+      "Woman Enjoying Fresh Air in Green Urban Park"
      ],
      [
       "PROPEL sinus implants",
-      "Placed during sinus surgery to keep openings clear and deliver anti-inflammatory medicine directly to the sinuses."
+      "Placed during sinus surgery to keep openings clear and deliver anti-inflammatory medicine directly to the sinuses.",
+      "ent-tx-propel",
+      "center 25%",
+      "Mature Woman Experiencing Headache Pain At Home"
      ],
      [
       "Tula ear tubes",
-      "Ear tubes placed in the office without general anesthesia, for children from six months and adults. The visit takes 30–45 minutes."
+      "Ear tubes placed in the office without general anesthesia, for children from six months and adults. The visit takes 30–45 minutes.",
+      "ent-tx-tula",
+      "center 35%",
+      "Female Pediatrician Examining Young Girl Ear With Otoscope In Clinic"
      ],
      [
       "Inspire therapy",
-      "A mask-free implant for moderate to severe obstructive sleep apnea, for adults who have struggled with CPAP. A remote turns it on at bedtime."
+      "A mask-free implant for moderate to severe obstructive sleep apnea, for adults who have struggled with CPAP. A remote turns it on at bedtime.",
+      "ent-tx-inspire",
+      "center 35%",
+      "Man Sleeping Peacefully in Bed Under White Sheets"
      ],
      [
       "BAHA bone-anchored hearing",
-      "A titanium implant behind the ear sends sound through bone to the inner ear, for conductive or mixed loss and single-sided deafness."
+      "A titanium implant behind the ear sends sound through bone to the inner ear, for conductive or mixed loss and single-sided deafness.",
+      "ent-tx-baha",
+      "center 35%",
+      "Hearing Aid Fitting with Adult and Doctor"
      ],
      [
       "Videostroboscopy",
-      "Slow-motion video of your vocal cords as you speak, to diagnose hoarseness and other voice problems."
+      "Slow-motion video of your vocal cords as you speak, to diagnose hoarseness and other voice problems.",
+      "ent-tx-strobe",
+      "center 35%",
+      "Man Receiving Medical Exam with Endoscope in Hospital"
      ],
      [
       "Septoplasty",
-      "Straightens the wall between the nostrils through small incisions inside the nose, with no visible scar. Most people go home the same day."
+      "Straightens the wall between the nostrils through small incisions inside the nose, with no visible scar. Most people go home the same day.",
+      "ent-tx-septo",
+      "center 35%",
+      "Focused Surgeon Working in Hospital Operating Room"
      ]
     ],
-    "navLabel": "Procedures"
+    "navLabel": "Procedures",
+    "image": "ent-tx-banner",
+    "imageAlt": "Doctor Examines Woman Throat in Modern Clinic",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Insurance",
@@ -569,42 +602,72 @@
     "items": [
      [
       "Hearing loss",
-      "Signs include people seeming to mumble, trouble following group conversations or phone calls, and others remarking on your TV volume."
+      "Signs include people seeming to mumble, trouble following group conversations or phone calls, and others remarking on your TV volume.",
+      "aud-c-loss",
+      "center 30%",
+      "Senior Man Cupping Hand to Ear, Listening"
      ],
      [
       "Types of hearing loss",
-      "Conductive (outer or middle ear), sensorineural (inner ear) or mixed, in one ear or both. The type and cause shape your plan."
+      "Conductive (outer or middle ear), sensorineural (inner ear) or mixed, in one ear or both. The type and cause shape your plan.",
+      "aud-c-types",
+      "center 35%",
+      "Doctor Explains Ear Anatomy to Patient Indoors"
      ],
      [
       "Age-related hearing loss",
-      "Presbycusis affects about a third of adults over 65 and nearly half by 75. It usually comes on gradually, starting with high pitches."
+      "Presbycusis affects about a third of adults over 65 and nearly half by 75. It usually comes on gradually, starting with high pitches.",
+      "aud-c-age",
+      "center 35%",
+      "Smiling Senior Woman with Hearing Aid"
      ],
      [
       "Noise-induced hearing loss",
-      "The most common type in younger people. Sounds above 85 decibels can permanently damage the inner ear, but it’s usually preventable."
+      "The most common type in younger people. Sounds above 85 decibels can permanently damage the inner ear, but it’s usually preventable.",
+      "aud-c-noise",
+      "center 35%",
+      "Construction Worker Wearing Ear Protection Working on Machinery"
      ],
      [
       "Tinnitus",
-      "Ringing, buzzing or pulsing in one or both ears. We help you manage it with hearing aids, sound therapy, counseling and retraining therapy."
+      "Ringing, buzzing or pulsing in one or both ears. We help you manage it with hearing aids, sound therapy, counseling and retraining therapy.",
+      "aud-c-tinnitus",
+      "center 35%",
+      "Man Covering Ears with Hands in Frustration"
      ],
      [
       "Balance disorders",
-      "Dizziness, vertigo and unsteadiness, diagnosed with vestibular testing and treated with our balance and physical therapy team."
+      "Dizziness, vertigo and unsteadiness, diagnosed with vestibular testing and treated with our balance and physical therapy team.",
+      "aud-c-balance",
+      "center 35%",
+      "Woman with Headache Standing on Stairs Outdoors"
      ],
      [
       "Auditory processing disorders",
-      "When the brain struggles to process sound and to tell speech apart from other noise."
+      "When the brain struggles to process sound and to tell speech apart from other noise.",
+      "aud-c-apd",
+      "center 35%",
+      "Young Girl Studies with Teacher in Classroom"
      ],
      [
       "Custom earmolds",
-      "Made from impressions of your ears for hearing protection and in-ear monitors: for musicians, swimmers, hunters and more."
+      "Made from impressions of your ears for hearing protection and in-ear monitors: for musicians, swimmers, hunters and more.",
+      "aud-c-earmolds",
+      "center 30%",
+      "Fitting a Hearing Aid Device for Older Woman"
      ],
      [
       "Assistive listening devices",
-      "Portable amplifiers, on their own or with hearing aids and cochlear implants, that lift speech out of background noise."
+      "Portable amplifiers, on their own or with hearing aids and cochlear implants, that lift speech out of background noise.",
+      "aud-c-assistive",
+      "center 30%",
+      "Senior Woman Adjusting Hearing Aid While Using Phone"
      ]
     ],
-    "navLabel": "Conditions"
+    "navLabel": "Conditions",
+    "image": "aud-c-banner",
+    "imageAlt": "Happy Older Couple Laughing Together on Yellow Couch",
+    "imagePosition": "center 35%"
    },
    "treatments": {
     "tab": "Hearing tests",
@@ -614,38 +677,65 @@
     "items": [
      [
       "Pure-tone testing",
-      "Through headphones in a sound-proof room, you signal when you hear tones of different pitch and volume. Results are charted on an audiogram."
+      "Through headphones in a sound-proof room, you signal when you hear tones of different pitch and volume. Results are charted on an audiogram.",
+      "aud-tx-puretone",
+      "center 35%",
+      "Hearing Exam: Man Being Tested By Audiologist"
      ],
      [
       "Bone conduction testing",
-      "A small vibrator behind the ear sends sound straight to the inner ear, to tell conductive from sensorineural hearing loss."
+      "A small vibrator behind the ear sends sound straight to the inner ear, to tell conductive from sensorineural hearing loss.",
+      "aud-tx-bone",
+      "center 35%",
+      "Woman During Hearing Test in Quiet Room"
      ],
      [
       "Speech testing",
-      "Finds the faintest speech you can understand half the time, and how well you separate speech from background noise."
+      "Finds the faintest speech you can understand half the time, and how well you separate speech from background noise.",
+      "aud-tx-speech",
+      "center 35%",
+      "Senior Woman Enjoying Music with Headphones"
      ],
      [
       "Tympanometry",
-      "Measures how your eardrum moves, to detect fluid, wax buildup, perforations and tumors in the middle ear."
+      "Measures how your eardrum moves, to detect fluid, wax buildup, perforations and tumors in the middle ear.",
+      "aud-tx-tymp",
+      "center 25%",
+      "Senior Man Having an Ear Examination at Clinic"
      ],
      [
       "Acoustic reflex testing",
-      "Measures involuntary muscle contractions in the middle ear to pinpoint where a hearing problem sits."
+      "Measures involuntary muscle contractions in the middle ear to pinpoint where a hearing problem sits.",
+      "aud-tx-reflex",
+      "center 35%",
+      "Female Doctor Checking Man's Ear in Clinic"
      ],
      [
       "Auditory brainstem response",
-      "Records brainwave activity in response to sound. Also used to screen newborns."
+      "Records brainwave activity in response to sound. Also used to screen newborns.",
+      "aud-tx-abr",
+      "center 35%",
+      "Infant Having Hearing Test in Hospital Room"
      ],
      [
       "Otoacoustic emissions",
-      "A tiny probe checks how the hair cells of the inner ear respond, looking for blockage, fluid or damage."
+      "A tiny probe checks how the hair cells of the inner ear respond, looking for blockage, fluid or damage.",
+      "aud-tx-oae",
+      "center 35%",
+      "Young Girl with Hearing Protection in Clinic"
      ],
      [
       "Online hearing test",
-      "A quick, free first step you can take at home before booking a full evaluation."
+      "A quick, free first step you can take at home before booking a full evaluation.",
+      "aud-tx-online",
+      "center 35%",
+      "Young Woman Adjusting Headphones While Working On Laptop At Home"
      ]
     ],
-    "navLabel": "Hearing tests"
+    "navLabel": "Hearing tests",
+    "image": "aud-tx-banner",
+    "imageAlt": "Woman Getting Hearing Aid Fitted By Audiologist",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Hearing aids",
@@ -891,54 +981,93 @@
     "items": [
      [
       "Environmental allergies",
-      "Hay fever, allergic rhinitis and allergic conjunctivitis from pollen, dust mites, pets and mold, with testing and immunotherapy."
+      "Hay fever, allergic rhinitis and allergic conjunctivitis from pollen, dust mites, pets and mold, with testing and immunotherapy.",
+      "al-c-env",
+      "center 35%",
+      "Young Woman With Seasonal Allergies Sneezing Into Tissue Outdoors"
      ],
      [
       "Asthma",
-      "From mild intermittent to severe persistent. In-office spirometry, inhalers, nebulizers, tablets and biologic injections."
+      "From mild intermittent to severe persistent. In-office spirometry, inhalers, nebulizers, tablets and biologic injections.",
+      "al-c-asthma",
+      "center 35%",
+      "Woman Using Inhaler in Verdant Park"
      ],
      [
       "Food allergies",
-      "History, skin or blood tests and supervised oral challenges. We help you spot cross-reactive foods and expand your diet when possible."
+      "History, skin or blood tests and supervised oral challenges. We help you spot cross-reactive foods and expand your diet when possible.",
+      "al-c-food",
+      "center 35%",
+      "Hand Rejects Bowl of Peanuts Due to Allergy"
      ],
      [
       "Eczema (atopic dermatitis)",
-      "Bathing routines, topical medicines, trigger avoidance and, for moderate to severe eczema from age 6, Dupixent."
+      "Bathing routines, topical medicines, trigger avoidance and, for moderate to severe eczema from age 6, Dupixent.",
+      "al-c-eczema",
+      "center 35%",
+      "Man applying skin cream to arm, close up"
      ],
      [
       "Hives (urticaria)",
-      "Red, itchy welts that can disrupt sleep, school and work. Chronic hives often have no outside cause, and we help you control them."
+      "Red, itchy welts that can disrupt sleep, school and work. Chronic hives often have no outside cause, and we help you control them.",
+      "al-c-hives",
+      "center 35%",
+      "A Young Woman Scratching a Red Skin Rash on Her Arm"
      ],
      [
       "Anaphylaxis",
-      "The most severe allergic reaction. We identify the cause so you can avoid future reactions, and make a plan with you."
+      "The most severe allergic reaction. We identify the cause so you can avoid future reactions, and make a plan with you.",
+      "al-c-anaph",
+      "center 35%",
+      "Hand Holding an Injection Pen Against Gray Background"
      ],
      [
       "Medication allergies",
-      "Standardized testing, including penicillin, with an oral challenge when needed to find out whether you’re truly allergic."
+      "Standardized testing, including penicillin, with an oral challenge when needed to find out whether you’re truly allergic.",
+      "al-c-meds",
+      "center 35%",
+      "Medical Professional Explains Medication to Patient"
      ],
      [
       "Insect sting allergies",
-      "Testing, an avoidance plan and venom immunotherapy, so you can still enjoy the outdoors."
+      "Testing, an avoidance plan and venom immunotherapy, so you can still enjoy the outdoors.",
+      "al-c-sting",
+      "center 35%",
+      "Striking Close-up of a Yellowjacket in Natural Light"
      ],
      [
       "Immunodeficiency",
-      "Recurrent infections can be a sign of one of over 300 primary immunodeficiencies. Treatment can include immunoglobulin replacement."
+      "Recurrent infections can be a sign of one of over 300 primary immunodeficiencies. Treatment can include immunoglobulin replacement.",
+      "al-c-immuno",
+      "center 35%",
+      "Researcher Examining Blood Sample in Laboratory"
      ],
      [
       "Angioedema",
-      "Swelling of the lips, eyes, throat or gut, often triggered by allergens, medicines or foods. We find the cause and lower the risk of it returning."
+      "Swelling of the lips, eyes, throat or gut, often triggered by allergens, medicines or foods. We find the cause and lower the risk of it returning.",
+      "al-c-angio",
+      "center 35%",
+      "Woman Doctor Examining Patient in Home Setting"
      ],
      [
       "Eosinophilic esophagitis",
-      "Inflammation of the esophagus linked to food and environmental allergies, managed with your gastroenterologist."
+      "Inflammation of the esophagus linked to food and environmental allergies, managed with your gastroenterologist.",
+      "al-c-eoe",
+      "center 35%",
+      "Woman Experiencing Throat Pain at Home on Couch"
      ],
      [
       "Sinusitis and nasal polyps",
-      "Chronic sinus symptoms and polyps, treated with nasal or oral medicines, biologics and our ENT team."
+      "Chronic sinus symptoms and polyps, treated with nasal or oral medicines, biologics and our ENT team.",
+      "al-c-sinus",
+      "center 35%",
+      "Adult Man Wipes His Runny Nose with Tissue"
      ]
     ],
-    "navLabel": "Conditions"
+    "navLabel": "Conditions",
+    "image": "al-c-banner",
+    "imageAlt": "Family having picnic",
+    "imagePosition": "center 35%"
    },
    "treatments": {
     "tab": "Treatments",
@@ -948,38 +1077,65 @@
     "items": [
      [
       "Allergy shots (subcutaneous immunotherapy)",
-      "Regular injections that gradually train your immune system to tolerate your triggers, given at our five shot clinics."
+      "Regular injections that gradually train your immune system to tolerate your triggers, given at our five shot clinics.",
+      "al-tx-shots",
+      "center 35%",
+      "Woman Receives Injection from Healthcare Professional in Hospital"
      ],
      [
       "Allergy tablets and drops",
-      "Sublingual immunotherapy you take at home, under the tongue."
+      "Sublingual immunotherapy you take at home, under the tongue.",
+      "al-tx-slit",
+      "center 35%",
+      "Woman Holding Pill with Glass of Water Indoors"
      ],
      [
       "Venom immunotherapy",
-      "Protection for people with serious reactions to insect stings."
+      "Protection for people with serious reactions to insect stings.",
+      "al-tx-venom",
+      "center 35%",
+      "Honeybee on Flower Collecting Pollen Close Up"
      ],
      [
       "Biologic medicines",
-      "Injections such as Xolair and Dupixent for severe asthma, nasal polyps, chronic hives and eczema when other treatments haven’t worked."
+      "Injections such as Xolair and Dupixent for severe asthma, nasal polyps, chronic hives and eczema when other treatments haven’t worked.",
+      "al-tx-biologic",
+      "center 35%",
+      "Person Administering Subcutaneous Injection with Insulin Pen at Home"
      ],
      [
       "Inhalers and nebulizers",
-      "Reliever inhalers for symptoms, daily preventer inhalers to calm the airways, and nebulizers when inhalers are hard to use."
+      "Reliever inhalers for symptoms, daily preventer inhalers to calm the airways, and nebulizers when inhalers are hard to use.",
+      "al-tx-inhalers",
+      "center 35%",
+      "Boy Using Inhaler With Spacer for Breathing Treatment"
      ],
      [
       "Asthma tablets",
-      "Leukotriene receptor antagonists, theophylline and, as a last resort, steroid tablets."
+      "Leukotriene receptor antagonists, theophylline and, as a last resort, steroid tablets.",
+      "al-tx-tablets",
+      "center 35%",
+      "Pharmacist Dispensing Medication to Patient in Pharmacy"
      ],
      [
       "Immunoglobulin replacement",
-      "Intravenous or subcutaneous treatment for some immunodeficiencies."
+      "Intravenous or subcutaneous treatment for some immunodeficiencies.",
+      "al-tx-ig",
+      "center 35%",
+      "Young Woman Using Smartphone While Receiving IV Drip Treatment"
      ],
      [
       "Avoidance and diet plans",
-      "Practical steps to avoid triggers at home, and help reintroducing foods when it’s safe."
+      "Practical steps to avoid triggers at home, and help reintroducing foods when it’s safe.",
+      "al-tx-diet",
+      "center 35%",
+      "Woman Comparing Labels Shopping in Grocery Store"
      ]
     ],
-    "navLabel": "Treatments"
+    "navLabel": "Treatments",
+    "image": "al-tx-banner",
+    "imageAlt": "Allergy Testing on Arm in Doctor's Office",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Shot clinic",
@@ -1203,30 +1359,51 @@
     "items": [
      [
       "Obstructive sleep apnea",
-      "The most common type, when soft tissue blocks the upper airway during sleep. Untreated, it strains the heart and blood pressure."
+      "The most common type, when soft tissue blocks the upper airway during sleep. Untreated, it strains the heart and blood pressure.",
+      "sl-c-osa",
+      "center 35%",
+      "Annoyed Woman Next To Snoring Man in Bed"
      ],
      [
       "Snoring",
-      "About 45% of adults snore sometimes and 25% regularly. It’s caused by tissues vibrating as you breathe, and can be a sign of sleep apnea."
+      "About 45% of adults snore sometimes and 25% regularly. It’s caused by tissues vibrating as you breathe, and can be a sign of sleep apnea.",
+      "sl-c-snoring",
+      "center 35%",
+      "Annoyed Man in Bed with Snoring Partner"
      ],
      [
       "Central and complex sleep apnea",
-      "When the brain doesn’t send the right signals to breathe, alone or combined with obstruction."
+      "When the brain doesn’t send the right signals to breathe, alone or combined with obstruction.",
+      "sl-c-central",
+      "center 35%",
+      "Close-up of Medical ECG Electrodes on a Man's Chest"
      ],
      [
       "Nasal obstruction",
-      "A deviated septum, enlarged turbinates or collapsing nasal valves that make breathing at night harder."
+      "A deviated septum, enlarged turbinates or collapsing nasal valves that make breathing at night harder.",
+      "sl-c-nasal",
+      "center 35%",
+      "Man Using Nasal Spray While at Home"
      ],
      [
       "Enlarged tonsils and adenoids",
-      "A common cause of snoring and apnea, especially in children."
+      "A common cause of snoring and apnea, especially in children.",
+      "sl-c-tonsils",
+      "center 35%",
+      "Boy Getting His Throat Examined at Doctor's Office"
      ],
      [
       "CPAP intolerance",
-      "If a mask hasn’t worked for you, there are other options, including oral appliances and Inspire therapy."
+      "If a mask hasn’t worked for you, there are other options, including oral appliances and Inspire therapy.",
+      "sl-c-intolerance",
+      "center 35%",
+      "Man Adjusting CPAP Mask While Woman Watches Him in Bed"
      ]
     ],
-    "navLabel": "Conditions"
+    "navLabel": "Conditions",
+    "image": "sl-c-banner",
+    "imageAlt": "Woman Stretching Her Arms After Waking Up in a Bright Bedroom",
+    "imagePosition": "center 35%"
    },
    "treatments": {
     "tab": "Treatments",
@@ -1236,38 +1413,65 @@
     "items": [
      [
       "CPAP, AutoPAP and BiPAP",
-      "The gold standard for sleep apnea: a nightly machine that keeps your airway open for uninterrupted, restorative sleep."
+      "The gold standard for sleep apnea: a nightly machine that keeps your airway open for uninterrupted, restorative sleep.",
+      "sl-tx-cpap",
+      "center 35%",
+      "Man Sleeping Comfortably with CPAP Mask in Bedroom"
      ],
      [
       "Oral appliance therapy",
-      "A custom mouthpiece made by a dentist that holds your jaw forward. Effective for mild to moderate sleep apnea."
+      "A custom mouthpiece made by a dentist that holds your jaw forward. Effective for mild to moderate sleep apnea.",
+      "sl-tx-oral",
+      "center 35%",
+      "Woman taking aligners box from dentist"
      ],
      [
       "Weight loss and lifestyle coaching",
-      "Losing 10% of body weight can lower your apnea-hypopnea index by as much as 46%."
+      "Losing 10% of body weight can lower your apnea-hypopnea index by as much as 46%.",
+      "sl-tx-lifestyle",
+      "center 35%",
+      "Young black man jogging in a Brooklyn park, close up"
      ],
      [
       "Nasal procedures",
-      "Turbinate reduction, nasal valve repair, septoplasty, sinus surgery and functional rhinoplasty, some in the office."
+      "Turbinate reduction, nasal valve repair, septoplasty, sinus surgery and functional rhinoplasty, some in the office.",
+      "sl-tx-nasal",
+      "center 35%",
+      "Gloved Hand Examining a Young Woman's Nose in Profile"
      ],
      [
       "Throat procedures",
-      "Tonsillectomy, adenoidectomy, uvulectomy and UPPP to reduce crowding at the back of the throat."
+      "Tonsillectomy, adenoidectomy, uvulectomy and UPPP to reduce crowding at the back of the throat.",
+      "sl-tx-throat",
+      "center 35%",
+      "Doctor Examining a Man's Throat with a Tongue Depressor"
      ],
      [
       "Tongue reduction",
-      "A minimally invasive in-office radiofrequency treatment that firms the base of the tongue."
+      "A minimally invasive in-office radiofrequency treatment that firms the base of the tongue.",
+      "sl-tx-tongue",
+      "center 35%",
+      "Medical Team Preparing in Operating Room for Surgery"
      ],
      [
       "Inspire therapy",
-      "An implant that stimulates the nerve controlling the tongue while you sleep, for moderate to severe sleep apnea when CPAP hasn’t worked."
+      "An implant that stimulates the nerve controlling the tongue while you sleep, for moderate to severe sleep apnea when CPAP hasn’t worked.",
+      "sl-tx-inspire",
+      "center 35%",
+      "Serene Couple Sleeping Peacefully in White Bed"
      ],
      [
       "Maxillomandibular advancement",
-      "Surgery that moves the upper and lower jaw forward to open the whole airway."
+      "Surgery that moves the upper and lower jaw forward to open the whole airway.",
+      "sl-tx-mma",
+      "center 35%",
+      "Dentist Examining a Panoramic Dental X-Ray"
      ]
     ],
-    "navLabel": "Treatments"
+    "navLabel": "Treatments",
+    "image": "sl-tx-banner",
+    "imageAlt": "Woman Sleeping with CPAP Machine in Bed",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Home sleep test",
@@ -1464,51 +1668,94 @@
     "items": [
      [
       "Benign vocal fold lesions",
-      "Nodules, polyps, cysts, ulcers, granulomas and Reinke’s edema. Most nodules respond to voice therapy; fewer than 5% need surgery."
+      "Nodules, polyps, cysts, ulcers, granulomas and Reinke’s edema. Most nodules respond to voice therapy; fewer than 5% need surgery.",
+      "vo-c-lesions",
+      "center 25%",
+      "Woman Singing into Microphone in Professional Recording Studio"
      ],
      [
       "Early laryngeal cancer",
-      "Endoscopic surgery and radiation offer equally excellent results; we decide together after a long discussion."
+      "Endoscopic surgery and radiation offer equally excellent results; we decide together after a long discussion.",
+      "vo-c-cancer",
+      "center 35%",
+      "Male Doctor Comforting Senior Woman During a Home Medical Visit"
      ],
      [
       "Laryngopharyngeal reflux",
-      "Stomach contents irritating the throat: sore throat, hoarseness, throat clearing or a lump feeling."
+      "Stomach contents irritating the throat: sore throat, hoarseness, throat clearing or a lump feeling.",
+      "vo-c-lpr",
+      "center 35%",
+      "Man Poses with Hand on Chest Wearing Apron"
      ],
      [
       "Muscle tension dysphonia",
-      "Neck and throat muscles used inefficiently while speaking, causing voice changes, clearing or discomfort."
+      "Neck and throat muscles used inefficiently while speaking, causing voice changes, clearing or discomfort.",
+      "vo-c-mtd",
+      "center 35%",
+      "Teacher Using Tablet While Students Work in Classroom"
      ],
      [
       "Vocal fold paralysis and paresis",
-      "Full or partial loss of vocal fold movement, treated with awake office procedures, surgery or therapy."
+      "Full or partial loss of vocal fold movement, treated with awake office procedures, surgery or therapy.",
+      "vo-c-paralysis",
+      "center 35%",
+      "Woman With Sore Throat Holds Her Neck"
      ],
      [
       "Spasmodic dysphonia and vocal tremor",
-      "Neurological conditions that make the voice break, strain or shake."
+      "Neurological conditions that make the voice break, strain or shake.",
+      "vo-c-sd",
+      "center 35%",
+      "Professional Man Presenting Beside Blank Whiteboard in Office"
      ],
      [
       "Recurrent respiratory papillomatosis",
-      "HPV-related warty growths on the vocal folds that can change the voice."
+      "HPV-related warty growths on the vocal folds that can change the voice.",
+      "vo-c-rrp",
+      "center 35%",
+      "Woman Receiving Throat Examination from Medical Professional"
      ],
      [
       "Aging voice",
-      "Thinning vocal folds that make the voice softer, weaker or breathier."
+      "Thinning vocal folds that make the voice softer, weaker or breathier.",
+      "vo-c-aging",
+      "center 35%",
+      "Three Older Men Laughing Together Outdoors in City"
      ],
      [
       "Swallowing difficulty (dysphagia)",
-      "Trouble swallowing involving the mouth and throat, assessed to lower the risk of aspiration."
+      "Trouble swallowing involving the mouth and throat, assessed to lower the risk of aspiration.",
+      "vo-c-dysphagia",
+      "center 35%",
+      "Senior Man Eating Lunch in Home Interior"
      ],
      [
       "Zenker’s diverticulum",
-      "A pouch above the esophagus causing trouble with solids, regurgitation and cough, usually treated endoscopically."
+      "A pouch above the esophagus causing trouble with solids, regurgitation and cough, usually treated endoscopically.",
+      "vo-c-zenker",
+      "center 25%",
+      "Doctor Examines Man's Neck in Clinical Setting"
      ],
      [
       "Airway stenosis",
-      "Narrowing of the larynx or trachea, treated with steroid injections or minimally invasive dilation."
+      "Narrowing of the larynx or trachea, treated with steroid injections or minimally invasive dilation.",
+      "vo-c-airway",
+      "center 35%",
+      "Tired Woman Resting after Workout Outdoors"
      ],
      [
       "Irritable larynx syndrome",
-      "Chronic throat clearing or cough, vocal cord dysfunction and laryngospasm, treated first with breathing and retraining therapy."
+      "Chronic throat clearing or cough, vocal cord dysfunction and laryngospasm, treated first with breathing and retraining therapy.",
+      "vo-c-irritable",
+      "center 35%",
+      "Adult Woman Coughing on Sofa in Living Room"
+     ],
+     [
+      "Vocal tremor",
+      "A rhythmic, involuntary shaking or breaking of the voice, alone or with spasmodic dysphonia, managed with medical and behavioral treatment.",
+      "vo-c-tremor",
+      "center 35%",
+      "Senior Woman Laughing While Talking on Smartphone at Home"
      ]
     ],
     "navLabel": "Conditions",
@@ -1598,7 +1845,10 @@
        }
       ]
      }
-    ]
+    ],
+    "image": "vo-c-banner",
+    "imageAlt": "Teenage Choir Performing With Conductor in Auditorium",
+    "imagePosition": "center 35%"
    },
    "treatments": {
     "tab": "Diagnosis & treatment",
@@ -1608,31 +1858,52 @@
     "items": [
      [
       "Laryngoscopy",
-      "A thin flexible scope through the nose, or a rigid one through the mouth, to see the vocal folds and how they move."
+      "A thin flexible scope through the nose, or a rigid one through the mouth, to see the vocal folds and how they move.",
+      "vo-tx-laryngo",
+      "center 35%",
+      "Doctor Examining Man's Throat With Swab in Clinic"
      ],
      [
       "Videostroboscopy",
-      "A strobe light synced to your voice shows the vocal folds in slow motion: the gold standard for professional voice users."
+      "A strobe light synced to your voice shows the vocal folds in slow motion: the gold standard for professional voice users.",
+      "vo-tx-strobe",
+      "center 35%",
+      "Adult Male Medical Professional Examining Monitor in Office"
      ],
      [
       "Voice therapy",
-      "Usually the first step, and used before and after surgery to protect results."
+      "Usually the first step, and used before and after surgery to protect results.",
+      "vo-tx-therapy",
+      "center 35%",
+      "Professional Woman in Discussion at an Office"
      ],
      [
       "Swallowing evaluation",
-      "Pinpoints which part of swallowing is affected and the risk of food or liquid entering the airway."
+      "Pinpoints which part of swallowing is affected and the risk of food or liquid entering the airway.",
+      "vo-tx-swallow",
+      "center 35%",
+      "Mature Woman Holding a Glass of Water Indoors"
      ],
      [
       "Office-based procedures",
-      "Steroid and other injections and laryngeal procedures while you’re awake, with no general anesthesia."
+      "Steroid and other injections and laryngeal procedures while you’re awake, with no general anesthesia.",
+      "vo-tx-office",
+      "center 35%",
+      "Medical Professionals in Consultation in Clinical Setting"
      ],
      [
       "Microlaryngeal and framework surgery",
-      "Precise surgery on the vocal folds or the cartilage around them, when therapy isn’t enough."
+      "Precise surgery on the vocal folds or the cartilage around them, when therapy isn’t enough.",
+      "vo-tx-surgery",
+      "center 35%",
+      "Surgeons Using Microscope in Hospital Operating Room"
      ]
     ],
     "navLabel": "Treatment",
-    "onConditionsPage": true
+    "onConditionsPage": true,
+    "image": "vo-tx-banner",
+    "imageAlt": "Speech Therapist Working with a Young Boy",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Passaggio",
@@ -1814,38 +2085,65 @@
     "items": [
      [
       "Benign paroxysmal positional vertigo (BPPV)",
-      "Brief, intense spinning triggered by certain head movements, when tiny crystals in the inner ear move into the balance canals."
+      "Brief, intense spinning triggered by certain head movements, when tiny crystals in the inner ear move into the balance canals.",
+      "ba-c-bppv",
+      "center 35%",
+      "Thoughtful Woman Sitting on Bed in Bright Room"
      ],
      [
       "Ménière’s disease",
-      "Vertigo, tinnitus, ear fullness and fluctuating hearing loss, usually in one ear, possibly from fluid buildup in the inner ear."
+      "Vertigo, tinnitus, ear fullness and fluctuating hearing loss, usually in one ear, possibly from fluid buildup in the inner ear.",
+      "ba-c-meniere",
+      "center 35%",
+      "Man Holding Head Looking Downward with Concern"
      ],
      [
       "Labyrinthitis",
-      "Inflammation of the inner ear, usually from an infection, causing vertigo, temporary hearing loss and tinnitus."
+      "Inflammation of the inner ear, usually from an infection, causing vertigo, temporary hearing loss and tinnitus.",
+      "ba-c-labyr",
+      "center 35%",
+      "Distressed Woman Holding Her Head with Ear Pain"
      ],
      [
       "Vestibular dysfunction",
-      "Problems in the inner ear’s balance system that cause dizziness, vertigo and unsteadiness."
+      "Problems in the inner ear’s balance system that cause dizziness, vertigo and unsteadiness.",
+      "ba-c-vestib",
+      "center 35%",
+      "Senior Woman Walking in Park with Cane"
      ],
      [
       "Vestibular migraine",
-      "Migraine that brings dizziness or vertigo, with or without a headache."
+      "Migraine that brings dizziness or vertigo, with or without a headache.",
+      "ba-c-migraine",
+      "center 35%",
+      "Woman Lying on Couch Indoors With a Headache"
      ],
      [
       "Concussion and brain injury",
-      "Post-concussion syndrome and other brain injuries that affect balance, including sports concussion testing."
+      "Post-concussion syndrome and other brain injuries that affect balance, including sports concussion testing.",
+      "ba-c-concussion",
+      "center 35%",
+      "Teenage Soccer Player with Head in Hands"
      ],
      [
       "TMJ disorders",
-      "Pain and dysfunction in the jaw joint, which can also be linked to ear symptoms."
+      "Pain and dysfunction in the jaw joint, which can also be linked to ear symptoms.",
+      "ba-c-tmj",
+      "center 35%",
+      "Woman Massaging Jawline with Fingers Outside"
      ],
      [
       "Spinal and orthopedic problems",
-      "Physical therapy for spine, joint and movement problems."
+      "Physical therapy for spine, joint and movement problems.",
+      "ba-c-spine",
+      "center 30%",
+      "Physical Therapist Working on Woman's Neck Indoors"
      ]
     ],
-    "navLabel": "Conditions"
+    "navLabel": "Conditions",
+    "image": "ba-c-banner",
+    "imageAlt": "Senior Couple Hiking Through Green Forest Together",
+    "imagePosition": "center 35%"
    },
    "treatments": {
     "tab": "Balance testing",
@@ -1855,42 +2153,72 @@
     "items": [
      [
       "Audiometry",
-      "Measures your ability to hear different sounds, pitches and frequencies."
+      "Measures your ability to hear different sounds, pitches and frequencies.",
+      "ba-tx-audio",
+      "center 35%",
+      "Senior Man Holding Headphones in Bright Room"
      ],
      [
       "Acoustic immittance measures",
-      "Evaluate the eardrum and middle ear to find which part of the ear is affected."
+      "Evaluate the eardrum and middle ear to find which part of the ear is affected.",
+      "ba-tx-immit",
+      "center 35%",
+      "Senior Woman Receiving Ear Examination in Clinic"
      ],
      [
       "Auditory brainstem response",
-      "Records electrical activity along the hearing pathway between the inner ear and the brain."
+      "Records electrical activity along the hearing pathway between the inner ear and the brain.",
+      "ba-tx-abr",
+      "center 35%",
+      "Adult Undergoing Medical Examination with Brain Monitoring"
      ],
      [
       "Electronystagmography (ENG)",
-      "Electrodes around the eyes record involuntary eye movements that show how the vestibular system works."
+      "Electrodes around the eyes record involuntary eye movements that show how the vestibular system works.",
+      "ba-tx-eng",
+      "center 35%",
+      "Woman's Eye Examined with Ophthalmoscope in Clinic"
      ],
      [
       "Videonystagmography (VNG)",
-      "Tracks how your eyes respond to moving dots, head and body movements, and air or water in the ears."
+      "Tracks how your eyes respond to moving dots, head and body movements, and air or water in the ears.",
+      "ba-tx-vng",
+      "center 35%",
+      "Adult Male Patient Wearing VR Headset in Hospital"
      ],
      [
       "Electrocochleography",
-      "An electrode in the ear measures the inner ear’s response to sound."
+      "An electrode in the ear measures the inner ear’s response to sound.",
+      "ba-tx-ecog",
+      "center 35%",
+      "Male and Female Doctors Discussing Patient Data on Computer"
      ],
      [
       "Otoacoustic emissions",
-      "A small probe checks how the hair cells of the inner ear respond."
+      "A small probe checks how the hair cells of the inner ear respond.",
+      "ba-tx-oae",
+      "center 35%",
+      "Senior Man Having an Ear Exam by Doctor"
      ],
      [
       "Posturography",
-      "You stand on a platform while your posture and balance are measured under different conditions."
+      "You stand on a platform while your posture and balance are measured under different conditions.",
+      "ba-tx-posture",
+      "center 30%",
+      "Man Exercises Balance with Physical Therapist's Guidance"
      ],
      [
       "Sports concussion testing",
-      "The Balance Error Scoring System and the Sensory Organization Test help show whether an athlete has a concussion."
+      "The Balance Error Scoring System and the Sensory Organization Test help show whether an athlete has a concussion.",
+      "ba-tx-sport",
+      "center 35%",
+      "Female Doctor Examining Injured Basketball Player in a Medical Clinic"
      ]
     ],
-    "navLabel": "Testing"
+    "navLabel": "Testing",
+    "image": "ba-tx-banner",
+    "imageAlt": "Senior Couple Exercise Together in a Gym",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Treatment",
@@ -2428,30 +2756,51 @@
     "items": [
      [
       "Medical skin conditions",
-      "[Conditions treated by the dermatology team, to be supplied.]"
+      "[Conditions treated by the dermatology team, to be supplied.]",
+      "de-c-medical",
+      "center 35%",
+      "Dermatologist Examining Patient's Skin With Magnifying Glass"
      ],
      [
       "Cosmetic dermatology",
-      "[Cosmetic treatments offered, to be supplied.]"
+      "[Cosmetic treatments offered, to be supplied.]",
+      "de-c-cosmetic",
+      "center 35%",
+      "Woman Receiving Facial Mask Treatment at Spa"
      ],
      [
       "Eczema and hives",
-      "Our allergists treat atopic dermatitis and chronic hives, and offer patch testing for allergic contact dermatitis."
+      "Our allergists treat atopic dermatitis and chronic hives, and offer patch testing for allergic contact dermatitis.",
+      "de-c-eczema",
+      "center 30%",
+      "Doctor Examines Patient's Arm with Dermatoscope"
      ],
      [
       "Skin cancer of the head and neck",
-      "Our head and neck surgeons treat basal cell carcinoma, squamous cell carcinoma and melanoma, with reconstruction."
+      "Our head and neck surgeons treat basal cell carcinoma, squamous cell carcinoma and melanoma, with reconstruction.",
+      "de-c-cancer",
+      "center 30%",
+      "Woman Examining Skin with Dermatoscope in Office"
      ],
      [
       "Injectables and skin care",
-      "Botox®, Dysport®, dermal fillers and SkinMedica® regimens with our facial plastics team."
+      "Botox®, Dysport®, dermal fillers and SkinMedica® regimens with our facial plastics team.",
+      "de-c-injectables",
+      "center 35%",
+      "Dropper Bottles for Cosmetics, Essential Oils, Skincare"
      ],
      [
       "Facial reconstruction",
-      "Rebuilding the face after skin cancer removal, with our facial plastic surgeons."
+      "Rebuilding the face after skin cancer removal, with our facial plastic surgeons.",
+      "de-c-recon",
+      "center 40%",
+      "Adult Woman Having Markings Drawn on Her Face"
      ]
     ],
-    "navLabel": "Conditions"
+    "navLabel": "Conditions",
+    "image": "de-c-banner",
+    "imageAlt": "Dermatologist Examining Woman in Office with Magnifying Glass",
+    "imagePosition": "center 35%"
    },
    "treatments": null,
    "feature": null,
@@ -2716,7 +3065,10 @@
       "250 Bon Air Road, Greenbrae · (415) 925-7000"
      ]
     ],
-    "navLabel": "Surgery centers"
+    "navLabel": "Surgery centers",
+    "image": "su-tx-banner",
+    "imageAlt": "Confident Doctors Wearing Surgical Scrubs in Operating Room",
+    "imagePosition": "center 35%"
    },
    "feature": {
     "tab": "Before surgery",
@@ -2911,18 +3263,30 @@
     "items": [
      [
       "Wearable sensors",
-      "Advanced sensors that interpret what your body is saying through your daily life. [Devices and measures to confirm.]"
+      "Advanced sensors that interpret what your body is saying through your daily life. [Devices and measures to confirm.]",
+      "we-c-sensors",
+      "center 35%",
+      "Woman Checking Fitness Tracker on Outdoor Stairway"
      ],
      [
       "Your data, explained",
-      "A medical professional reviews your real-life data with you. [Consultation format to confirm.]"
+      "A medical professional reviews your real-life data with you. [Consultation format to confirm.]",
+      "we-c-data",
+      "center 35%",
+      "Doctor Showing Tablet to Patient in Hospital Setting"
      ],
      [
       "Lasting changes",
-      "A plan to make lasting changes for your quality of life, at any age. [Program length to confirm.]"
+      "A plan to make lasting changes for your quality of life, at any age. [Program length to confirm.]",
+      "we-c-changes",
+      "center 35%",
+      "Woman Running in Park on Sunny Day"
      ]
     ],
-    "navLabel": "How it works"
+    "navLabel": "How it works",
+    "image": "we-c-banner",
+    "imageAlt": "Senior Woman Smiling While Practicing Yoga in a Sunny Park",
+    "imagePosition": "center 35%"
    },
    "treatments": null,
    "feature": null,
