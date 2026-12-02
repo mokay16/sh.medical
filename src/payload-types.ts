@@ -322,6 +322,14 @@ export interface Department {
           procedures?: string[] | null;
           procLabel?: string | null;
           more?: string | null;
+          /**
+           * Photo at the top of the panel
+           */
+          image?: (number | null) | Media;
+          /**
+           * Which part of the photo to keep, e.g. center 30%
+           */
+          imagePosition?: string | null;
           id?: string | null;
         }[]
       | null;
@@ -899,6 +907,8 @@ export interface DepartmentsSelect<T extends boolean = true> {
               procedures?: T;
               procLabel?: T;
               more?: T;
+              image?: T;
+              imagePosition?: T;
               id?: T;
             };
       };

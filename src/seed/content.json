@@ -105,7 +105,10 @@
        "In-office sinus irrigation",
        "Fiberoptic nasal endoscopy",
        "Nosebleed cauterization"
-      ]
+      ],
+      "image": "en-p-sinus",
+      "imageAlt": "Woman Having Nasal Endoscopy Procedure in Medical Office",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Ear and hearing (otology)",
@@ -141,7 +144,10 @@
        "Earwax and foreign body removal",
        "Tinnitus retraining therapy",
        "Vestibular rehabilitation"
-      ]
+      ],
+      "image": "en-p-ear",
+      "imageAlt": "Woman Having Ear Exam in Doctor's Office",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Thyroid and parathyroid",
@@ -165,7 +171,10 @@
        "Lymph node removal",
        "Medication treatment",
        "Radioactive iodine"
-      ]
+      ],
+      "image": "en-p-thyroid",
+      "imageAlt": "Woman Getting Thyroid Ultrasound at Hospital Clinic",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Head and neck",
@@ -189,7 +198,10 @@
        "Tonsillectomy",
        "Adenoidectomy",
        "Laryngoscopy and bronchoscopy"
-      ]
+      ],
+      "image": "en-p-headneck",
+      "imageAlt": "Senior Man Talking with Doctor in Office Setting",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Children’s ENT",
@@ -217,7 +229,10 @@
        "Middle ear and reconstructive ear surgery",
        "Balloon sinuplasty",
        "Speech therapy"
-      ]
+      ],
+      "image": "en-p-kids",
+      "imageAlt": "Smiling Child with Doctor and Mother in Clinic",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Voice and throat",
@@ -239,7 +254,10 @@
        "Vocal cord medialization",
        "Voice prosthesis",
        "Tracheotomy"
-      ]
+      ],
+      "image": "en-p-voice",
+      "imageAlt": "Focused Man Speaking Into A Microphone In A Studio Setting",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Snoring and sleep apnea",
@@ -260,7 +278,10 @@
        "Tonsillectomy and adenoidectomy",
        "Nasal surgery",
        "Maxillomandibular advancement"
-      ]
+      ],
+      "image": "en-p-sleep",
+      "imageAlt": "Tired Barista Yawning Behind Cafe Counter at Work",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Allergy and hearing, in-house",
@@ -278,7 +299,10 @@
        "Hearing aids",
        "Cochlear implant evaluation"
       ],
-      "more": "Allergy and Audiology pages →"
+      "more": "Allergy and Audiology pages →",
+      "image": "en-p-allergy",
+      "imageAlt": "Child Undergoing Allergy Testing with Medical Professional",
+      "imagePosition": "center 35%"
      }
     ],
     "navLabel": "Conditions"
@@ -529,7 +553,38 @@
    "tag": "ENT",
    "fax": "(415) 362-5444",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Otolaryngology",
+    "heading": "Care for ear, nose and throat",
+    "photos": [
+     {
+      "image": "en-p-sinus",
+      "alt": "Woman Having Nasal Endoscopy Procedure in Medical Office",
+      "caption": "Sinus and nasal care",
+      "position": "center 35%"
+     },
+     {
+      "image": "en-p-ear",
+      "alt": "Woman Having Ear Exam in Doctor's Office",
+      "caption": "Ear and hearing",
+      "position": "center 35%"
+     },
+     {
+      "image": "en-p-kids",
+      "alt": "Smiling Child with Doctor and Mother in Clinic",
+      "caption": "Children’s ENT",
+      "position": "center 35%"
+     },
+     {
+      "image": "en-p-thyroid",
+      "alt": "Woman Getting Thyroid Ultrasound at Hospital Clinic",
+      "caption": "Thyroid and neck",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "audiology",
@@ -910,7 +965,38 @@
    "tag": "Audiology",
    "fax": "(415) 839-6677",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Audiology",
+    "heading": "Hearing care for every age",
+    "photos": [
+     {
+      "image": "aud-tx-puretone",
+      "alt": "Hearing Exam: Man Being Tested By Audiologist",
+      "caption": "Complete hearing tests",
+      "position": "center 35%"
+     },
+     {
+      "image": "aud-c-earmolds",
+      "alt": "Fitting a Hearing Aid Device for Older Woman",
+      "caption": "Hearing aid fittings",
+      "position": "center 35%"
+     },
+     {
+      "image": "aud-tx-abr",
+      "alt": "Infant Having Hearing Test in Hospital Room",
+      "caption": "Infant and child hearing",
+      "position": "center 35%"
+     },
+     {
+      "image": "aud-c-age",
+      "alt": "Smiling Senior Woman with Hearing Aid",
+      "caption": "Living well with hearing aids",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "allergy",
@@ -1156,8 +1242,9 @@
      "Bringing outside vials"
     ],
     "navLabel": "Shot clinic",
-    "image": null,
-    "onPatientsPage": false
+    "image": "al-f-shots",
+    "onPatientsPage": false,
+    "img_alt": "Health Care Professional with Vaccine and Syringe"
    },
    "visit": {
     "heading": "Your allergy visit",
@@ -1284,7 +1371,38 @@
    "tag": "Allergy",
    "fax": "(415) 362-2615",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Allergy, Asthma & Immunology",
+    "heading": "Relief that lasts",
+    "photos": [
+     {
+      "image": "al-tx-banner",
+      "alt": "Allergy Testing on Arm in Doctor's Office",
+      "caption": "In-house allergy testing",
+      "position": "center 35%"
+     },
+     {
+      "image": "al-tx-shots",
+      "alt": "Woman Receives Injection from Healthcare Professional in Hospital",
+      "caption": "Allergy shots",
+      "position": "center 35%"
+     },
+     {
+      "image": "al-tx-inhalers",
+      "alt": "Boy Using Inhaler With Spacer for Breathing Treatment",
+      "caption": "Asthma care for children",
+      "position": "center 35%"
+     },
+     {
+      "image": "al-c-food",
+      "alt": "Hand Rejects Bowl of Peanuts Due to Allergy",
+      "caption": "Food allergy plans",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "sleep",
@@ -1493,8 +1611,9 @@
      "Insurance we accept"
     ],
     "navLabel": "Home sleep test",
-    "image": null,
-    "onPatientsPage": false
+    "image": "sl-f-hst",
+    "onPatientsPage": false,
+    "img_alt": "Man Sleeping with Oximeter on Finger in Bed"
    },
    "visit": {
     "eyebrow": "Your patient journey",
@@ -1596,7 +1715,38 @@
    "tag": "Sleep",
    "fax": "(415) 362-5444",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Sleep & Snoring",
+    "heading": "Sleep better, wake rested",
+    "photos": [
+     {
+      "image": "sl-tx-banner",
+      "alt": "Woman Sleeping with CPAP Machine in Bed",
+      "caption": "CPAP therapy",
+      "position": "center 35%"
+     },
+     {
+      "image": "sl-tx-oral",
+      "alt": "Woman taking aligners box from dentist",
+      "caption": "Oral appliances",
+      "position": "center 35%"
+     },
+     {
+      "image": "sl-f-hst",
+      "alt": "Man Sleeping with Oximeter on Finger in Bed",
+      "caption": "Home sleep testing",
+      "position": "center 35%"
+     },
+     {
+      "image": "sl-c-banner",
+      "alt": "Woman Stretching Her Arms After Waking Up in a Bright Bedroom",
+      "caption": "Better mornings",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "voice",
@@ -1922,8 +2072,9 @@
      "Shadowing and training for trans and non-binary SLP students"
     ],
     "navLabel": "Passaggio",
-    "image": null,
-    "onPatientsPage": false
+    "image": "vo-f-passaggio",
+    "onPatientsPage": false,
+    "img_alt": "Enthusiastic Women Sing Together in a Teal Room"
    },
    "visit": {
     "heading": "Your voice visit",
@@ -2013,7 +2164,38 @@
    "locationsOnTeamPage": true,
    "reviewsPage": true,
    "officeStreet": "450 Sutter Street, Suite 1404",
-   "fax": "(415) 839-8669"
+   "fax": "(415) 839-8669",
+   "gallery": {
+    "eyebrow": "Inside SH Voice & Swallowing",
+    "heading": "Care for every voice",
+    "photos": [
+     {
+      "image": "vo-c-lesions",
+      "alt": "Woman Singing into Microphone in Professional Recording Studio",
+      "caption": "Singers and performers",
+      "position": "center 35%"
+     },
+     {
+      "image": "vo-tx-banner",
+      "alt": "Speech Therapist Working with a Young Boy",
+      "caption": "Speech and voice therapy",
+      "position": "center 35%"
+     },
+     {
+      "image": "vo-tx-laryngo",
+      "alt": "Doctor Examining Man's Throat With Swab in Clinic",
+      "caption": "Laryngoscopy",
+      "position": "center 35%"
+     },
+     {
+      "image": "vo-tx-swallow",
+      "alt": "Mature Woman Holding a Glass of Water Indoors",
+      "caption": "Swallowing care",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "balance",
@@ -2236,8 +2418,9 @@
      "Surgery, when needed, with our ENT surgeons"
     ],
     "navLabel": "Therapy",
-    "image": null,
-    "onPatientsPage": false
+    "image": "ba-f-therapy",
+    "onPatientsPage": false,
+    "img_alt": "Man in Physical Therapy Exercising with Therapist"
    },
    "visit": {
     "heading": "Your balance visit",
@@ -2319,7 +2502,38 @@
    "ctaHeading": "Ready to feel steady again?",
    "tag": "Balance & PT",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Balance & physical therapy",
+    "heading": "Steady on your feet again",
+    "photos": [
+     {
+      "image": "ba-tx-posture",
+      "alt": "Man Exercises Balance with Physical Therapist's Guidance",
+      "caption": "Balance testing",
+      "position": "center 35%"
+     },
+     {
+      "image": "ba-f-therapy",
+      "alt": "Man in Physical Therapy Exercising with Therapist",
+      "caption": "Vestibular therapy",
+      "position": "center 35%"
+     },
+     {
+      "image": "ba-tx-vng",
+      "alt": "Adult Male Patient Wearing VR Headset in Hospital",
+      "caption": "Eye-movement testing",
+      "position": "center 35%"
+     },
+     {
+      "image": "ba-c-banner",
+      "alt": "Senior Couple Hiking Through Green Forest Together",
+      "caption": "Back to the things you love",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "facial-plastics",
@@ -2863,7 +3077,37 @@
    "ctaHeading": "Care for the skin you’re in.",
    "tag": "Dermatology",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Dermatology",
+    "heading": "Healthy skin, head to toe",
+    "photos": [
+     {
+      "image": "de-c-medical",
+      "alt": "Dermatologist Examining Patient's Skin With Magnifying Glass",
+      "caption": "Skin checks",
+      "position": "center 35%"
+     },
+     {
+      "image": "de-c-cancer",
+      "alt": "Woman Examining Skin with Dermatoscope in Office",
+      "caption": "Skin cancer care",
+      "position": "center 35%"
+     },
+     {
+      "image": "de-c-cosmetic",
+      "alt": "Woman Receiving Facial Mask Treatment at Spa",
+      "caption": "Cosmetic dermatology",
+      "position": "center 35%"
+     },
+     {
+      "image": "de-c-injectables",
+      "alt": "Dropper Bottles for Cosmetics, Essential Oils, Skincare",
+      "caption": "Medical-grade skin care",
+      "position": "center 35%"
+     }
+    ]
+   }
   },
   {
    "slug": "surgery",
@@ -2948,7 +3192,10 @@
        "Medial maxillectomy"
       ],
       "proc_label": "Procedures",
-      "more": "Ear, nose & throat →"
+      "more": "Ear, nose & throat →",
+      "image": "su-p-sinus",
+      "imageAlt": "Surgical Monitor Displaying an Invasive Medical Procedure",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Ear",
@@ -2963,7 +3210,10 @@
        "Atresia repair"
       ],
       "proc_label": "Procedures",
-      "more": "Ear, nose & throat →"
+      "more": "Ear, nose & throat →",
+      "image": "su-p-ear",
+      "imageAlt": "Gloved Hands Using Surgical Tweezers in a Medical Setting",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Thyroid, head and neck",
@@ -2977,7 +3227,10 @@
        "Tonsillectomy and adenoidectomy"
       ],
       "proc_label": "Procedures",
-      "more": "Ear, nose & throat →"
+      "more": "Ear, nose & throat →",
+      "image": "su-p-thyroid",
+      "imageAlt": "Caring Doctor Explaining Procedure to Woman Patient",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Sleep and airway",
@@ -2991,7 +3244,10 @@
        "Airway dilation for stenosis"
       ],
       "proc_label": "Procedures",
-      "more": "Sleep & snoring →"
+      "more": "Sleep & snoring →",
+      "image": "su-p-airway",
+      "imageAlt": "Woman Receiving Anesthesia in a Hospital",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Voice",
@@ -3005,7 +3261,10 @@
        "Endoscopic Zenker’s surgery"
       ],
       "proc_label": "Procedures",
-      "more": "Voice & swallowing →"
+      "more": "Voice & swallowing →",
+      "image": "su-p-voice",
+      "imageAlt": "Surgeon Using Microscope in Sterile Environment",
+      "imagePosition": "center 35%"
      },
      {
       "title": "Facial plastics",
@@ -3020,7 +3279,10 @@
        "Facial trauma repair"
       ],
       "proc_label": "Procedures",
-      "more": "Facial plastics →"
+      "more": "Facial plastics →",
+      "image": "su-p-facial",
+      "imageAlt": "Woman Discussing Cosmetic Procedure with Doctor",
+      "imagePosition": "center 35%"
      }
     ],
     "navLabel": "Procedures"
@@ -3090,8 +3352,9 @@
      "Silver Ride medical transport"
     ],
     "navLabel": "Before surgery",
-    "image": null,
-    "onPatientsPage": false
+    "image": "su-f-before",
+    "onPatientsPage": false,
+    "img_alt": "Surgeons Preparing Sterile Drapes in Operating Room"
    },
    "visit": {
     "heading": "Your surgery, step by step",
@@ -3193,7 +3456,38 @@
    "tag": "Surgery",
    "fax": "(415) 808-5444",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside SH Surgery",
+    "heading": "Surgery you can feel confident about",
+    "photos": [
+     {
+      "image": "su-tx-banner",
+      "alt": "Confident Doctors Wearing Surgical Scrubs in Operating Room",
+      "caption": "Experienced surgical teams",
+      "position": "center 35%"
+     },
+     {
+      "image": "su-p-sinus",
+      "alt": "Surgical Monitor Displaying an Invasive Medical Procedure",
+      "caption": "Endoscopic surgery",
+      "position": "center 35%"
+     },
+     {
+      "image": "su-p-voice",
+      "alt": "Surgeon Using Microscope in Sterile Environment",
+      "caption": "Microsurgery for voice and ear",
+      "position": "center 35%"
+     },
+     {
+      "image": "su-f-before",
+      "alt": "Surgeons Preparing Sterile Drapes in Operating Room",
+      "caption": "Prepared at every step",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   },
   {
    "slug": "wellness",
@@ -3352,7 +3646,38 @@
    "ctaHeading": "Ready to make lasting changes?",
    "tag": "Wellness",
    "reviewsPage": true,
-   "locationsOnTeamPage": true
+   "locationsOnTeamPage": true,
+   "gallery": {
+    "eyebrow": "Inside Sensational Wellness",
+    "heading": "Data-driven wellness",
+    "photos": [
+     {
+      "image": "we-c-sensors",
+      "alt": "Woman Checking Fitness Tracker on Outdoor Stairway",
+      "caption": "Wearable sensors",
+      "position": "center 35%"
+     },
+     {
+      "image": "we-c-data",
+      "alt": "Doctor Showing Tablet to Patient in Hospital Setting",
+      "caption": "Your data, explained",
+      "position": "center 35%"
+     },
+     {
+      "image": "we-c-changes",
+      "alt": "Woman Running in Park on Sunny Day",
+      "caption": "Lasting changes",
+      "position": "center 35%"
+     },
+     {
+      "image": "we-c-banner",
+      "alt": "Senior Woman Smiling While Practicing Yoga in a Sunny Park",
+      "caption": "Live well at any age",
+      "position": "center 35%"
+     }
+    ]
+   },
+   "teamOnOverview": true
   }
  ],
  "specialists": [

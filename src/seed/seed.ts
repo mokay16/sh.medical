@@ -46,6 +46,7 @@ for (const d of content.departments) {
   if (d.feature?.image) alts.set(d.feature.image, d.feature.img_alt || d.feature.heading)
   for (const c of d.conditions?.categories || []) if (c.image) alts.set(c.image, c.imageAlt || c.title)
   for (const g of d.gallery?.photos || []) alts.set(g.image, g.alt || g.caption)
+  for (const p of d.conditions?.programs || []) if (p.image) alts.set(p.image, p.imageAlt || p.title)
   for (const p of d.results?.pairs || []) alts.set(p.image, p.alt || p.caption)
   if (d.conditions?.image) alts.set(d.conditions.image, d.conditions.imageAlt)
   if (d.treatments?.image) alts.set(d.treatments.image, d.treatments.imageAlt)
@@ -171,6 +172,8 @@ for (const d of content.departments) {
           procedures: p.procedures,
           procLabel: p.proc_label || 'Treatments and procedures',
           more: p.more,
+          image: media(p.image as string | undefined),
+          imagePosition: p.imagePosition,
         })),
       },
       treatments: t

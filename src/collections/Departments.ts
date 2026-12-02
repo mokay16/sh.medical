@@ -210,6 +210,8 @@ export const Departments: CollectionConfig = {
                     { name: 'procedures', type: 'text', hasMany: true },
                     { name: 'procLabel', type: 'text', defaultValue: 'Treatments and procedures' },
                     { name: 'more', type: 'text' },
+                    { name: 'image', type: 'upload', relationTo: 'media', admin: { description: 'Photo at the top of the panel' } },
+                    { name: 'imagePosition', type: 'text', defaultValue: 'center', admin: { description: 'Which part of the photo to keep, e.g. center 30%' } },
                   ],
                 },
               ],

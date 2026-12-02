@@ -403,7 +403,12 @@ export function ConditionsBody({ d }: D) {
       <section className="section" style={{ paddingTop: 72 }}>
         <div className="wrap grid" style={{ ['--cols' as string]: 2, gap: 24 }}>
           {c.programs.map((p) => (
-            <article key={p.id} className="card program">
+            <article key={p.id} className={`card program${media(p.image)?.url ? ' has-photo' : ''}`}>
+              {media(p.image)?.url ? (
+                <div className="program-img">
+                  <Img media={media(p.image)} sizes="(max-width: 860px) 100vw, 600px" position={p.imagePosition} />
+                </div>
+              ) : null}
               <h2 className="h3" style={{ fontSize: 30 }}>
                 {p.title}
               </h2>
@@ -483,6 +488,8 @@ export function TreatmentsBody({ d }: D) {
 export function TeamPreview({ d, teamHref }: D & { teamHref?: string }) {
   const people = docs<Specialist>(d.team?.members)
   if (!d.teamOnOverview || !people.length) return null
+  // a short preview: the full list lives on the team page
+  const shown = people.slice(0, 4)
   return (
     <section className="section" style={{ paddingTop: 0 }}>
       <div className="wrap stack" style={{ gap: 32 }}>
@@ -493,12 +500,12 @@ export function TeamPreview({ d, teamHref }: D & { teamHref?: string }) {
           </div>
           {teamHref ? (
             <Link className="link-arrow" href={teamHref} style={{ display: 'inline-flex', gap: 8, alignItems: 'center' }}>
-              Offices and directions <Icon name="arrow_forward" size={18} className="ms--sm" />
+              {people.length > shown.length ? `Meet all ${people.length}` : 'Offices and directions'} <Icon name="arrow_forward" size={18} className="ms--sm" />
             </Link>
           ) : null}
         </div>
         <div className="team-preview">
-          {people.map((p) => {
+          {shown.map((p) => {
             const where = deptOffices({ ...d, offices: p.offices } as Department).map((o) => o.name)
             return (
               <Link key={p.id} href={`/specialists/${p.slug}`} className="team-card">

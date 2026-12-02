@@ -23,7 +23,9 @@ import * as migration_20261112_150000_mountain_view_and_former_providers from '.
 import * as migration_20261112_160000_sh_health_providers from './20261112_160000_sh_health_providers';
 import * as migration_20261112_170000_staff_members from './20261112_170000_staff_members';
 import * as migration_20261112_180000_wellness_office from './20261112_180000_wellness_office';
+import * as migration_20261202_233906_program_photos from './20261202_233906_program_photos';
 import * as migration_20261203_120000_department_photos from './20261203_120000_department_photos';
+import * as migration_20261203_160000_department_overviews from './20261203_160000_department_overviews';
 
 export const migrations = [
   {
@@ -144,7 +146,7 @@ export const migrations = [
   {
     up: migration_20261112_170000_staff_members.up,
     down: migration_20261112_170000_staff_members.down,
-    name: '20261112_170000_staff_members'
+    name: '20261112_170000_staff_members',
   },
   {
     up: migration_20261112_180000_wellness_office.up,
@@ -152,8 +154,18 @@ export const migrations = [
     name: '20261112_180000_wellness_office',
   },
   {
+    up: migration_20261202_233906_program_photos.up,
+    down: migration_20261202_233906_program_photos.down,
+    name: '20261202_233906_program_photos',
+  },
+  {
     up: migration_20261203_120000_department_photos.up,
     down: migration_20261203_120000_department_photos.down,
     name: '20261203_120000_department_photos',
+  },
+  {
+    up: migration_20261203_160000_department_overviews.up,
+    down: migration_20261203_160000_department_overviews.down,
+    name: '20261203_160000_department_overviews'
   },
 ];
