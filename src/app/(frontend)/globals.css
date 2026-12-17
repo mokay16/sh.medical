@@ -5196,3 +5196,32 @@ html.motion .reveal.is-in {
     display: none;
   }
 }
+
+/* Home hero: every specialty, as a quiet row of links above the headline */
+.hero-specialties ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 6px;
+  max-width: 600px;
+  line-height: 1.5;
+}
+.hero-specialties li {
+  white-space: nowrap;
+}
+.hero-specialties li + li::before {
+  content: '·';
+  margin: 0 0.6em;
+  opacity: 0.7;
+}
+.hero-specialties a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+.hero-specialties a:hover,
+.hero-specialties a:focus-visible {
+  text-decoration: underline;
+}
