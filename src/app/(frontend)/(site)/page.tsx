@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Image, { getImageProps } from 'next/image'
 import Link from 'next/link'
 import { CtaBand } from '@/components/sections'
 import { InsuranceMarquee } from '@/components/InsuranceNetwork'
@@ -68,6 +68,17 @@ export default async function Home() {
     .map((slug) => specialists.find((s) => s.slug === slug))
     .filter((s) => s && s.photo)
 
+  // Hero photo: a full-resolution desktop crop and a phone crop of the same image, both loaded eagerly at high priority
+  const heroCommon = {
+    alt: 'A smiling grandfather in a green T-shirt with his young grandson hugging him from behind, outdoors in the sun',
+    fill: true,
+    sizes: '100vw',
+    loading: 'eager',
+    fetchPriority: 'high',
+  } as const
+  const { srcSet: heroMobile } = getImageProps({ ...heroCommon, src: '/images/home-hero-mobile.jpg' }).props
+  const { srcSet: heroDesktop, ...heroImg } = getImageProps({ ...heroCommon, src: '/images/home-hero.jpg' }).props
+
   return (
     <>
       <JsonLd
@@ -105,7 +116,12 @@ export default async function Home() {
           </div>
         </div>
         <div className="home-hero-photo">
-          <Image src="/images/home-hero-friends.jpg" alt="Two smiling older women hug each other outdoors among green trees" fill priority sizes="100vw" style={{ objectFit: 'cover' }} />
+          {/* Art-directed: a wide crop with the pair right of the headline on desktop, a centred crop on phones */}
+          <picture>
+            <source media="(max-width: 900px)" srcSet={heroMobile} sizes="100vw" />
+            <source media="(min-width: 901px)" srcSet={heroDesktop} sizes="100vw" />
+            <img {...heroImg} alt={heroImg.alt} style={{ ...heroImg.style, objectFit: 'cover' }} />
+          </picture>
         </div>
         <div className="wrap">
           <form action="/specialists" className="finder">

@@ -2924,7 +2924,7 @@ a.pill {
 .home-hero--full .home-hero-photo img {
   object-position: 50% 30%;
 }
-/* desktop: the two women sit to the right of the headline */
+/* desktop: the grandfather and grandson sit to the right of the headline */
 @media (min-width: 901px) {
   .home-hero--full .home-hero-photo img {
     object-position: 70% 30%;
