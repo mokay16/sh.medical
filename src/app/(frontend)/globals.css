@@ -4943,6 +4943,8 @@ html.motion .reveal.is-in {
   max-width: 920px;
 }
 .faq-search {
+  /* .ins-search grows along a row; in this column it must keep its natural height */
+  flex: none;
   max-width: none;
 }
 .faq-hub .chip {
