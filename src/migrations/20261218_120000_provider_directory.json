@@ -1,0 +1,145 @@
+{
+  "source": "SH Otolaryngology provider directory, as of 12/8/2026",
+  "removeSpecialists": ["alexis-gandarilla-pa-c"],
+  "newPatientsYes": [
+    "jacob-johnson-md",
+    "andrea-h-yeung-md",
+    "gerald-kangelaris-md",
+    "daniel-flis-md",
+    "lauren-luk-md-fars",
+    "monica-lee-md",
+    "aasif-kazi-md-pharm-d",
+    "sai-challapalli-md",
+    "jennifer-bock-hughes-md",
+    "christina-laane-md",
+    "douglas-mann-md-mba",
+    "james-c-wu-md",
+    "farshid-taghizadeh-md",
+    "joshua-d-glasner-mm-ph-d-ccc-slp",
+    "joseph-hitchcock-mm-ms",
+    "felix-meier-l-ac",
+    "angela-smith-pt-mspt"
+  ],
+  "specialists": {
+    "andrea-h-yeung-md": { "offices": ["union", "mateo"] },
+    "aasif-kazi-md-pharm-d": {
+      "offices": ["union", "mtnview", "mateo"],
+      "bioAppend": ["New patients with a head and neck mass or a cancer concern are seen within two weeks."]
+    },
+    "sai-challapalli-md": {
+      "offices": ["union", "mateo"],
+      "bioAppend": ["Dr. Challapalli sees patients aged 16 and older and is not currently accepting new patients for ear concerns."]
+    },
+    "joseph-hitchcock-mm-ms": { "name": "Joseph Hitchcock, M.M., M.S., CCC-SLP", "offices": ["union", "mateo", "marin"] },
+    "james-c-wu-md": {
+      "languages": ["English", "Mandarin"],
+      "bioAppend": ["Dr. Wu sees adults and teens aged 13 and older, and speaks Mandarin."]
+    },
+    "gerald-kangelaris-md": {
+      "bioReplace": [["is the newest member of San Francisco Otolaryngology joining in October 2012", "joined San Francisco Otolaryngology in October 2012"]],
+      "bioAppend": ["Dr. Kangelaris sees adults and children over 5. He leads our Inspire therapy program for people with obstructive sleep apnea who can’t use CPAP."]
+    },
+    "daniel-flis-md": {
+      "bioAppend": ["Dr. Flis is not currently accepting new patients for ear concerns; established ear patients, and patients from his previous practice, continue to be seen. New patients with a neck mass or a cancer concern are seen within two weeks."]
+    },
+    "douglas-mann-md-mba": {
+      "bioAppend": ["Dr. Mann sees adults and children for general ENT care in the office, including ear tubes, tongue-tie release, turbinate reduction, steroid injections for the ear and nosebleed cautery. He does not operate in the operating room or treat head and neck cancer."]
+    },
+    "felix-meier-l-ac": {
+      "bioAppend": ["Felix sees patients for sleep problems and insomnia, migraines and tension headaches, TMJ pain, tinnitus, dizziness alongside other treatment, chronic neck and back pain, fibromyalgia, stress and anxiety, nausea during chemotherapy and menopause symptoms."]
+    }
+  },
+  "offices": {
+    "union": { "street": "450 Sutter Street, Suites 933, 936, 1139, 1400 & 1404" }
+  },
+  "departments": {
+    "ent": {
+      "remove": [
+        "PROPEL sinus implants",
+        "LATERA implant",
+        "Eustachian tube balloon dilation",
+        "BAHA bone-anchored implants",
+        "BAHA bone-anchored hearing",
+        "Cochlear implant evaluation",
+        "Atresia repair",
+        "Maxillomandibular advancement",
+        "Is a BAHA implant permanent?",
+        "Speech therapy"
+      ],
+      "replace": [["BAHA implants and hearing aids", "Hearing aids with SH Audiology"]]
+    },
+    "sleep": {
+      "remove": ["Tongue reduction", "Maxillomandibular advancement"],
+      "team": {
+        "heading": "ENT physicians who treat snoring and sleep apnea",
+        "add": ["farshid-taghizadeh-md", "aasif-kazi-md-pharm-d", "james-c-wu-md"],
+        "remove": ["lauren-luk-md-fars", "daniel-flis-md"]
+      }
+    },
+    "surgery": {
+      "remove": [
+        "PROPEL implants",
+        "BAHA implants",
+        "Eustachian tube balloon dilation",
+        "Atresia repair",
+        "Tongue reduction",
+        "Tongue reduction for sleep apnea",
+        "Maxillomandibular advancement",
+        "Laryngeal framework surgery",
+        "Gender-affirming pitch elevation",
+        "Endoscopic Zenker’s surgery"
+      ],
+      "replace": [["ClariFix and LATERA", "ClariFix cryotherapy"]],
+      "team": {
+        "add": ["farshid-taghizadeh-md"],
+        "remove": ["christina-laane-md", "jennifer-bock-hughes-md"]
+      }
+    },
+    "voice": {
+      "remove": [
+        "Laryngeal framework surgery",
+        "Microlaryngeal and framework surgery",
+        "Pitch elevation voice surgery, with therapy",
+        "Surgery to change the appearance of the neck"
+      ],
+      "replace": [
+        [
+          "to office-based laryngeal surgery, minimally invasive microlaryngeal surgery, open laryngeal framework surgery, and gender-affirming voice therapy and surgery.",
+          "to office-based laryngeal procedures and gender-affirming voice therapy."
+        ],
+        [
+          "Pitch elevation surgery is available with voice therapy, and virtual consultations are offered for patients outside California.",
+          "Virtual consultations are offered for patients outside California."
+        ],
+        [
+          "Not necessarily. Voice therapy works on pitch, resonance and more. Pitch elevation surgery is an option, and therapy then helps you adapt.",
+          "Not necessarily. Voice therapy works on pitch, resonance and other parts of communication, and many people reach their goals with therapy alone."
+        ],
+        [
+          "Yes, we offer virtual consultations for gender-affirming voice care. Call us to discuss pitch elevation surgery.",
+          "Yes, we offer virtual consultations for gender-affirming voice care."
+        ]
+      ],
+      "team": {
+        "heading": "Laryngology and speech-language pathology",
+        "add": ["farshid-taghizadeh-md"],
+        "addFirst": true
+      }
+    },
+    "facial-plastics": {
+      "replace": [
+        ["Ear Surgery (Otoplasty)", "Earlobe Repair"],
+        [
+          "Surgical correction of prominent, asymmetric, or structurally abnormal ears, for both adult and pediatric patients. Cosmetic · Dr. Challapalli.",
+          "Repair of torn, stretched or split earlobes, for patients 16 and older. Cosmetic · Dr. Challapalli."
+        ]
+      ]
+    },
+    "wellness": {
+      "addConditionItem": {
+        "title": "Acupuncture",
+        "description": "Felix Meier, L.Ac., sees patients at our Union Square office for sleep problems, migraines and tension headaches, TMJ pain, tinnitus, chronic neck and back pain, stress and anxiety, and more."
+      }
+    }
+  }
+}

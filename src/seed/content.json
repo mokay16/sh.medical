@@ -91,10 +91,8 @@
        "Balloon sinuplasty",
        "Functional endoscopic sinus surgery (FESS)",
        "Image-guided sinus surgery",
-       "PROPEL sinus implants",
        "ClariFix cryotherapy",
        "Aerin VivAer",
-       "LATERA implant",
        "Septoplasty",
        "Functional rhinoplasty",
        "Turbinate reduction",
@@ -137,10 +135,6 @@
        "Tympanomastoidectomy",
        "Mastoidectomy",
        "Stapedectomy",
-       "Eustachian tube balloon dilation",
-       "BAHA bone-anchored implants",
-       "Cochlear implant evaluation",
-       "Atresia repair",
        "Earwax and foreign body removal",
        "Tinnitus retraining therapy",
        "Vestibular rehabilitation"
@@ -225,10 +219,9 @@
        "Myringotomy and ear tubes",
        "Tonsillectomy and adenoidectomy",
        "Tongue-tie release",
-       "BAHA implants and hearing aids",
+       "Hearing aids with SH Audiology",
        "Middle ear and reconstructive ear surgery",
-       "Balloon sinuplasty",
-       "Speech therapy"
+       "Balloon sinuplasty"
       ],
       "image": "en-p-kids",
       "imageAlt": "Smiling Child with Doctor and Mother in Clinic",
@@ -276,8 +269,7 @@
        "Inspire upper airway stimulation",
        "UPPP and LAUP",
        "Tonsillectomy and adenoidectomy",
-       "Nasal surgery",
-       "Maxillomandibular advancement"
+       "Nasal surgery"
       ],
       "image": "en-p-sleep",
       "imageAlt": "Tired Barista Yawning Behind Cafe Counter at Work",
@@ -296,8 +288,7 @@
        "Skin and blood allergy testing",
        "Allergy shots and drops",
        "Hearing evaluations",
-       "Hearing aids",
-       "Cochlear implant evaluation"
+       "Hearing aids"
       ],
       "more": "Allergy and Audiology pages →",
       "image": "en-p-allergy",
@@ -335,20 +326,6 @@
       "Woman Holding Tissue to Nose on Couch"
      ],
      [
-      "LATERA implant",
-      "An absorbable implant that supports the side of the nose when weak cartilage collapses. 86% of patients reported better breathing.",
-      "ent-tx-latera",
-      "center 35%",
-      "Woman Enjoying Fresh Air in Green Urban Park"
-     ],
-     [
-      "PROPEL sinus implants",
-      "Placed during sinus surgery to keep openings clear and deliver anti-inflammatory medicine directly to the sinuses.",
-      "ent-tx-propel",
-      "center 25%",
-      "Mature Woman Experiencing Headache Pain At Home"
-     ],
-     [
       "Tula ear tubes",
       "Ear tubes placed in the office without general anesthesia, for children from six months and adults. The visit takes 30–45 minutes.",
       "ent-tx-tula",
@@ -361,13 +338,6 @@
       "ent-tx-inspire",
       "center 35%",
       "Man Sleeping Peacefully in Bed Under White Sheets"
-     ],
-     [
-      "BAHA bone-anchored hearing",
-      "A titanium implant behind the ear sends sound through bone to the inner ear, for conductive or mixed loss and single-sided deafness.",
-      "ent-tx-baha",
-      "center 35%",
-      "Hearing Aid Fitting with Adult and Doctor"
      ],
      [
       "Videostroboscopy",
@@ -455,8 +425,7 @@
      "jennifer-bock-hughes-md",
      "sai-challapalli-md",
      "farshid-taghizadeh-md",
-     "james-c-wu-md",
-     "alexis-gandarilla-pa-c"
+     "james-c-wu-md"
     ]
    },
    "reviews": [],
@@ -534,10 +503,6 @@
     {
      "question": "Can I treat sinusitis at home?",
      "answer": "Saline rinses, steam, fluids and decongestants help mild cases. If symptoms are severe, getting worse or lasting more than 10 days, see a doctor."
-    },
-    {
-     "question": "Is a BAHA implant permanent?",
-     "answer": "It’s designed to last, but it can be removed if needed. The implant bonds with the bone behind the ear, and the sound processor is activated once it heals."
     },
     {
      "question": "Who is a candidate for Inspire therapy?",
@@ -1565,25 +1530,11 @@
       "Doctor Examining a Man's Throat with a Tongue Depressor"
      ],
      [
-      "Tongue reduction",
-      "A minimally invasive in-office radiofrequency treatment that firms the base of the tongue.",
-      "sl-tx-tongue",
-      "center 35%",
-      "Medical Team Preparing in Operating Room for Surgery"
-     ],
-     [
       "Inspire therapy",
       "An implant that stimulates the nerve controlling the tongue while you sleep, for moderate to severe sleep apnea when CPAP hasn’t worked.",
       "sl-tx-inspire",
       "center 35%",
       "Serene Couple Sleeping Peacefully in White Bed"
-     ],
-     [
-      "Maxillomandibular advancement",
-      "Surgery that moves the upper and lower jaw forward to open the whole airway.",
-      "sl-tx-mma",
-      "center 35%",
-      "Dentist Examining a Panoramic Dental X-Ray"
      ]
     ],
     "navLabel": "Treatments",
@@ -1641,14 +1592,15 @@
    },
    "team": {
     "eyebrow": "Your sleep team",
-    "heading": "ENT physicians who see sleep patients [sleep physicians and nurse practitioners to add]",
+    "heading": "ENT physicians who treat snoring and sleep apnea",
     "members": [
      "jacob-johnson-md",
      "gerald-kangelaris-md",
      "andrea-h-yeung-md",
-     "lauren-luk-md-fars",
-     "daniel-flis-md",
-     "monica-lee-md"
+     "monica-lee-md",
+     "farshid-taghizadeh-md",
+     "aasif-kazi-md-pharm-d",
+     "james-c-wu-md"
     ]
    },
    "reviews": [],
@@ -1797,7 +1749,7 @@
     "heading": "State-of-the-art care for voice, swallowing and airway",
     "paras": [
      "We specialize in care of the professional voice, transgender voice and communication, voice and swallowing disorders, and airway conditions. Every patient is carefully evaluated and tested before we diagnose and treat.",
-     "Our services run from advanced laryngeal testing and voice and swallowing therapy to office-based laryngeal surgery, minimally invasive microlaryngeal surgery, open laryngeal framework surgery, and gender-affirming voice therapy and surgery."
+     "Our services run from advanced laryngeal testing and voice and swallowing therapy to office-based laryngeal procedures and gender-affirming voice therapy."
     ],
     "glance_title": "Our services",
     "glance": [
@@ -1805,7 +1757,6 @@
      "Voice and swallowing therapy",
      "Office-based laryngeal procedures",
      "Microlaryngeal surgery",
-     "Laryngeal framework surgery",
      "Gender-affirming voice therapy and pitch surgery",
      "Baseline voice exams for performers"
     ],
@@ -2040,13 +1991,6 @@
       "vo-tx-office",
       "center 35%",
       "Medical Professionals in Consultation in Clinical Setting"
-     ],
-     [
-      "Microlaryngeal and framework surgery",
-      "Precise surgery on the vocal folds or the cartilage around them, when therapy isn’t enough.",
-      "vo-tx-surgery",
-      "center 35%",
-      "Surgeons Using Microscope in Hospital Operating Room"
      ]
     ],
     "navLabel": "Treatment",
@@ -2061,12 +2005,10 @@
     "heading": "Find the voice that resonates with who you are",
     "paras": [
      "Passaggio [puh-sah-gee-oh] means a bridge or passageway, and the transition in a singer’s range. It’s our gender-affirming voice and communication program, and the first in the country led by trans and non-binary clinicians.",
-     "Pitch and resonance shape gender perception the most, and therapy can also work on other parts of communication, depending on your goals. Pitch elevation surgery is available with voice therapy, and virtual consultations are offered for patients outside California."
+     "Pitch and resonance shape gender perception the most, and therapy can also work on other parts of communication, depending on your goals. Virtual consultations are offered for patients outside California."
     ],
     "bullets": [
      "Gender-affirming voice and speech therapy",
-     "Pitch elevation voice surgery, with therapy",
-     "Surgery to change the appearance of the neck",
      "Virtual consultations for out-of-state patients",
      "A share of proceeds supports trans community organizations",
      "Shadowing and training for trans and non-binary SLP students"
@@ -2100,8 +2042,9 @@
    },
    "team": {
     "eyebrow": "Your voice team",
-    "heading": "Speech-language pathologists",
+    "heading": "Laryngology and speech-language pathology",
     "members": [
+     "farshid-taghizadeh-md",
      "joshua-d-glasner-mm-ph-d-ccc-slp",
      "joseph-hitchcock-mm-ms"
     ]
@@ -2150,11 +2093,11 @@
     },
     {
      "question": "Do I need surgery to change my voice for gender affirmation?",
-     "answer": "Not necessarily. Voice therapy works on pitch, resonance and more. Pitch elevation surgery is an option, and therapy then helps you adapt."
+     "answer": "Not necessarily. Voice therapy works on pitch, resonance and other parts of communication, and many people reach their goals with therapy alone."
     },
     {
      "question": "Can I get care if I live outside California?",
-     "answer": "Yes, we offer virtual consultations for gender-affirming voice care. Call us to discuss pitch elevation surgery."
+     "answer": "Yes, we offer virtual consultations for gender-affirming voice care."
     }
    ],
    "faqOpen": 2,
@@ -2642,8 +2585,8 @@
       "Portrait of a woman with full, natural cheeks"
      ],
      [
-      "Ear Surgery (Otoplasty)",
-      "Surgical correction of prominent, asymmetric, or structurally abnormal ears, for both adult and pediatric patients. Cosmetic · Dr. Challapalli.",
+      "Earlobe Repair",
+      "Repair of torn, stretched or split earlobes, for patients 16 and older. Cosmetic · Dr. Challapalli.",
       "fp-sx-ear",
       "center 35%",
       "Close-up of a woman's ear"
@@ -3163,9 +3106,8 @@
     "glance_title": "In-office procedures",
     "glance": [
      "Balloon sinuplasty",
-     "ClariFix and LATERA",
+     "ClariFix cryotherapy",
      "Tula ear tubes without general anesthesia",
-     "Tongue reduction for sleep apnea",
      "Turbinate reduction and nasal valve repair",
      "Awake laryngeal procedures",
      "Fine needle aspiration biopsy"
@@ -3183,7 +3125,6 @@
        "Functional endoscopic sinus surgery",
        "Image-guided sinus surgery",
        "Balloon sinuplasty",
-       "PROPEL implants",
        "Septoplasty",
        "Turbinate reduction",
        "Functional rhinoplasty",
@@ -3204,10 +3145,7 @@
        "Ear tubes, including Tula",
        "Tympanoplasty",
        "Mastoidectomy",
-       "Stapedectomy",
-       "BAHA implants",
-       "Eustachian tube balloon dilation",
-       "Atresia repair"
+       "Stapedectomy"
       ],
       "proc_label": "Procedures",
       "more": "Ear, nose & throat →",
@@ -3239,8 +3177,6 @@
        "Inspire implant",
        "UPPP",
        "Uvulectomy",
-       "Tongue reduction",
-       "Maxillomandibular advancement",
        "Airway dilation for stenosis"
       ],
       "proc_label": "Procedures",
@@ -3255,10 +3191,7 @@
       "procedures": [
        "Microlaryngeal surgery",
        "Removal of nodules, polyps and cysts",
-       "Vocal fold medialization",
-       "Laryngeal framework surgery",
-       "Gender-affirming pitch elevation",
-       "Endoscopic Zenker’s surgery"
+       "Vocal fold medialization"
       ],
       "proc_label": "Procedures",
       "more": "Voice & swallowing →",
@@ -3388,11 +3321,10 @@
      "daniel-flis-md",
      "lauren-luk-md-fars",
      "monica-lee-md",
-     "christina-laane-md",
-     "jennifer-bock-hughes-md",
      "aasif-kazi-md-pharm-d",
      "sai-challapalli-md",
-     "james-c-wu-md"
+     "james-c-wu-md",
+     "farshid-taghizadeh-md"
     ]
    },
    "reviews": [],
@@ -3575,6 +3507,10 @@
       "we-c-changes",
       "center 35%",
       "Woman Running in Park on Sunny Day"
+     ],
+     [
+      "Acupuncture",
+      "Felix Meier, L.Ac., sees patients at our Union Square office for sleep problems, migraines and tension headaches, TMJ pain, tinnitus, chronic neck and back pain, stress and anxiety, and more."
      ]
     ],
     "navLabel": "How it works",
@@ -3737,7 +3673,8 @@
       "San Francisco Surgery Center"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "andrea-h-yeung-md",
@@ -3746,7 +3683,7 @@
    "title": "Adult and Pediatric ENT Specialist / Head and Neck Surgeon",
    "offices": [
     "union",
-    "pac"
+    "mateo"
    ],
    "photo": "specialist-andrea-h-yeung-md",
    "bio": [
@@ -3797,7 +3734,8 @@
     "English",
     "Cantonese",
     "Spanish"
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "gerald-kangelaris-md",
@@ -3810,7 +3748,8 @@
    ],
    "photo": "specialist-gerald-kangelaris-md",
    "bio": [
-    "Dr. Gerald Kangelaris is a board certified Otolaryngologist – head and neck surgeon and is the newest member of San Francisco Otolaryngology joining in October 2012. He completed his residency at the University of California San Francisco and holds a special interest in head and neck surgical oncology, thyroid and parathyroid disorders, and diseases of the sinuses and ear."
+    "Dr. Gerald Kangelaris is a board certified Otolaryngologist – head and neck surgeon and joined San Francisco Otolaryngology in October 2012. He completed his residency at the University of California San Francisco and holds a special interest in head and neck surgical oncology, thyroid and parathyroid disorders, and diseases of the sinuses and ear.",
+    "Dr. Kangelaris sees adults and children over 5. He leads our Inspire therapy program for people with obstructive sleep apnea who can’t use CPAP."
    ],
    "sections": [
     {
@@ -3879,7 +3818,8 @@
       "Russell MD, Kangelaris GT. Comparison of L-strut preservation in endonasal and endoscopic septoplasty: a cadaveric study. Int Forum Allergy Rhinol. 2014 Feb;4(2):147-50."
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "daniel-flis-md",
@@ -3893,7 +3833,8 @@
    "photo": "specialist-daniel-flis-md",
    "bio": [
     "Dr. Daniel Flis is a board-certified Otolaryngologist-Head and Neck Surgeon . He completed his residency in Otolaryngology-Head and Neck Surgery in 2015. He completed a fellowship in Head and Neck Surgical Oncology and Endoscopic Skull Base Surgery at the University of California-San Francisco in 2016.",
-    "Dr. Daniel Flis treats a wide variety of adult and pediatric disorders of the head and neck. As a fellowship-trained head and neck cancer surgeon, his expertise includes treatment of benign and malignant tumors of the thyroid, salivary glands, oral cavity, oropharynx, sinonasal tract, skin, among other conditions of the head and neck."
+    "Dr. Daniel Flis treats a wide variety of adult and pediatric disorders of the head and neck. As a fellowship-trained head and neck cancer surgeon, his expertise includes treatment of benign and malignant tumors of the thyroid, salivary glands, oral cavity, oropharynx, sinonasal tract, skin, among other conditions of the head and neck.",
+    "Dr. Flis is not currently accepting new patients for ear concerns; established ear patients, and patients from his previous practice, continue to be seen. New patients with a neck mass or a cancer concern are seen within two weeks."
    ],
    "sections": [
     {
@@ -4007,7 +3948,8 @@
       "Fellow Member, American Academy of Otolaryngology-Head and Neck Surgery"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "lauren-luk-md-fars",
@@ -4055,7 +3997,8 @@
       "(2009 – 2015) Association for Research in Otolaryngology"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "monica-lee-md",
@@ -4106,7 +4049,8 @@
    "languages": [
     "English",
     "Cantonese"
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "douglas-mann-md-mba",
@@ -4117,7 +4061,9 @@
     "union"
    ],
    "photo": "specialist-douglas-mann-md-mba",
-   "bio": [],
+   "bio": [
+    "Dr. Mann sees adults and children for general ENT care in the office, including ear tubes, tongue-tie release, turbinate reduction, steroid injections for the ear and nosebleed cautery. He does not operate in the operating room or treat head and neck cancer."
+   ],
    "sections": [
     {
      "heading": "Education",
@@ -4192,7 +4138,8 @@
       "2019-2021: Vice President, Cape Cod Preferred Physicians"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "aasif-kazi-md-pharm-d",
@@ -4201,11 +4148,13 @@
    "title": "Board Certified Otolaryngologist / Head and Neck Surgeon · Facial Plastic and Reconstructive Surgeon · Head and Neck Oncologic Surgeon · Skull Base Surgeon",
    "offices": [
     "union",
-    "mtnview"
+    "mtnview",
+    "mateo"
    ],
    "photo": "specialist-aasif-kazi-md-pharm-d-portrait",
    "bio": [
-    "Aasif Kazi is a board certified otolaryngologist / head and neck surgeon. After obtaining his Doctor of Pharmacy, he completed medical school at the Medical College of Georgia. He went on to complete his residency in otolaryngology / head and neck at Virginia Commonwealth University. He is one of the few otolaryngologists to have undergone further specialization in endoscopic skull base surgery, facial plastic and reconstructive surgery, and advanced head and neck oncology with microvascular reconstruction at Loma Linda University. He treats a wide variety of adult and pediatric disorders including tumors of the thyroid and parathyroid glands, salivary gland tumors, sino-nasal tumors as well as other benign and malignant conditions of the head and neck. His expertise lies in complex head and neck reconstruction including free flap reconstruction of the head and neck, cosmetic and functional rhinoplasty, facial reanimation, and skull base reconstruction."
+    "Aasif Kazi is a board certified otolaryngologist / head and neck surgeon. After obtaining his Doctor of Pharmacy, he completed medical school at the Medical College of Georgia. He went on to complete his residency in otolaryngology / head and neck at Virginia Commonwealth University. He is one of the few otolaryngologists to have undergone further specialization in endoscopic skull base surgery, facial plastic and reconstructive surgery, and advanced head and neck oncology with microvascular reconstruction at Loma Linda University. He treats a wide variety of adult and pediatric disorders including tumors of the thyroid and parathyroid glands, salivary gland tumors, sino-nasal tumors as well as other benign and malignant conditions of the head and neck. His expertise lies in complex head and neck reconstruction including free flap reconstruction of the head and neck, cosmetic and functional rhinoplasty, facial reanimation, and skull base reconstruction.",
+    "New patients with a head and neck mass or a cancer concern are seen within two weeks."
    ],
    "sections": [
     {
@@ -4241,7 +4190,8 @@
       "El Camino Health"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "christina-laane-md",
@@ -4292,7 +4242,8 @@
       "University of California San Francisco"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "jennifer-bock-hughes-md",
@@ -4343,7 +4294,8 @@
       "University of California San Francisco"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "sai-challapalli-md",
@@ -4352,13 +4304,13 @@
    "title": "Otolaryngologist – Head and Neck Surgeon Fellowship Trained Facial Plastic",
    "offices": [
     "union",
-    "mateo",
-    "sonoma"
+    "mateo"
    ],
    "photo": "specialist-sai-challapalli-md",
    "bio": [
     "Sai Challapalli (she/her) is an Otolaryngology/Head and Neck Surgeon and fellowship-trained Facial Plastic and Reconstructive surgeon. She completed residency at the University of Texas Health Sciences Center in Houston in 2023. She then completed a fellowship at the Washington University in St Louis in 2024 and subsequently joined San Francisco Otolaryngology.",
-    "She treats a wide variety of disorders of the head and neck. As a fellowship trained aesthetics and reconstructive surgeon, her clinical interests include cosmetic/functional rhinoplasty, facial rejuvenation (botox/filler, face lift, brow lift, blepharoplasty, fat transfer), facial reconstruction of skin cancer defects, and facial trauma."
+    "She treats a wide variety of disorders of the head and neck. As a fellowship trained aesthetics and reconstructive surgeon, her clinical interests include cosmetic/functional rhinoplasty, facial rejuvenation (botox/filler, face lift, brow lift, blepharoplasty, fat transfer), facial reconstruction of skin cancer defects, and facial trauma.",
+    "Dr. Challapalli sees patients aged 16 and older and is not currently accepting new patients for ear concerns."
    ],
    "sections": [
     {
@@ -4394,7 +4346,8 @@
       "University of California, SF"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "farshid-taghizadeh-md",
@@ -4412,7 +4365,8 @@
     "Dr. Taghizadeh completed his medical degree and otolaryngology training at Oregon Health & Science University, where he was recognized with multiple awards for clinical excellence, research, and surgical skill. Having worked within healthcare systems in different countries and in diverse roles—from physical therapy to research—he brings a broad perspective and a commitment to accessible, culturally sensitive care. He is also passionate about integrating innovative, modern technology into ENT practice to enhance patient outcomes.",
     "Outside of medicine, Dr. Taghizadeh enjoys spending time with his family, cooking, music, calligraphy, and hands-on projects. He is fluent in English and Farsi."
    ],
-   "sections": []
+   "sections": [],
+   "newPatients": "yes"
   },
   {
    "slug": "opal-gupta-md-facaai-faaaai",
@@ -4898,7 +4852,8 @@
    "bio": [
     "Angela Smith has been a physical therapist since 1996. She completed her Bachelor of Science in health sciences and Master of Science in physical therapy at Boston University. Angela specializes in the treatment of dizziness, vertigo and imbalance related to vestibular dysfunction, vestibular migraines, post-concussion syndrome and other brain injuries. She treats TMJ as well as spinal and orthopedic dysfunction."
    ],
-   "sections": []
+   "sections": [],
+   "newPatients": "yes"
   },
   {
    "slug": "joshua-d-glasner-mm-ph-d-ccc-slp",
@@ -4965,16 +4920,18 @@
       "1. Perna, N., & Glasner, J.D. (commissioned). Online Teaching of Voice. In J. Nix & L. Scearce (Eds.), The Oxford Handbook of Vocal Pedagogy. Oxford University Press."
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "joseph-hitchcock-mm-ms",
-   "name": "Joseph Hitchcock, M.M., M.S.",
+   "name": "Joseph Hitchcock, M.M., M.S., CCC-SLP",
    "role": "Speech-language pathologist · voice, swallowing & upper airway",
    "title": "Speech-Language Pathologist",
    "offices": [
     "union",
-    "mateo"
+    "mateo",
+    "marin"
    ],
    "photo": "specialist-joseph-hitchcock-mm-ms",
    "bio": [
@@ -5005,7 +4962,8 @@
       "Daşdöğen, Ü., & Hitchcock, J. (2026). The Effects of Visual Input in Virtual Reality on Voice Production: Comparing Trained Singers and Untrained Speakers. Journal of Voice . https://doi.org/10.1016/j.jvoice.2026.01.001"
      ]
     }
-   ]
+   ],
+   "newPatients": "yes"
   },
   {
    "slug": "james-c-wu-md",
@@ -5017,7 +4975,8 @@
    ],
    "photo": "specialist-james-c-wu-md",
    "bio": [
-    "Dr. James C. Wu is a double board-certified otolaryngologist and facial plastic and reconstructive surgeon with more than 25 years of experience. He has a special interest in helping patients breathe better and focuses on the comprehensive evaluation and surgical treatment of nasal obstruction. By combining his expertise in nasal function with advanced training in facial plastic surgery, Dr. Wu carefully considers both breathing and appearance when developing an individualized treatment plan. He performs procedures such as septoplasty, turbinate reduction, nasal valve repair, functional rhinoplasty, and minimally invasive treatments for nasal obstruction and rhinorrhea. Dr. Wu’s goal is simple: to help each patient breathe more comfortably, sleep better, and improve their quality of life."
+    "Dr. James C. Wu is a double board-certified otolaryngologist and facial plastic and reconstructive surgeon with more than 25 years of experience. He has a special interest in helping patients breathe better and focuses on the comprehensive evaluation and surgical treatment of nasal obstruction. By combining his expertise in nasal function with advanced training in facial plastic surgery, Dr. Wu carefully considers both breathing and appearance when developing an individualized treatment plan. He performs procedures such as septoplasty, turbinate reduction, nasal valve repair, functional rhinoplasty, and minimally invasive treatments for nasal obstruction and rhinorrhea. Dr. Wu’s goal is simple: to help each patient breathe more comfortably, sleep better, and improve their quality of life.",
+    "Dr. Wu sees adults and teens aged 13 and older, and speaks Mandarin."
    ],
    "sections": [
     {
@@ -5035,36 +4994,11 @@
       "Fellowship, Facial Plastic and Reconstructive Surgery / Craniomaxillofacial and Skull Base Surgery, St. Luke’s Roosevelt Hospital Center for Cranial Base Surgery, Columbia University College of Physicians and Surgeons"
      ]
     }
-   ]
-  },
-  {
-   "slug": "alexis-gandarilla-pa-c",
-   "name": "Alexis Gandarilla, PA-C",
-   "role": "Physician assistant · ENT",
-   "title": "Board-Certified Physician Assistant",
-   "offices": [
-    "marin"
    ],
-   "photo": "specialist-alexis-gandarilla-pa-c",
-   "bio": [
-    "Alexis Gandarilla, PA-C is a board-certified Physician Assistant specializing in Otolaryngology. She joined SH Medical in April 2026 and brings more than seven years of clinical experience in Internal Medicine and Primary Care, with a focused background in ENT care.",
-    "Alexis treats adult patients with a wide range of ear, nose, and throat conditions, including sinus disease, hearing concerns, cerumen impaction, and throat-related disorders. She is committed to providing compassionate, patient-centered care and values helping patients better understand their diagnoses and treatment options."
-   ],
-   "sections": [
-    {
-     "heading": "Education & Training",
-     "items": [
-      "Master of Science in Biomedical Sciences in Physician Assistant Studies — University of Toledo",
-      "Bachelor of Science — Santa Clara University"
-     ]
-    },
-    {
-     "heading": "Certifications & Licensure",
-     "items": [
-      "Board Certified Physician Assistant — National Commission on Certification of Physician Assistants (NCCPA)",
-      "California State Physician Assistant License"
-     ]
-    }
+   "newPatients": "yes",
+   "languages": [
+    "English",
+    "Mandarin"
    ]
   },
   {
@@ -5080,9 +5014,11 @@
     "Felix is a licensed acupuncturist at SH Medical, specializing in orthopedic, sports, and community-based care. He earned his Master of Science in Traditional Chinese Medicine from the Acupuncture & Integrative Medicine College, Berkeley (AIMC Berkeley), where he trained in classical Five Element and channel-based diagnosis alongside contemporary biomedical science.",
     "Felix’s clinical background includes work with UC Berkeley Athletics Orthopedics and the Santa Rosa Community Clinic, in addition to maintaining his own private practice. This experience has shaped a treatment approach that draws equally on classical TCM theory and modern musculoskeletal science.",
     "A competitive masters rower, Felix also coaches adult novice and middle school development rowers at the Marin Rowing Association. Combined with earlier experience as a personal trainer, this gives him a practical, movement-first perspective on musculoskeletal care that informs how he works with patients recovering from injury or managing chronic pain.",
-    "Felix believes that community, movement, and education are among the most powerful tools for healing, and he brings that philosophy to every patient interaction."
+    "Felix believes that community, movement, and education are among the most powerful tools for healing, and he brings that philosophy to every patient interaction.",
+    "Felix sees patients for sleep problems and insomnia, migraines and tension headaches, TMJ pain, tinnitus, dizziness alongside other treatment, chronic neck and back pain, fibromyalgia, stress and anxiety, nausea during chemotherapy and menopause symptoms."
    ],
-   "sections": []
+   "sections": [],
+   "newPatients": "yes"
   }
  ],
  "offices": [
@@ -5090,7 +5026,7 @@
    "slug": "union",
    "name": "Union Square",
    "region": "San Francisco",
-   "street": "450 Sutter Street, Suites 933, 936, 1139 & 1400",
+   "street": "450 Sutter Street, Suites 933, 936, 1139, 1400 & 1404",
    "city": "San Francisco, CA 94108",
    "phone": "(415) 362-5443",
    "note": "Our home since 1945 · a 1929 Art Deco landmark",

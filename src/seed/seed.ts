@@ -97,6 +97,7 @@ for (const s of content.specialists) {
       photo: media(s.photo),
       offices: offices(s.offices),
       languages: s.languages,
+      newPatients: (s as { newPatients?: 'yes' | 'no' }).newPatients,
       bio: texts(s.bio),
       sections: s.sections,
     },

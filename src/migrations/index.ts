@@ -26,6 +26,7 @@ import * as migration_20261112_180000_wellness_office from './20261112_180000_we
 import * as migration_20261202_233906_program_photos from './20261202_233906_program_photos';
 import * as migration_20261203_120000_department_photos from './20261203_120000_department_photos';
 import * as migration_20261203_160000_department_overviews from './20261203_160000_department_overviews';
+import * as migration_20261218_120000_provider_directory from './20261218_120000_provider_directory';
 
 export const migrations = [
   {
@@ -167,5 +168,10 @@ export const migrations = [
     up: migration_20261203_160000_department_overviews.up,
     down: migration_20261203_160000_department_overviews.down,
     name: '20261203_160000_department_overviews'
+  },
+  {
+    up: migration_20261218_120000_provider_directory.up,
+    down: migration_20261218_120000_provider_directory.down,
+    name: '20261218_120000_provider_directory',
   },
 ];
