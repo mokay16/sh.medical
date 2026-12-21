@@ -2486,7 +2486,7 @@
    "shortBrand": "SH Facial Plastics",
    "eyebrow": "Fellowship-trained · Board-certified · San Francisco",
    "headline": "Expert surgical care. *Exceptional* results.",
-   "intro": "Facial plastic & reconstructive surgery, head & neck oncology, and advanced cosmetic procedures, led by fellowship-trained surgeons at SH Medical.",
+   "intro": "Facial plastic & reconstructive surgery and advanced cosmetic procedures, led by fellowship-trained surgeons at SH Medical.",
    "phone": "(415) 362-5443",
    "phoneLabel": "Facial Plastics",
    "bookLabel": "Book a consultation",
@@ -2528,7 +2528,7 @@
     "eyebrow": "Surgical services",
     "heading": "Procedures & Conditions We Treat",
     "paras": [
-     "Our fellowship-trained surgeons perform a full spectrum of facial plastic, reconstructive, head & neck oncologic, and skull base procedures.",
+     "Our fellowship-trained surgeons perform a full spectrum of cosmetic and reconstructive facial plastic surgery, from rhinoplasty and facelifts to facial reconstruction and hair restoration.",
      "Outpatient surgery is performed at Campus Surgery Center, Pacific Heights, SF Surgery Center, Presidio Surgery Center, CPMC, UCSF, and MarinHealth."
     ],
     "glance_title": "Procedures",
@@ -2536,8 +2536,7 @@
      "Rhinoplasty",
      "Facelift",
      "Blepharoplasty",
-     "Head & Neck Oncology",
-     "Skull Base Surgery",
+     "Hair Restoration",
      "Free Flap Reconstruction",
      "Facial Reanimation"
     ],
@@ -2547,7 +2546,7 @@
     "navLabel": "Surgical services",
     "eyebrow": "Full spectrum surgical care",
     "heading": "Surgical services",
-    "lede": "Fellowship-trained surgeons performing cosmetic, reconstructive, oncologic, and skull base procedures across San Francisco and the Bay Area.",
+    "lede": "Fellowship-trained surgeons performing cosmetic and reconstructive procedures across San Francisco and the Bay Area.",
     "items": [
      [
       "Rhinoplasty",
@@ -2592,6 +2591,13 @@
       "Close-up of a woman's ear"
      ],
      [
+      "Hair Restoration",
+      "Medical therapy for hair loss, and FUE and FUT hair transplantation for natural-looking density. Cosmetic · Dr. Challapalli.",
+      "fp-sx-hair",
+      "center 30%",
+      "A clinician examines a smiling man’s hairline during a hair restoration consultation"
+     ],
+     [
       "Free Flap Reconstruction",
       "Complex microvascular reconstruction of the head and neck following tumor resection or trauma. Advanced subspecialty training at Loma Linda University. Reconstructive · Dr. Kazi.",
       "fp-sx-flap",
@@ -2611,27 +2617,6 @@
       "fp-sx-reanim",
       "center 28%",
       "A woman with a broad, even smile"
-     ],
-     [
-      "Head & Neck Oncology",
-      "Surgical management of head and neck cancers including thyroid, salivary gland, sino-nasal tumors, and other malignant conditions. Oncologic · Dr. Kazi.",
-      "fp-sx-onc",
-      "center 50%",
-      "A doctor reviewing scans on a tablet"
-     ],
-     [
-      "Skull Base Surgery",
-      "Endoscopic skull base surgery for tumors and complex lesions. Advanced subspecialty fellowship training at Loma Linda University. Oncologic · Dr. Kazi.",
-      "fp-sx-skull",
-      "center 22%",
-      "A surgeon holding an endoscope in the operating room"
-     ],
-     [
-      "Thyroid & Parathyroid Surgery",
-      "Surgical management of thyroid nodules, cancer, and parathyroid disorders. Salivary gland tumors and benign and malignant conditions of the head and neck. Oncologic · Dr. Kazi.",
-      "fp-sx-thyroid",
-      "center 35%",
-      "A woman gently touching the front of her neck"
      ]
     ],
     "image": "fp-surgery-loupes",
@@ -2642,7 +2627,7 @@
     "navLabel": "Aesthetic services",
     "eyebrow": "Non-surgical · Aesthetic services",
     "heading": "Aesthetic services",
-    "lede": "Rejuvenation without surgery, from neuromodulators and fillers to laser, microneedling and medical-grade skin care.",
+    "lede": "Rejuvenation without surgery, from neuromodulators and fillers to laser and microneedling.",
     "items": [
      [
       "Neuromodulators",
@@ -2678,27 +2663,6 @@
       "tx-laser",
       "center 35%",
       "Profile of a woman with smooth, glowing skin"
-     ],
-     [
-      "Lip Augmentation",
-      "Precision filler for natural-looking volume and definition.",
-      "tx-lips",
-      "center 40%",
-      "A precise lip filler injection"
-     ],
-     [
-      "Fat Injections",
-      "Long-lasting facial volume, combined with PRP for best results.",
-      "tx-fat",
-      "center 40%",
-      "A gloved practitioner treats a patient's cheek with an injection"
-     ],
-     [
-      "Medical-grade skin & hair care",
-      "SkinMedica® skin care protocols and Hair Smart products for healthier skin, hair and scalp.",
-      "tx-skincare",
-      "center 30%",
-      "A woman in a robe applies a skin care serum at the mirror"
      ]
     ],
     "image": "fp-aesthetic",
@@ -2713,7 +2677,6 @@
      "[Before-and-after photos, with patient consent, to be supplied by SH Medical.]"
     ],
     "chips": [
-     "Lip augmentation",
      "Liquid facelift",
      "Under-eye rejuvenation"
     ],
@@ -2815,7 +2778,7 @@
      {
       "image": "fp-skincare",
       "alt": "A woman applies cream to her cheek",
-      "caption": "Medical-grade skin care",
+      "caption": "Skin rejuvenation",
       "position": "center 35%"
      }
     ]
@@ -2825,7 +2788,7 @@
    "results": {
     "eyebrow": "Results",
     "heading": "Before and after",
-    "intro": "Natural-looking results from our aesthetic treatments, from smoother skin around the eyes to fuller lips.",
+    "intro": "Natural-looking results from rhinoplasty, facial rejuvenation and non-surgical treatments.",
     "pendingNote": "We’re gathering before-and-after photos from our patients, shared with their written consent. Ask to see examples at your consultation.",
     "pairs": [
      {
@@ -2837,11 +2800,6 @@
       "image": "ba-profile",
       "caption": "Profile & jawline",
       "alt": "Before and after: side profile of a woman, with a firmer cheek and jawline after treatment"
-     },
-     {
-      "image": "ba-lips",
-      "caption": "Lips",
-      "alt": "Before and after: a woman's lips, fuller and more defined after treatment"
      }
     ]
    },
@@ -2940,8 +2898,8 @@
       "Woman Examining Skin with Dermatoscope in Office"
      ],
      [
-      "Injectables and skin care",
-      "Botox®, Dysport®, dermal fillers and SkinMedica® regimens with our facial plastics team.",
+      "Injectables",
+      "Botox®, Dysport® and dermal fillers with our facial plastics team.",
       "de-c-injectables",
       "center 35%",
       "Dropper Bottles for Cosmetics, Essential Oils, Skincare"
@@ -4158,6 +4116,14 @@
    ],
    "sections": [
     {
+     "heading": "Head & Neck Oncology and Skull Base Surgery",
+     "items": [
+      "Head and neck oncology: surgical management of head and neck cancers, including thyroid, salivary gland and sino-nasal tumors, and other malignant conditions.",
+      "Skull base surgery: endoscopic surgery for skull base tumors and complex lesions, with advanced fellowship training at Loma Linda University.",
+      "Thyroid and parathyroid surgery: thyroid nodules, thyroid cancer and parathyroid disorders."
+     ]
+    },
+    {
      "heading": "Education/Training",
      "items": [
       "Loma Linda University Medical Center 2023-2024",
@@ -4301,15 +4267,15 @@
    "slug": "sai-challapalli-md",
    "name": "Sai Challapalli, MD",
    "role": "Head & neck surgeon · Facial plastics",
-   "title": "Otolaryngologist – Head and Neck Surgeon Fellowship Trained Facial Plastic",
+   "title": "Board-Certified Otolaryngologist – Head and Neck Surgeon · Fellowship-Trained Facial Plastic and Reconstructive Surgeon",
    "offices": [
     "union",
     "mateo"
    ],
    "photo": "specialist-sai-challapalli-md",
    "bio": [
-    "Sai Challapalli (she/her) is an Otolaryngology/Head and Neck Surgeon and fellowship-trained Facial Plastic and Reconstructive surgeon. She completed residency at the University of Texas Health Sciences Center in Houston in 2023. She then completed a fellowship at the Washington University in St Louis in 2024 and subsequently joined San Francisco Otolaryngology.",
-    "She treats a wide variety of disorders of the head and neck. As a fellowship trained aesthetics and reconstructive surgeon, her clinical interests include cosmetic/functional rhinoplasty, facial rejuvenation (botox/filler, face lift, brow lift, blepharoplasty, fat transfer), facial reconstruction of skin cancer defects, and facial trauma.",
+    "Sai Challapalli (she/her) is a board-certified Otolaryngology/Head and Neck Surgeon and fellowship-trained Facial Plastic and Reconstructive surgeon. She completed residency at the University of Texas Health Sciences Center in Houston in 2023. She then completed a fellowship at the Washington University in St Louis in 2024 and subsequently joined San Francisco Otolaryngology.",
+    "She treats a wide variety of disorders of the head and neck. As a fellowship trained aesthetics and reconstructive surgeon, her clinical interests include cosmetic/functional rhinoplasty, facial rejuvenation (botox/filler, face lift, brow lift, blepharoplasty, fat transfer), facial reconstruction of skin cancer defects, facial trauma, and hair restoration.",
     "Dr. Challapalli sees patients aged 16 and older and is not currently accepting new patients for ear concerns."
    ],
    "sections": [

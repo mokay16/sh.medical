@@ -28,6 +28,7 @@ import * as migration_20261203_120000_department_photos from './20261203_120000_
 import * as migration_20261203_160000_department_overviews from './20261203_160000_department_overviews';
 import * as migration_20261218_120000_provider_directory from './20261218_120000_provider_directory';
 import * as migration_20261218_140000_surgery_count from './20261218_140000_surgery_count';
+import * as migration_20261221_120000_facial_plastics_feedback from './20261221_120000_facial_plastics_feedback';
 
 export const migrations = [
   {
@@ -179,5 +180,10 @@ export const migrations = [
     up: migration_20261218_140000_surgery_count.up,
     down: migration_20261218_140000_surgery_count.down,
     name: '20261218_140000_surgery_count',
+  },
+  {
+    up: migration_20261221_120000_facial_plastics_feedback.up,
+    down: migration_20261221_120000_facial_plastics_feedback.down,
+    name: '20261221_120000_facial_plastics_feedback',
   },
 ];
