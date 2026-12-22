@@ -63,7 +63,7 @@ export function DeptHeader({ d }: { d: Department }) {
             </a>
             <Link className="utility-extra utility-home" href="/">
               <Image src="/brand/sh-medical-logo.png" alt="" width={22} height={22} />
-              Part of SH Medical
+              A division of SH Medical
             </Link>
           </div>
         </div>
@@ -156,7 +156,7 @@ export function DeptFooter({ d }: { d: Department }) {
         <div className="footer-bottom">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <Image src="/brand/sh-medical-logo-white.png" alt="SH Medical" width={36} height={36} />
-            {d.brand} is part of SH Medical. If this is a medical emergency, call 911.
+            {d.brand} is a division of SH Medical. If this is a medical emergency, call 911.
           </div>
           <div>Privacy · Non-discrimination · Accessibility</div>
         </div>

@@ -224,6 +224,11 @@ export function OfficeFinder({ offices, cares, initialQuery = '', initialCare = 
               No offices match. <button type="button" className="link-button" onClick={() => { setCare(''); setSubmitted(''); setQuery(''); setOrigin(null) }}>Show all offices</button>
             </p>
           ) : null}
+          <p className="meta photo-credit">
+            Union Square photo: BrokenSphere,{' '}
+            <a href="https://commons.wikimedia.org/wiki/File:450_Sutter_St._main_entrance_1.JPG">450 Sutter St. main entrance</a>,{' '}
+            <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.
+          </p>
         </div>
       </section>
     </>

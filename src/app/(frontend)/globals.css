@@ -2407,9 +2407,10 @@ a.card:hover {
   align-items: start;
 }
 .portrait-frame {
-  background: var(--sand);
-  border-radius: 32px;
-  padding: 28px;
+  /* the photo stands on its own: no coloured frame around it */
+  background: none;
+  border-radius: 0;
+  padding: 0;
 }
 .portrait-frame img {
   width: 100%;
@@ -5234,4 +5235,14 @@ html.motion .reveal.is-in {
 .hero-specialties a:hover,
 .hero-specialties a:focus-visible {
   text-decoration: underline;
+}
+
+/* Small credit line for photos used under Creative Commons licences */
+.photo-credit {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.photo-credit a {
+  color: inherit;
 }
