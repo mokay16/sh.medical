@@ -225,9 +225,11 @@ export function OfficeFinder({ offices, cares, initialQuery = '', initialCare = 
             </p>
           ) : null}
           <p className="meta photo-credit">
-            Union Square photo: BrokenSphere,{' '}
+            Photos via Wikimedia Commons: Union Square by BrokenSphere,{' '}
             <a href="https://commons.wikimedia.org/wiki/File:450_Sutter_St._main_entrance_1.JPG">450 Sutter St. main entrance</a>,{' '}
-            <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.
+            <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; California Street by Pi.1415926535,{' '}
+            <a href="https://commons.wikimedia.org/wiki/File:California_Street_in_Laurel_Heights,_March_2019.JPG">California Street in Laurel Heights</a>,{' '}
+            <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
           </p>
         </div>
       </section>

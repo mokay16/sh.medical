@@ -30,6 +30,8 @@ import * as migration_20261218_120000_provider_directory from './20261218_120000
 import * as migration_20261218_140000_surgery_count from './20261218_140000_surgery_count';
 import * as migration_20261221_120000_facial_plastics_feedback from './20261221_120000_facial_plastics_feedback';
 import * as migration_20261223_120000_union_photo_division from './20261223_120000_union_photo_division';
+import * as migration_20261223_140000_calst_photo from './20261223_140000_calst_photo';
+import * as migration_20261223_160000_provider_headshots from './20261223_160000_provider_headshots';
 
 export const migrations = [
   {
@@ -191,5 +193,15 @@ export const migrations = [
     up: migration_20261223_120000_union_photo_division.up,
     down: migration_20261223_120000_union_photo_division.down,
     name: '20261223_120000_union_photo_division',
+  },
+  {
+    up: migration_20261223_140000_calst_photo.up,
+    down: migration_20261223_140000_calst_photo.down,
+    name: '20261223_140000_calst_photo',
+  },
+  {
+    up: migration_20261223_160000_provider_headshots.up,
+    down: migration_20261223_160000_provider_headshots.down,
+    name: '20261223_160000_provider_headshots',
   },
 ];

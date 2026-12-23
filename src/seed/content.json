@@ -4018,7 +4018,7 @@
    "offices": [
     "union"
    ],
-   "photo": "specialist-douglas-mann-md-mba",
+   "photo": "specialist-douglas-mann-md-mba-2026",
    "bio": [
     "Dr. Mann sees adults and children for general ENT care in the office, including ear tubes, tongue-tie release, turbinate reduction, steroid injections for the ear and nosebleed cautery. He does not operate in the operating room or treat head and neck cancer."
    ],
@@ -4219,7 +4219,7 @@
    "offices": [
     "mateo"
    ],
-   "photo": "specialist-jennifer-bock-hughes-md",
+   "photo": "specialist-jennifer-bock-hughes-md-2026",
    "bio": [
     "Dr. Jennifer Bock Hughes is a board certified Otolaryngologist – head and neck surgeon, and a volunteer clinical faculty member at UCSF. Dr. Bock Hughes joined San Francisco Otolaryngology in 2024 but has been in practice since 1994. Dr. Bock Hughes was the president of Ear, Nose, and Throat Associates of San Mateo from 1994 to 2024."
    ],
@@ -4342,7 +4342,7 @@
    "offices": [
     "union"
    ],
-   "photo": "specialist-opal-gupta-md-facaai-faaaai",
+   "photo": "specialist-opal-gupta-md-facaai-faaaai-2026",
    "bio": [
     "Dr. Opal Gupta is a pediatric allergist and immunologist in San Francisco, CA. Originally from Chicago, Illinois, Dr. Gupta joined San Francisco Otolaryngology Medical Group in December 2018."
    ],
@@ -4421,7 +4421,7 @@
    "offices": [
     "marin"
    ],
-   "photo": "specialist-michael-roberts-md",
+   "photo": "specialist-michael-roberts-md-2026",
    "bio": [],
    "sections": []
   },
@@ -4433,7 +4433,7 @@
    "offices": [
     "castro"
    ],
-   "photo": "specialist-mike-main-md",
+   "photo": "specialist-mike-main-md-2026",
    "bio": [
     "My name is Dr. Mike Main, an allergist and immunologist located in San Francisco, California. I am a recent graduate of the Stanford University Allergy and Immunology fellowship, having previously completed my medical school education at the New York University Grossman School of Medicine and internal medicine residency at Vanderbilt University Medical Center, where I also earned a certification in LGBTQ+ healthcare. I am thrilled to be part of San Francisco Allergy, Asthma and Immunology and to take care of conditions that can significantly hamper your quality of life, including asthma, food allergies, eczema, seasonal allergies, and chronic rhinosinusitis."
    ],
@@ -4520,7 +4520,7 @@
     "castro",
     "pac"
    ],
-   "photo": "specialist-stephanie-johannes-md",
+   "photo": "specialist-stephanie-johannes-md-2026",
    "bio": [
     "Dr. Stephanie Johannes is a board-certified allergist and immunologist in San Francisco, California. Dr. Johannes earned her medical degree at UCSF and completed residency in Pediatrics at Duke University. She completed fellowship in adult and pediatric Allergy and Immunology at the University of Colorado including training in cutting edge food allergy management at the Food Challenge and Research Unit at Children’s Hospital Colorado. Prior to medical training, Dr. Johannes earned a masters degree in molecular genetics and worked in translational immunology research at UCSF.",
     "Dr. Johannes has a particular interest in working with infants, children, and families with food allergy, skin allergy, hives, eczema, and seasonal allergies. Additionally, she provides care for adults and children with asthma, chronic rhinosinusitis, and other allergic and immunologic disorders. Dr. Johannes emphasizes a collaborative approach, empowering patients to actively participate in their health and wellness. Outside of the clinic, Dr. Johannes loves biking, hiking, and traveling with her husband and three kids."
@@ -4556,7 +4556,7 @@
    "offices": [
     "union"
    ],
-   "photo": "specialist-conny-lu-md",
+   "photo": "specialist-conny-lu-md-2026",
    "bio": [
     "Dr. Conny Lu is a board certified allergist and immunologist who strives to integrate evidence-based medicine with patients’ preferences, lifestyle, and goals. Her aim is to provide the highest quality of care across the spectrum of allergy and immunology for patients of all ages.",
     "She earned her undergraduate degree in Biology from Washington University in St. Louis before returning home to New York City to obtain her medical degree at SUNY Downstate. Her training then brought her to the West Coast, where she completed a residency in Pediatrics at Children’s Hospital Los Angeles. Most recently, she completed a fellowship in Allergy and Immunology at UCSF.",
@@ -4589,7 +4589,7 @@
    "offices": [
     "mateo"
    ],
-   "photo": "specialist-steven-machtinger-md",
+   "photo": "specialist-steven-machtinger-md-2026",
    "bio": [
     "Born in Brooklyn, New York, Dr. Steven Machtinger received his MD degree at the University of Pittsburgh before he and his wife, Karen, headed west. Following pediatric internship at the University of California, Irvine he served as a general practitioner on the Warm Springs Reservation in central Oregon. Dr. Machtinger completed residency in pediatrics and fellowship in allergy, immunology, and respiratory diseases at Stanford. Since completion of training, he has been in private practice in the San Mateo County. He is a past-president of the Western Society of Allergy, Asthma and Immunology and current president of the Allergy, Asthma, and Immunology Foundation of Northern California. He is a clinical adjunct associate professor at Stanford where he mentors fellows in allergy and immunology. Away from medicine he enjoys walking his corgi, playing guitar and spending quality time with his wife, son, daughter, and their families."
    ],
@@ -5034,8 +5034,8 @@
    "phone": null,
    "lat": 37.787866,
    "lng": -122.4440261,
-   "photo": "office-calst",
-   "photoAlt": "Laurel Hill Playground lawn, with the Golden Gate Bridge in the distance"
+   "photo": "office-calst-street",
+   "photoAlt": "California Street in Laurel Heights on a sunny day, with a Muni bus heading downtown"
   },
   {
    "slug": "mateo",
