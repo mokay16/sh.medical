@@ -5225,7 +5225,7 @@
   {
    "slug": "wendy-zhu",
    "name": "Wendy Zhu",
-   "jobTitle": "Physician Assistant · Clinical Research",
+   "jobTitle": "Healthcare Operations Administrator",
    "photo": "staff-wendy-zhu-2026",
    "bio": [
     "Wendy’s journey with SH Medical began as a dedicated medical assistant and scribe, where she showcased her passion for healthcare. Wendy pursued her degree at the University of Washington, and returned to SH Medical in 2023 after graduating her PA program. Wendy has seamlessly transitioned into her new role, blending her past experiences with newfound knowledge.",
@@ -5237,17 +5237,17 @@
   {
    "slug": "sally-weiss",
    "name": "Sally Weiss",
-   "jobTitle": "Patient Care Concierge, Audiology",
+   "jobTitle": "Healthcare Department Manager",
    "photo": "staff-sally-weiss",
    "bio": [
-    "Sally Weiss joined SH Medical almost 30 years ago when there were less than 5 providers and only one location. She has dedicated her professional life to the audiology field and works daily as the Patient Care Concierge of our audiology department. In her time with SH Medical, Sally has worked in almost every position and helped to hire and onboard more than half of our providers. She has helped to build our practice into what it is today and uses her extensive knowledge of healthcare management and hearing health to provide the best possible experience for our patients and staff."
+    "Sally Weiss joined SH Medical almost 30 years ago when there were less than 5 providers and only one location. She has dedicated her professional life to the audiology field and works daily as a Healthcare Department Manager at SH Medical. In her time with SH Medical, Sally has worked in almost every position and helped to hire and onboard more than half of our providers. She has helped to build our practice into what it is today and uses her extensive knowledge of healthcare management and hearing health to provide the best possible experience for our patients and staff."
    ],
    "order": 3
   },
   {
    "slug": "joyce-carter-zeigler",
    "name": "Joyce Carter-Zeigler",
-   "jobTitle": "",
+   "jobTitle": "Healthcare Department Manager, Audiology",
    "photo": "staff-joyce-carter-zeigler",
    "bio": [
     "I was born and raised in Berkeley, CA. I received my LPN degree from Norfolk Medical College in Norfolk, VA. I received my BA in Healthcare Management from Cal State Hayward and my MS in HR Management from USC. I have over 15 years of combined expertise in the medical field, including managing high-performing practices, human resources management, and revenue cycle management. I partnered with the physicians of the practice to develop business strategies, formulate budgets, and manage daily operations. I am also involved in medical missions with my church, donating my time and expertise in clinics and hospitals. I have been to Haiti, the Dominican Republic, and Africa. I enjoy spending time with my family and showing dogs on the weekend."
@@ -5255,12 +5255,20 @@
    "order": 4
   },
   {
+   "slug": "julie-austin",
+   "name": "Julie Austin",
+   "jobTitle": "Healthcare Department Manager, ENT",
+   "photo": null,
+   "bio": [],
+   "order": 4.5
+  },
+  {
    "slug": "jason-gomes",
    "name": "Jason Gomes",
-   "jobTitle": "Billing & EHR Manager",
+   "jobTitle": "Billing & Surgery Manager",
    "photo": "staff-jason-gomes",
    "bio": [
-    "Jason Gomes came to SH Medical over 7 years ago and has over 15 years of experience in billing with knowledge in Radiology, Allergy, Audiology and ENT. He is the Billing and EHR Manager for the practice, overseeing AR and communicating denials and trends to providers for improved coding and billing feedback. Jason works hard to ensure the best billing experience possible for patients and SH Medical."
+    "Jason Gomes came to SH Medical over 7 years ago and has over 15 years of experience in billing with knowledge in Radiology, Allergy, Audiology and ENT. He is the Billing & Surgery Manager for the practice, overseeing AR and communicating denials and trends to providers for improved coding and billing feedback. Jason works hard to ensure the best billing experience possible for patients and SH Medical."
    ],
    "order": 5
   },
@@ -5277,7 +5285,7 @@
   {
    "slug": "heather-olk",
    "name": "Heather Olk",
-   "jobTitle": "Healthcare Department Manager, Sleep & Plastics",
+   "jobTitle": "Healthcare Department Manager",
    "photo": "staff-heather-olk",
    "bio": [
     "I am thrilled to join the SH Medical team as a Healthcare Department Manager, supporting the Sleep and Plastics departments at the new surgery center. I have spent the last 15 years in dental management and am eager to start this new chapter in the medical sector. Originally from Denver, Colorado, I moved to San Francisco 14 years ago and have loved calling the Bay Area home ever since. Outside of work, I enjoy traveling, hiking local trails, and hosting dinner parties with friends."
@@ -5298,10 +5306,10 @@
   {
    "slug": "jaymie-zimmerman",
    "name": "Jaymie Zimmerman",
-   "jobTitle": "Business Manager",
+   "jobTitle": "Healthcare Administration Liaison",
    "photo": "staff-jaymie-zimmerman",
    "bio": [
-    "Jaymie Zimmerman serves as the Business Manager at SH Medical, bringing extensive experience in healthcare operations, patient experience, and practice development. She joined the group in 2019 and has worked in healthcare since 2017, gaining hands-on experience in roles ranging from front desk and back office to surgery scheduling. Her broad exposure across nearly every department and level of administration gives her a unique, well-rounded perspective on what it takes to deliver truly individualized, high-quality care.",
+    "Jaymie Zimmerman serves as the Healthcare Administration Liaison at SH Medical, bringing extensive experience in healthcare operations, patient experience, and practice development. She joined the group in 2019 and has worked in healthcare since 2017, gaining hands-on experience in roles ranging from front desk and back office to surgery scheduling. Her broad exposure across nearly every department and level of administration gives her a unique, well-rounded perspective on what it takes to deliver truly individualized, high-quality care.",
     "Jaymie earned her Bachelor’s degree in Health Services from Saint Mary’s College of California in 2016. Since then, she has played a key role in overseeing facility-based projects, managing communications with community partners, leading marketing initiatives, and driving efforts to modernize and streamline practice operations. She is passionate about creating a healthcare environment where patients feel cared for and staff are empowered to do their best work."
    ],
    "order": 8
@@ -5362,20 +5370,20 @@
   {
    "slug": "jesus-mejia",
    "name": "Jesus Mejia",
-   "jobTitle": "Facilities & IT Coordinator",
+   "jobTitle": "IT Support Technician",
    "photo": "staff-jesus-mejia",
    "bio": [
-    "Jesus Mejia’s career journey has been an adventure, spanning roles from chef to handyman and now our Facilities & IT Coordinator. He is the main point of contact across SH Medical’s 10+ locations and 120+ employees for everything Facilities & IT related. Jesus ensures that all technology and equipment at the practice are patient friendly and allows all staff to easily communicate about patient care."
+    "Jesus Mejia’s career journey has been an adventure, spanning roles from chef to handyman and now our IT Support Technician. He is the main point of contact across SH Medical’s 10+ locations and 120+ employees for everything Facilities & IT related. Jesus ensures that all technology and equipment at the practice are patient friendly and allows all staff to easily communicate about patient care."
    ],
    "order": 14
   },
   {
    "slug": "hawi-awash",
    "name": "Hawi Awash",
-   "jobTitle": "Branding & Marketing Strategist",
+   "jobTitle": "Healthcare & Outreach Coordinator",
    "photo": "staff-hawi-awash",
    "bio": [
-    "Hawi Awash is a Branding and Marketing Strategist at SH Medical, where she leads initiatives in brand development, storytelling, and content strategy to elevate the practice’s visibility and community impact. With a strong foundation in entrepreneurship and digital marketing, Hawi brings a proactive, creative approach to healthcare branding—helping shape SH Medical’s narrative through thoughtful content and culturally resonant campaigns.",
+    "Hawi Awash is the Healthcare & Outreach Coordinator at SH Medical, where she leads initiatives in brand development, storytelling, and content strategy to elevate the practice’s visibility and community impact. With a strong foundation in entrepreneurship and digital marketing, Hawi brings a proactive, creative approach to healthcare branding—helping shape SH Medical’s narrative through thoughtful content and culturally resonant campaigns.",
     "As the co-founder of the lifestyle brand YEMA, Hawi has successfully built and launched retail stores in both California and New York, using fashion as a vehicle for cultural empowerment and social impact. Her experience managing cross-functional teams, executing high-level brand campaigns, and cultivating authentic community relationships has uniquely positioned her as a strategic voice in both the medical and lifestyle sectors.",
     "Hawi’s work is shaped by her global experiences—she’s lived, worked, and traveled across different countries, which gives her a unique ability to connect with people from all backgrounds. She’s known for being proactive, thoughtful, and deeply committed to doing meaningful work, whether it’s in healthcare, fashion, or community building."
    ],
