@@ -14,9 +14,9 @@
   --clay: #9e4a2e;
   --clay-tint: #f3e0d5;
   /* primary buttons: golden yellow with dark text */
-  --gold: #f2b52b;
-  --gold-hover: #e0a414;
-  --on-gold: #1c2a2a;
+  --accent: #f2b52b;
+  --accent-hover: #e0a414;
+  --on-accent: #1c2a2a;
   --sand: #e3e8e8;
   --line: #dce2e2;
   --field: #c7cfcf;
@@ -264,12 +264,12 @@ a:hover {
   transform: scale(0.97);
 }
 .btn--clay {
-  background: var(--gold);
-  color: var(--on-gold);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 .btn--clay:hover {
-  background: var(--gold-hover);
-  color: var(--on-gold);
+  background: var(--accent-hover);
+  color: var(--on-accent);
 }
 .btn--teal {
   background: var(--teal);
@@ -1486,8 +1486,8 @@ a.card:hover {
 }
 .dept-btn:hover .arrow-dot {
   left: calc(100% - 52px);
-  background: var(--gold);
-  color: var(--on-gold);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 .dept-btn:active {
   transform: translateY(0) scale(0.98);
