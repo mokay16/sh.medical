@@ -7,7 +7,7 @@ import { SITE_URL } from '@/lib/site'
 import { Img, Initials } from '@/components/ui'
 import { MAIN_EMAIL, MAIN_PHONE, getStaff, media, tel } from '@/lib/content'
 
-/** Administrative staff profile, in the same layout as a specialist profile, with contact details in place of booking. */
+/** Administrative staff profile: portrait with the bio beside it, and contact details in place of booking. */
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -27,7 +27,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function StaffProfile({ params }: Props) {
   const s = await load((await params).slug)
   if (!s) notFound()
-  const first = s.name.split(' ')[0]
   const photo = media(s.photo)
 
   return (
@@ -53,7 +52,7 @@ export default async function StaffProfile({ params }: Props) {
             <span aria-hidden="true">/</span>
             <span aria-current="page">{s.name}</span>
           </nav>
-          <div className="profile-hero">
+          <div className="profile-hero staff-hero">
             <div className="portrait-frame">
               {photo ? (
                 <Img media={photo} alt={`Portrait of ${s.name}`} quality={90} sizes="(max-width: 900px) 100vw, 400px" priority />
@@ -67,6 +66,9 @@ export default async function StaffProfile({ params }: Props) {
               <p className="eyebrow">Administrative team</p>
               <h1 className="h1">{s.name}</h1>
               {s.jobTitle ? <p className="lede">{s.jobTitle}</p> : null}
+              <div className="staff-bio-text">
+                {s.bio?.length ? s.bio.map((p) => <p key={p.id}>{p.text}</p>) : <p>[Biography to be supplied by SH Medical.]</p>}
+              </div>
               <div className="btn-row">
                 <a className="btn btn--clay" href={tel(MAIN_PHONE)}>
                   Call {MAIN_PHONE}
@@ -77,57 +79,11 @@ export default async function StaffProfile({ params }: Props) {
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="section" style={{ paddingTop: 24 }}>
-        <div className="wrap profile-body">
-          <div className="stack" style={{ gap: 64 }}>
-            <div className="stack">
-              <h2 className="h2" style={{ fontSize: 'clamp(28px, 2.4vw, 34px)' }}>
-                About {first}
-              </h2>
-              {s.bio?.length ? (
-                s.bio.map((p) => (
-                  <p key={p.id} className="lede" style={{ fontSize: 17 }}>
-                    {p.text}
-                  </p>
-                ))
-              ) : (
-                <p className="lede" style={{ fontSize: 17 }}>
-                  [Biography to be supplied by SH Medical.]
-                </p>
-              )}
-            </div>
-          </div>
-
-          <aside className="profile-rail">
-            <div className="rail-book">
-              <p className="serif" style={{ margin: 0, fontSize: 26 }}>
-                Contact our team
-              </p>
-              <p style={{ margin: 0, color: 'var(--on-dark)', fontSize: 15 }}>Our phone line connects you to the right person or department.</p>
-              <a className="btn btn--light" href={tel(MAIN_PHONE)}>
-                Call {MAIN_PHONE}
-              </a>
-              <a href={`mailto:${MAIN_EMAIL}`} style={{ color: '#fff', textAlign: 'center', textDecoration: 'none', fontSize: 15 }}>
-                or email <b>{MAIN_EMAIL}</b>
-              </a>
-            </div>
-            <div className="rail-offices">
-              <p className="eyebrow" style={{ color: 'var(--muted-2)', fontSize: 12 }}>
-                Meet the team
-              </p>
-              <Link href="/specialists?care=staff">
-                <strong>All administrative staff</strong>
-                <span>The people who keep our offices running</span>
-              </Link>
-              <Link href="/specialists">
-                <strong>Our specialists</strong>
-                <span>Find a doctor, audiologist or therapist</span>
-              </Link>
-            </div>
-          </aside>
+          <p style={{ marginTop: 40 }}>
+            <Link className="link-arrow" href="/specialists?care=staff">
+              ← All administrative staff
+            </Link>
+          </p>
         </div>
       </section>
 

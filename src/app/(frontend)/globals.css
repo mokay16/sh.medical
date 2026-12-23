@@ -2447,6 +2447,22 @@ a.card:hover {
   object-position: center 18%;
   border-radius: 22px;
 }
+/* Administrative staff profile: the bio sits beside the portrait */
+.staff-bio-text p {
+  margin: 0 0 14px;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.staff-bio-text p:last-child {
+  margin-bottom: 0;
+}
+@media (min-width: 901px) {
+  .staff-hero .portrait-frame {
+    position: sticky;
+    top: 120px;
+  }
+}
 .profile-facts {
   margin: 0;
   display: grid;
