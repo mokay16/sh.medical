@@ -88,15 +88,6 @@ export default async function Home() {
       {/* Hero */}
       <section className="home-hero home-hero--full">
         <div className="wrap home-hero-copy">
-          <nav aria-label="Our specialties" className="eyebrow hero-specialties">
-            <ul>
-              {departments.map((d) => (
-                <li key={d.slug}>
-                  <Link href={`/care/${d.slug}`}>{d.tag || d.name}</Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
           <h1 className="h1 home-h1">
             Care for the senses that <em>connect you</em> to life.
           </h1>
