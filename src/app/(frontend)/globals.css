@@ -12,10 +12,6 @@
   --mist: #ddeae6;
   --clay: #9e4a2e;
   --clay-tint: #f3e0d5;
-  /* primary action colour: saffron with dark text */
-  --accent: #f5b83d;
-  --accent-hover: #e9a825;
-  --on-accent: #1c2a2a;
   --sand: #e6dcce;
   --line: #ddd2c2;
   --field: #cfc3b1;
@@ -263,12 +259,12 @@ a:hover {
   transform: scale(0.97);
 }
 .btn--clay {
-  background: var(--accent);
-  color: var(--on-accent);
+  background: var(--clay);
+  color: #fff;
 }
 .btn--clay:hover {
-  background: var(--accent-hover);
-  color: var(--on-accent);
+  background: #873d24;
+  color: #fff;
 }
 .btn--teal {
   background: var(--teal);
@@ -1485,8 +1481,7 @@ a.card:hover {
 }
 .dept-btn:hover .arrow-dot {
   left: calc(100% - 52px);
-  background: var(--accent);
-  color: var(--on-accent);
+  background: var(--clay);
 }
 .dept-btn:active {
   transform: translateY(0) scale(0.98);
@@ -2231,8 +2226,8 @@ a.card:hover {
   width: 24px;
   height: 24px;
   border-radius: 999px;
-  background: var(--accent);
-  box-shadow: 0 0 0 4px rgb(245 184 61 / 0.3);
+  background: var(--clay);
+  box-shadow: 0 0 0 4px rgba(158, 74, 46, 0.2);
   flex-shrink: 0;
 }
 .loc-map .pin span {
@@ -4070,9 +4065,9 @@ body:has(.home-hero--full, .sp-banner) .site-header:not([data-stuck]) :focus-vis
   width: 20px;
   height: 20px;
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--clay);
   border: 3px solid #fff;
-  box-shadow: 0 0 0 3px rgb(245 184 61 / 0.35), 0 3px 8px rgb(28 42 42 / 0.3);
+  box-shadow: 0 0 0 3px rgb(158 74 46 / 0.25), 0 3px 8px rgb(28 42 42 / 0.3);
 }
 .live-pin:focus-visible i {
   outline: 3px solid var(--teal);
