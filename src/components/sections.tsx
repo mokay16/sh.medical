@@ -730,7 +730,7 @@ export function Faq({ d }: D) {
 }
 
 /** The first sentence or two of a bio, cut at a word, for a card preview. */
-function excerpt(s: Specialist, max = 300) {
+function excerpt(s: { bio?: Specialist['bio'] | Staff['bio'] }, max = 300) {
   const text = (s.bio || []).map((b) => b.text).join(' ').replace(/\s+/g, ' ').trim()
   if (!text) return ''
   if (text.length <= max) return text
@@ -792,24 +792,33 @@ export function TeamGrid({ people, empty, flip = false }: { people: Specialist[]
   )
 }
 
-/** Administrative team cards: photo, name, job title and a "read more" bio. */
-export function StaffGrid({ people }: { people: Staff[] }) {
+/** Administrative team cards, in the same flip-card design as the specialists; each opens the person's profile. */
+export function StaffGrid({ people, flip = true }: { people: Staff[]; flip?: boolean }) {
   return (
     <div className="grid team-grid" style={{ ['--cols' as string]: 4, gap: '40px 24px' }}>
       {people.map((p) => (
-        <article key={p.id} className="person staff-card">
-          {media(p.photo) ? <Img media={media(p.photo)} alt={p.name} className="portrait" quality={90} sizes="(max-width: 680px) 50vw, 300px" /> : <Initials name={p.name} />}
-          <span className="name">{p.name}</span>
-          {p.jobTitle ? <span className="meta">{p.jobTitle}</span> : null}
-          {p.bio?.length ? (
-            <details className="staff-bio">
-              <summary>About {p.name.split(' ')[0]}</summary>
-              {p.bio.map((b) => (
-                <p key={b.id}>{b.text}</p>
-              ))}
-            </details>
-          ) : null}
-        </article>
+        <Link key={p.id} href={`/staff/${p.slug}`} className={`person${flip ? ' flip-card' : ''}`}>
+          <span className="flip-inner">
+            <span className="flip-face flip-front">
+              {media(p.photo) ? (
+                <Img media={media(p.photo)} alt={p.name} className="portrait" quality={90} sizes="(max-width: 680px) 50vw, 300px" />
+              ) : (
+                <Initials name={p.name} />
+              )}
+              <span className="name">{p.name}</span>
+              {p.jobTitle ? <span className="meta">{p.jobTitle}</span> : null}
+              <span className="meta meta--teal">Administrative team</span>
+            </span>
+            {flip ? (
+              <span className="flip-face flip-back" aria-hidden="true">
+                <span className="flip-name">{p.name}</span>
+                {p.jobTitle ? <span className="flip-title">{p.jobTitle}</span> : null}
+                {excerpt(p) ? <span className="flip-bio">{excerpt(p)}</span> : null}
+                <span className="flip-cta">View profile →</span>
+              </span>
+            ) : null}
+          </span>
+        </Link>
       ))}
     </div>
   )
