@@ -24,19 +24,21 @@ const CONCERNS: [string, string][] = [
 const NEAR: [string, string][] = [
   ['San Francisco', 'San Francisco'],
   ['Peninsula', 'Peninsula'],
+  ['South Bay', 'South Bay'],
   ['East Bay', 'East Bay'],
   ['North Bay', 'North Bay'],
 ]
 const PILLARS: [title: string, text: string, quote?: string][] = [
   ['One team around you', 'ENT physicians, audiologists and allergists practice together, so a hearing test, a sinus scan and an allergy plan become one connected plan.'],
   ['Time to understand your options', 'We walk you through every treatment choice, so you decide with confidence.', '“I felt that I was given all the time I needed.”'],
-  ['Close to home', 'Ten offices across San Francisco, the Peninsula, the East Bay and the North Bay, open weekdays 8am–5pm.'],
+  ['Close to home', 'Ten offices across San Francisco, the Peninsula, the South Bay, the East Bay and the North Bay, open weekdays 8am–5pm.'],
   ['Always advancing', 'As a clinical research affiliate, we bring emerging diagnostics and treatments in hearing and ENT care to our patients, and we pair the latest technology with integrated wellness care for the whole person.'],
 ]
 const REGIONS: [string, string][] = [
   ['San Francisco', 'Union Square · Pacific Heights · California Street · Castro'],
-  ['Peninsula', 'San Mateo · Mountain View'],
-  ['East Bay', 'Walnut Creek · Pleasant Hill'],
+  ['Peninsula', 'San Mateo'],
+  ['South Bay', 'Mountain View'],
+  ['East Bay', 'Walnut Creek · Pleasant Hill · Brentwood'],
   ['North Bay', 'San Rafael · Sonoma'],
 ]
 const RESOURCES: [string, string, string, string][] = [
@@ -148,7 +150,7 @@ export default async function Home() {
           <div className="who-row">
             <p className="eyebrow who-label">Who we are</p>
             <p className="serif who-text">
-              We began as a family ENT practice in San Francisco in 1940. Today our physicians, audiologists, allergists and therapists care for you{' '}
+              We began as a family ENT practice in San Francisco in 1940. Today our ENT doctors, audiologists, allergists and therapists care for you{' '}
               <em>as one team</em>, so every part of your care connects.
             </p>
           </div>
@@ -201,13 +203,11 @@ export default async function Home() {
                     {d.name}
                   </h3>
                   <p>{d.home?.summary}</p>
-                  <div className="chips" style={{ gap: 8 }}>
+                  <ul className="dchips">
                     {d.home?.chips?.map((c) => (
-                      <span key={c} className="dchip">
-                        {c}
-                      </span>
+                      <li key={c}>{c}</li>
                     ))}
-                  </div>
+                  </ul>
                   <Link className="dept-btn" href={`/care/${d.slug}`}>
                     Explore {d.home?.short}
                     <span className="arrow-dot">

@@ -127,7 +127,7 @@ export function BookingForm({
                   {done ? '✓' : n}
                 </span>
                 <span style={{ display: 'flex', flexDirection: 'column' }}>
-                  <span style={{ fontWeight: 600, color: current ? '#fff' : done ? '#d9e3df' : '#8fa5a0' }}>{s.label}</span>
+                  <span style={{ fontWeight: 600, color: current ? '#fff' : done ? '#e2ece9' : 'var(--sea)' }}>{s.label}</span>
                   {s.value ? <span style={{ fontSize: 14, color: 'var(--sea)' }}>{s.value}</span> : null}
                 </span>
               </li>

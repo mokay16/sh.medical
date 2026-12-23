@@ -12,7 +12,7 @@ export type CareStop = { key: string; label: string; short: string; count: numbe
 export function CareDial({ stops, current }: { stops: CareStop[]; current: string }) {
   const router = useRouter()
   const view = useRef<HTMLDivElement>(null)
-  const items = useRef<(HTMLButtonElement | null)[]>([])
+  const items = useRef<(HTMLSpanElement | null)[]>([])
   const start = Math.max(0, stops.findIndex((s) => s.key === current))
   const [index, setIndex] = useState(start)
   const [drag, setDrag] = useState<{ x0: number; base: number; dx: number; moved: boolean } | null>(null)
@@ -123,19 +123,17 @@ export function CareDial({ stops, current }: { stops: CareStop[]; current: strin
             const d = centers.length ? Math.abs(centers[i] + offset - width / 2) : 0
             const k = Math.min(d / Math.max(width * 0.55, 1), 1)
             return (
-              <button
+              <span
                 key={st.key}
                 ref={(el) => {
                   items.current[i] = el
                 }}
-                type="button"
-                tabIndex={-1}
                 className={`care-knob-item${i === live && (!drag || d < 18) ? ' on' : ''}`}
-                style={{ opacity: 1 - k * 0.75, transform: `scale(${1 - k * 0.22})` }}
+                style={{ opacity: 1 - k * 0.3, transform: `scale(${1 - k * 0.22})` }}
               >
                 {st.label}
                 <span className="count">{st.count}</span>
-              </button>
+              </span>
             )
           })}
         </div>

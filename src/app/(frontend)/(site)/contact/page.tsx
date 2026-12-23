@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { MAIN_PHONE, MYCHART_URL, getDepartments, tel } from '@/lib/content'
+import { MAIN_EMAIL, MAIN_FAX, MAIN_PHONE, MYCHART_URL, getDepartments, tel } from '@/lib/content'
 
 export const metadata: Metadata = {
   title: 'Contact us',
-  description: 'Phone numbers for every SH Medical department, our hours, and how to message your care team.',
+  description: 'Call, fax or email SH Medical, see our hours, and message your care team.',
 }
 
 export default async function Contact() {
@@ -31,18 +31,42 @@ export default async function Contact() {
       <section className="section">
         <div className="wrap">
           <h2 className="h2" style={{ marginBottom: 24 }}>
-            Call a department
+            Reach us
+          </h2>
+          <div className="grid">
+            <div className="card">
+              <h3 className="h3">Phone</h3>
+              <p style={{ margin: 0 }}>
+                <a href={tel(MAIN_PHONE)}>{MAIN_PHONE}</a>
+              </p>
+              <p className="muted" style={{ margin: 0 }}>
+                One number for every department and office. We’ll connect you to the right team.
+              </p>
+            </div>
+            <div className="card">
+              <h3 className="h3">Fax</h3>
+              <p style={{ margin: 0 }}>{MAIN_FAX}</p>
+              <p className="muted" style={{ margin: 0 }}>
+                For referrals, records and forms.
+              </p>
+            </div>
+            <div className="card">
+              <h3 className="h3">Email</h3>
+              <p style={{ margin: 0 }}>
+                <a href={`mailto:${MAIN_EMAIL}`}>{MAIN_EMAIL}</a>
+              </p>
+              <p className="muted" style={{ margin: 0 }}>
+                For general questions. Please don’t email medical details; message your care team in MyChart instead.
+              </p>
+            </div>
+          </div>
+          <h2 className="h2" style={{ margin: '48px 0 24px' }}>
+            Our departments
           </h2>
           <div className="grid">
             {departments.map((d) => (
               <div key={d.slug} className="card">
                 <h3 className="h3">{d.name}</h3>
-                {d.phone ? (
-                  <p style={{ margin: 0 }}>
-                    Phone: <a href={tel(d.phone)}>{d.phone}</a>
-                  </p>
-                ) : null}
-                {d.fax ? <p style={{ margin: 0 }}>Fax: {d.fax}</p> : null}
                 <Link className="more" href={`/care/${d.slug}`}>
                   About {d.home?.short || d.name}
                 </Link>

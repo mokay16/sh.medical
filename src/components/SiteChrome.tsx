@@ -3,7 +3,7 @@ import { OpenNow } from './OpenNow'
 import Link from 'next/link'
 import { NavLinks } from './NavLinks'
 import { StickyHeader } from './StickyHeader'
-import { MAIN_PHONE, MYCHART_URL, getDepartments, tel } from '@/lib/content'
+import { MAIN_EMAIL, MAIN_FAX, MAIN_PHONE, MYCHART_URL, getDepartments, tel } from '@/lib/content'
 import { Icon } from './ui'
 
 export type SocialAccount = { name: 'Facebook' | 'Instagram' | 'X'; href: string }
@@ -120,6 +120,11 @@ export async function SiteFooter() {
             <Image src="/brand/sh-medical-logo-white.png" alt="SH Medical" width={144} height={144} />
             <p className="muted" style={{ color: 'var(--on-dark)', margin: 0, fontSize: 15 }}>
               Comprehensive care for the senses since 1940.
+            </p>
+            <p className="footer-contact">
+              <a href={tel(MAIN_PHONE)}>{MAIN_PHONE}</a>
+              <span>Fax {MAIN_FAX}</span>
+              <a href={`mailto:${MAIN_EMAIL}`}>{MAIN_EMAIL}</a>
             </p>
             <SocialLinks className="footer-social" />
           </div>

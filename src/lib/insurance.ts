@@ -2,6 +2,8 @@
  * In-network insurance, as listed on sh.health ("In Network Insurances") and in the ENT billing page's participating plans.
  * Details only restate what SH Medical publishes; anything else is "call to confirm".
  */
+import { MAIN_PHONE } from './phone'
+
 export type InsuranceKind = 'plan' | 'government' | 'group'
 
 export type Insurer = {
@@ -15,7 +17,8 @@ export type Insurer = {
   aliases?: string[]
 }
 
-export const BILLING_PHONE = '(888) 362-5443'
+/** Billing calls go to the main line too; its AI agent routes them. */
+export const BILLING_PHONE = MAIN_PHONE
 
 export const KINDS: { id: InsuranceKind | 'all'; label: string }[] = [
   { id: 'all', label: 'All' },
@@ -74,14 +77,6 @@ export const INSURERS: Insurer[] = [
     details: ['We’re preferred providers with this medical group', 'HMOs: Aetna, Blue Cross, Blue Shield, Cigna, HealthNet, UnitedHealth'],
     aliases: ['hill', 'hmo'],
   },
-  {
-    slug: 'meritage',
-    name: 'Meritage Medical Network',
-    kind: 'group',
-    logo: logo('meritage', 260, 73),
-    details: ['We’re preferred providers with this medical group'],
-    aliases: ['meritage'],
-  },
   { slug: 'sutter-health', name: 'Sutter Health', kind: 'group', logo: logo('sutter-health', 472, 107), details: [CONFIRM], aliases: ['sutter'] },
   {
     slug: 'sutter-pamf',
@@ -98,4 +93,7 @@ export const INSURERS: Insurer[] = [
 ]
 
 /** Plans SH Medical says it does not take. */
-export const NOT_ACCEPTED = [{ match: ['medi-cal', 'medi cal', 'medicaid', 'medical managed'], text: 'We don’t participate with Medi-Cal or its managed care plans.' }]
+export const NOT_ACCEPTED = [
+  { match: ['medi-cal', 'medi cal', 'medicaid', 'medical managed'], text: 'We don’t participate with Medi-Cal or its managed care plans.' },
+  { match: ['meritage'], text: 'We don’t participate with Meritage Medical Network.' },
+]

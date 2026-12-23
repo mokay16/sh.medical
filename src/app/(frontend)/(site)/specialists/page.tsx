@@ -8,7 +8,7 @@ import { MAIN_PHONE, docs, getDepartments, getSpecialists, getStaff, tel } from 
 
 export const metadata: Metadata = { title: 'Find a specialist', description: 'Meet SH Medical’s physicians, surgeons, audiologists and therapists, and find the right specialist for you.' }
 
-const REGIONS = ['San Francisco', 'Peninsula', 'East Bay', 'North Bay']
+const REGIONS = ['San Francisco', 'Peninsula', 'South Bay', 'East Bay', 'North Bay']
 
 type Props = { searchParams: Promise<{ care?: string; region?: string; q?: string }> }
 

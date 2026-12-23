@@ -160,7 +160,7 @@ export interface Department {
   logo?: (number | null) | Media;
   phone: string;
   /**
-   * Shown in the department footer, e.g. (415) 362-2615
+   * Shown in the department footer, e.g. (415) 415-5444
    */
   fax?: string | null;
   /**

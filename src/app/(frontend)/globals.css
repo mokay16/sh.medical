@@ -530,6 +530,14 @@ a:hover {
   gap: 48px;
   flex-wrap: wrap;
 }
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  color: #d9e3df;
+  font-size: 15px;
+}
 .footer-cols {
   display: flex;
   gap: 48px 72px;
@@ -1433,17 +1441,30 @@ a.card:hover {
   color: var(--on-dark);
   font-size: 18px;
 }
-.dchip {
+.dchips {
+  /* what each department covers: a plain list, so it doesn't read as buttons */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dchips li {
   display: inline-flex;
   align-items: center;
-  min-height: 32px;
-  padding: 0 13px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  box-shadow: inset 0 0 0 1px rgba(221, 234, 230, 0.28);
+  gap: 9px;
   color: var(--linen);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
+}
+.dchips li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
 }
 /* the arrow starts on the left and slides to the right on hover */
 .dept-btn {
@@ -3927,6 +3948,7 @@ body:has(.home-hero--full, .sp-banner) .site-header:not([data-stuck]) :focus-vis
 /* Phones: links and buttons are at least 44px tall, so they're easy to tap */
 @media (max-width: 900px) {
   .footer-col a,
+  .footer-contact a,
   .footer-legal a,
   .utility a,
   .site-nav a,
@@ -4597,7 +4619,7 @@ html.motion .reveal.is-in {
 .care-knob-item .count {
   font-size: 13px;
   font-weight: 600;
-  color: var(--muted);
+  color: var(--ink);
 }
 .care-knob-item.on {
   color: #fff;

@@ -25,11 +25,12 @@ export type OfficeView = {
 
 type Props = { offices: OfficeView[]; cares: { slug: string; tag: string }[]; initialQuery?: string; initialCare?: string }
 
-// Groups: San Francisco · Peninsula & North Bay · East Bay
+// Groups: San Francisco · Peninsula & South Bay · East Bay · North Bay
 const GROUPS: [string, string[]][] = [
   ['San Francisco', ['San Francisco']],
-  ['Peninsula & North Bay', ['Peninsula', 'North Bay']],
+  ['Peninsula & South Bay', ['Peninsula', 'South Bay']],
   ['East Bay', ['East Bay']],
+  ['North Bay', ['North Bay']],
 ]
 
 // Approximate centres of Bay Area ZIP prefixes, so a ZIP code can be matched to the nearest office without an external geocoder.
