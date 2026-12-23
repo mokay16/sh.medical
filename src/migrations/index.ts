@@ -34,6 +34,7 @@ import * as migration_20261223_140000_calst_photo from './20261223_140000_calst_
 import * as migration_20261223_160000_provider_headshots from './20261223_160000_provider_headshots';
 import * as migration_20261223_180000_kardassakis_headshot from './20261223_180000_kardassakis_headshot';
 import * as migration_20261223_200000_dept_logos from './20261223_200000_dept_logos';
+import * as migration_20261223_220000_team_headshots from './20261223_220000_team_headshots';
 
 export const migrations = [
   {
@@ -215,5 +216,10 @@ export const migrations = [
     up: migration_20261223_200000_dept_logos.up,
     down: migration_20261223_200000_dept_logos.down,
     name: '20261223_200000_dept_logos',
+  },
+  {
+    up: migration_20261223_220000_team_headshots.up,
+    down: migration_20261223_220000_team_headshots.down,
+    name: '20261223_220000_team_headshots',
   },
 ];
