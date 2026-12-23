@@ -79,7 +79,7 @@ export default async function Patients() {
               few minutes early, and if you need to cancel, let us know at least 24 hours ahead.
             </p>
             <p className="lede">Patients under 18 must come with a parent or legal guardian to their first visit.</p>
-            <Photo src="/images/patients-new.jpg" alt="A smiling patient talks with her doctor in a bright exam room" width={2400} height={1600} />
+            <Photo src="/images/patients-first-visit.jpg" alt="A smiling older woman checks in at the clinic front desk with her doctor and the receptionist" width={2400} height={1600} />
           </div>
           <aside className="glance">
             <h3 className="h3" style={{ fontSize: 26 }}>
