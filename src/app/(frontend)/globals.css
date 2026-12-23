@@ -5206,12 +5206,3 @@ html.motion .reveal.is-in {
   }
 }
 
-/* Small credit line for photos used under Creative Commons licences */
-.photo-credit {
-  margin: 0;
-  font-size: 12px;
-  color: var(--muted);
-}
-.photo-credit a {
-  color: inherit;
-}
