@@ -822,6 +822,7 @@
      "rosana-amaro-au-d",
      "ana-tejeda-au-d",
      "brooke-leonard-au-d",
+     "michelle-weaver-au-d",
      "chris-nicklo-had",
      "pramoda-arachchige-had"
     ]
@@ -4096,6 +4097,70 @@
       "2017-2019: Director and Secretary, Cape Cod Preferred Physicians",
       "2019-2021: Vice President, Cape Cod Preferred Physicians"
      ]
+    },
+    {
+     "heading": "Key Publications",
+     "items": [
+      "Mann, D.G., et al. Tonsillectomy: Some Like It Hot. Laryngoscope 94:677, 1984",
+      "Mann, D.G. “Upper Lid Crease Approach to the Ethmoid Sinus” Am J. of Rhinology Aug-Sept 1991",
+      "Mann, D.G. “Alloplastic or Homograft Implantation for Nasal Reconstruction” in Controversies in Otolaryngology, M. Pensak, ed. Thieme Medical Publishers New York, 2001"
+     ]
+    },
+    {
+     "heading": "Presentations",
+     "items": [
+      "Mann, D.G., “Supratarsal Approach to the Medial Orbit and Ethmoid Sinus”, Eighth International Symposium on Infection and Allergy in the Nose, Baltimore, MD, June 1989",
+      "Mann, D.G., “Transhelical Otoplasty” Presented to Eastern Section of American Academy of Facial Plastic and Reconstructive Surgery, Boca Raton, Fla. January 1992.",
+      "Mann, D.G., “Browpexy via Upper Lid Blepharoplasty”, Sixth International Symposium on Facial Plastic Surgery, June, 1992.",
+      "Mann, D.G. “Tip-Belt Concept in Aesthetic Rhinoplasty,” Seventh international symposium on infection and allergy in the nose, March, 1997"
+     ]
+    },
+    {
+     "heading": "Visiting Professorships",
+     "items": [
+      "Lecture series “Otolaryngology, Hearing, Balance, and Surgical Practices” Hahnemann University Masters Program in Audiology. 1981-1983"
+     ]
+    },
+    {
+     "heading": "Invited Speaking Engagements",
+     "items": [
+      "“Orbital Cellulitis” University of Pennsylvania Alumni Ophthalmological Association Scheie Eye Institute Philadelphia, PA. 1986",
+      "“Vertigo: Diagnosis and Management” Medical Grand Rounds Riddle Memorial Hospital, 1987 Media, PA",
+      "“Otitis Media in Children” Conference on Otolaryngology for Family Practitioners Philadelphia College of Osteopathic Medicine, 1984. Monthly to medical students and pediatric residents, Crozer-Chester Medical Center, Chester, PA",
+      "“Rational Therapy of Head and Neck infections” Crozer-Chester Medical Center, 1988.",
+      "“Sinusitis: The Endoscopic Approach” Riddle Memorial Hospital, 1989. Taylor Hospital, 1990 Crozer-Chester, 1991",
+      "“Facial Plastic Surgery Today” Taylor Hospital 1990",
+      "“The Natural Look in Facial Plastic Surgery” Media Rotary Club, 1991",
+      "“Facial Rejuvenation” Riddle Memorial Hospital Community Center, May 1996",
+      "“Pediatric Sinusitis” Pediatric Grand Rounds, Crozer-Chester Medical Center, March 1997",
+      "“What I Learned From 99 Noses: Rhinoplasty for the 90’s” Riddle Community Center, Nov 1996",
+      "“Not Just Another Pretty Nose” to weekly physician CME luncheon, Taylor Hospital, Jan 1997",
+      "“Erbium-YAG Laser Treatment for Facial Resurfacing” Riddle Memorial Hospital Community Education Center 1997",
+      "“Snoring and Sleep Apnea” Taylor Hospital 1998",
+      "“What Every Doctor Should Know About Hearing Loss” Paoli Memorial Hospital CME conference 1999",
+      "“Sinusitis-Diagnosis and Management” Paoli Memorial Hospital CME conference 2000",
+      "“Management of the Stuffy, Runny Nose” Schering pharmaceutical sponsored meeting 2000",
+      "“Doctor, I Have Sinus…Now what?” Riddle Medical Staff Grand Rounds 2000",
+      "“Minimally invasive Facial Plastic Surgery” Riddle Community Education Center 2000",
+      "“Antibiotic Usage in Sinusitis” 2000 Grand Rounds, Mercy Community Hospital 2000",
+      "“New Considerations in Antibiotic Resistance in Treatment of Sinusitis” 2001",
+      "“Antibiotics in Sinusitis: New Considerations” 2001",
+      "“Coping with Hearing Loss” Riddle Community Education Center 2003",
+      "“My Face Hurts” Falmouth Hospital Education Center 2004",
+      "“Management of Common ENT Emergencies” Falmouth Hospital ER staff 2004",
+      "“Vertigo, Diagnosis and Treatment” Falmouth Hospital Medical Staff 2007",
+      "“Acute Otitis Externa for Pediatricians” 2005",
+      "“Update on Pediatric Ear Disease” Falmouth Hospital Pediatrics 2009",
+      "“What we need to know about the care of the tracheotomy patient” Respiratory therapy Department, Falmouth Hospital 2019"
+     ]
+    },
+    {
+     "heading": "Research",
+     "items": [
+      "L-Floxacin in Sinusitis, 1995, RW Johnson Pharmaceutical Research Institute",
+      "Use of Floxin Otic for Treatment of Acute Otitis Externa, PPD Research and Daiichi Pharmaceuticals",
+      "Use of Once Daily Floxin Otic for Acute Otitis Externa, PPD Research and Daiichi Pharmaceuticals"
+     ]
     }
    ],
    "newPatients": "yes"
@@ -4776,6 +4841,19 @@
    "sections": []
   },
   {
+   "slug": "michelle-weaver-au-d",
+   "name": "Michelle Weaver, Au.D.",
+   "role": "Doctor of audiology",
+   "title": null,
+   "offices": [],
+   "photo": "specialist-michelle-weaver-au-d-2026",
+   "bio": [
+    "Michelle Weaver received her B.A. in Speech, Language, and Hearing Sciences from San Diego State University in 2017 and went on to earn her Doctor of Audiology degree from the University of the Pacific in 2020. Dr. Weaver practiced in the San Francisco Bay Area at UCSF Medical Center/San Francisco General Hospital and Kaiser Permanente Vallejo. She also served as an adjunct professor at the University of the Pacific, where she taught graduate-level coursework in vestibular assessment and management.",
+    "Dr. Weaver’s clinical interests include vestibular disorders, diagnostic audiology, hearing technology, and patient education. She is passionate about providing compassionate, individualized care and empowering patients through education to better understand and manage their hearing and balance health."
+   ],
+   "sections": []
+  },
+  {
    "slug": "chris-nicklo-had",
    "name": "Chris Nicklo, HAD",
    "role": "Hearing aid dispenser",
@@ -5258,8 +5336,12 @@
    "slug": "julie-austin",
    "name": "Julie Austin",
    "jobTitle": "Healthcare Department Manager, ENT",
-   "photo": null,
-   "bio": [],
+   "photo": "staff-julie-austin-2026",
+   "bio": [
+    "Julie Austin joins SH Medical as Healthcare Department Manager for ENT. She grew up in San Luis Obispo and attended Cal Poly, where she earned her degree in Human Development.",
+    "After college, Julie spent 20 years building a career in healthcare management. She began by overseeing operations at a skilled nursing facility and later managed a chiropractic and physical therapy practice. She then took a 10-year break to stay home and raise her daughters, a time she will always be grateful for. When she was ready to return to the workforce, Julie found her way back to healthcare management, overseeing primary care, urgent care, and pediatric offices. She truly enjoys working with people, supporting teams, and helping create an environment where both patients and staff feel cared for and supported.",
+    "Julie is a proud mom of two daughters, both now in college, and says being a mom has been one of the most rewarding chapters of her life. In her younger years, she was part of a belly dancing troupe, and she has recently rediscovered her love for dancing. Outside of work, she enjoys spending time with her family and embracing new opportunities to reconnect with the things she loves. Julie is excited for this next chapter and looks forward to getting to know everyone at SH Medical!"
+   ],
    "order": 4.5
   },
   {
@@ -5291,17 +5373,6 @@
     "I am thrilled to join the SH Medical team as a Healthcare Department Manager, supporting the Sleep and Plastics departments at the new surgery center. I have spent the last 15 years in dental management and am eager to start this new chapter in the medical sector. Originally from Denver, Colorado, I moved to San Francisco 14 years ago and have loved calling the Bay Area home ever since. Outside of work, I enjoy traveling, hiking local trails, and hosting dinner parties with friends."
    ],
    "order": 7
-  },
-  {
-   "slug": "emily-mathiesen",
-   "name": "Emily Mathiesen",
-   "jobTitle": "Healthcare Department Manager, ENT and Voice & Swallowing",
-   "photo": "staff-emily-mathiesen-2026",
-   "bio": [
-    "Emily Mathiesen is a strategic and results-driven healthcare leader with a passion for operational excellence and improving patient outcomes. She holds a Bachelor’s degree in Public Health from Central Washington University and has built a career dedicated to advancing healthcare services across diverse clinical environments.",
-    "With a strong background in public health nonprofits, oncology care, and chronic weight management, Emily brings over 5 years of hands-on experience in multidisciplinary healthcare settings. She currently serves as the Healthcare Department Manager at SH Medical, where she oversees the ENT and Voice & Swallowing departments. In this role, she manages the day-to-day operations and strategic growth of seven clinical locations, ensuring high standards of patient care and organizational performance."
-   ],
-   "order": 7.5
   },
   {
    "slug": "jaymie-zimmerman",
