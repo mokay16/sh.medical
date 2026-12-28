@@ -40,6 +40,7 @@ import * as migration_20261223_233000_staff_titles from './20261223_233000_staff
 import * as migration_20261223_235000_sh_health_comparison from './20261223_235000_sh_health_comparison';
 import * as migration_20261228_120000_framed_provider_photos from './20261228_120000_framed_provider_photos';
 import * as migration_20261228_140000_provider_photos_match_jacob from './20261228_140000_provider_photos_match_jacob';
+import * as migration_20261228_160000_angela_chang_photo from './20261228_160000_angela_chang_photo';
 
 export const migrations = [
   {
@@ -251,5 +252,10 @@ export const migrations = [
     up: migration_20261228_140000_provider_photos_match_jacob.up,
     down: migration_20261228_140000_provider_photos_match_jacob.down,
     name: '20261228_140000_provider_photos_match_jacob',
+  },
+  {
+    up: migration_20261228_160000_angela_chang_photo.up,
+    down: migration_20261228_160000_angela_chang_photo.down,
+    name: '20261228_160000_angela_chang_photo',
   },
 ];
