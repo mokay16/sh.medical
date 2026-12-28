@@ -38,6 +38,7 @@ import * as migration_20261223_220000_team_headshots from './20261223_220000_tea
 import * as migration_20261223_230000_one_phone_and_review_fixes from './20261223_230000_one_phone_and_review_fixes';
 import * as migration_20261223_233000_staff_titles from './20261223_233000_staff_titles';
 import * as migration_20261223_235000_sh_health_comparison from './20261223_235000_sh_health_comparison';
+import * as migration_20261228_120000_framed_provider_photos from './20261228_120000_framed_provider_photos';
 
 export const migrations = [
   {
@@ -239,5 +240,10 @@ export const migrations = [
     up: migration_20261223_235000_sh_health_comparison.up,
     down: migration_20261223_235000_sh_health_comparison.down,
     name: '20261223_235000_sh_health_comparison',
+  },
+  {
+    up: migration_20261228_120000_framed_provider_photos.up,
+    down: migration_20261228_120000_framed_provider_photos.down,
+    name: '20261228_120000_framed_provider_photos',
   },
 ];
