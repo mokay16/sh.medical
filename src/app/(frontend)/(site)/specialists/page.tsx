@@ -31,27 +31,19 @@ export default async function Specialists({ searchParams }: Props) {
   const SHORT: Record<string, string> = { ent: 'ENT', audiology: 'Audiology', allergy: 'Allergy', sleep: 'Sleep', voice: 'Voice', balance: 'Balance', 'facial-plastics': 'Facial', dermatology: 'Derm', surgery: 'Surgery', wellness: 'Wellness' }
   const stops: CareStop[] = [
     { key: 'all', label: 'All care', short: 'All', count: all.length, href: href({ care: '' }) },
-    ...departments
-      .filter((d) => d.team?.members?.length)
-      .map((d) => ({ key: d.slug, label: d.name, short: SHORT[d.slug] || d.name.split(' ')[0], count: d.team?.members?.length || 0, href: href({ care: d.slug }) })),
+    ...departments.map((d) => ({ key: d.slug, label: d.name, short: SHORT[d.slug] || d.name.split(' ')[0], count: d.team?.members?.length || 0, href: href({ care: d.slug }) })),
     ...(staffAll.length ? [{ key: 'staff', label: 'Administrative staff', short: 'Staff', count: staffAll.length, href: href({ care: 'staff', region: '' }) }] : []),
   ]
 
   const groups = departments
     .filter((d) => !staffMode && (!care || d.slug === care))
     .map((d) => ({ d, people: docs<Specialist>(d.team?.members).filter((s) => inRegion(s) && matches(s)) }))
-    .filter((g) => g.people.length)
-  // With no filter, show a few people per department, and skip departments (Sleep, Surgery) whose people all appear above; filtering shows everyone.
+    // Every department gets a section; one with nobody listed yet (Dermatology) shows a note unless a name or region filter is on
+    .filter((g) => g.people.length || (!g.d.team?.members?.length && !region && !q))
+  // With no filter, show a few people per department; filtering shows everyone.
   const browsing = !care && !region && !q
   const count = new Set(groups.flatMap((g) => g.people.map((p) => p.id))).size
-  const seen = new Set<number>()
-  const shown = browsing
-    ? groups.filter((g) => {
-        const fresh = g.people.some((p) => !seen.has(p.id))
-        g.people.forEach((p) => seen.add(p.id))
-        return fresh
-      })
-    : groups
+  const shown = groups
 
   return (
     <>
@@ -130,7 +122,13 @@ export default async function Specialists({ searchParams }: Props) {
                   </Link>
                 )}
               </div>
-              <TeamGrid people={browsing ? people.slice(0, 4) : people} flip />
+              {people.length ? (
+                <TeamGrid people={browsing ? people.slice(0, 4) : people} flip />
+              ) : (
+                <p className="lede" style={{ margin: 0 }}>
+                  Our {d.name.toLowerCase()} providers aren’t listed online yet. Call {MAIN_PHONE} or <Link href={`/book?care=${d.slug}`}>request an appointment</Link> and our care team will book you in.
+                </p>
+              )}
             </div>
           ))}
           {staff.length ? (
