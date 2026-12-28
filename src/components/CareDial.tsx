@@ -109,7 +109,7 @@ export function CareDial({ stops, current }: { stops: CareStop[]; current: strin
         aria-valuemin={0}
         aria-valuemax={last}
         aria-valuenow={live}
-        aria-valuetext={s.count ? `${s.label}, ${s.count}` : s.label}
+        aria-valuetext={`${s.label}, ${s.count}`}
         onKeyDown={onKeyDown}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
@@ -132,7 +132,7 @@ export function CareDial({ stops, current }: { stops: CareStop[]; current: strin
                 style={{ opacity: 1 - k * 0.3, transform: `scale(${1 - k * 0.22})` }}
               >
                 {st.label}
-                {st.count ? <span className="count">{st.count}</span> : null}
+                <span className="count">{st.count}</span>
               </span>
             )
           })}

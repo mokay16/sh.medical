@@ -31,15 +31,17 @@ export default async function Specialists({ searchParams }: Props) {
   const SHORT: Record<string, string> = { ent: 'ENT', audiology: 'Audiology', allergy: 'Allergy', sleep: 'Sleep', voice: 'Voice', balance: 'Balance', 'facial-plastics': 'Facial', dermatology: 'Derm', surgery: 'Surgery', wellness: 'Wellness' }
   const stops: CareStop[] = [
     { key: 'all', label: 'All care', short: 'All', count: all.length, href: href({ care: '' }) },
-    ...departments.map((d) => ({ key: d.slug, label: d.name, short: SHORT[d.slug] || d.name.split(' ')[0], count: d.team?.members?.length || 0, href: href({ care: d.slug }) })),
+    ...departments
+      .filter((d) => d.team?.members?.length)
+      .map((d) => ({ key: d.slug, label: d.name, short: SHORT[d.slug] || d.name.split(' ')[0], count: d.team?.members?.length || 0, href: href({ care: d.slug }) })),
     ...(staffAll.length ? [{ key: 'staff', label: 'Administrative staff', short: 'Staff', count: staffAll.length, href: href({ care: 'staff', region: '' }) }] : []),
   ]
 
   const groups = departments
     .filter((d) => !staffMode && (!care || d.slug === care))
     .map((d) => ({ d, people: docs<Specialist>(d.team?.members).filter((s) => inRegion(s) && matches(s)) }))
-    // Every department gets a section; one with nobody listed yet (Dermatology) shows a note unless a name or region filter is on
-    .filter((g) => g.people.length || (!g.d.team?.members?.length && !region && !q))
+    // Every department with providers gets its own section, even when they also appear under another department
+    .filter((g) => g.people.length)
   // With no filter, show a few people per department; filtering shows everyone.
   const browsing = !care && !region && !q
   const count = new Set(groups.flatMap((g) => g.people.map((p) => p.id))).size
@@ -103,11 +105,9 @@ export default async function Specialists({ searchParams }: Props) {
       </section>
       <section className="section">
         <div className="wrap stack" style={{ gap: 72 }}>
-          {staffMode || count || !groups.length ? (
-            <p className="muted" style={{ margin: 0 }} aria-live="polite">
-              {staffMode ? `${staff.length} staff member${staff.length === 1 ? '' : 's'}` : `${count} specialist${count === 1 ? '' : 's'} found`}
-            </p>
-          ) : null}
+          <p className="muted" style={{ margin: 0 }} aria-live="polite">
+            {staffMode ? `${staff.length} staff member${staff.length === 1 ? '' : 's'}` : `${count} specialist${count === 1 ? '' : 's'} found`}
+          </p>
           {shown.map(({ d, people }) => (
             <div key={d.slug} className="stack" style={{ gap: 28 }}>
               <div className="section-head" style={{ marginBottom: 0 }}>
@@ -124,13 +124,7 @@ export default async function Specialists({ searchParams }: Props) {
                   </Link>
                 )}
               </div>
-              {people.length ? (
-                <TeamGrid people={browsing ? people.slice(0, 4) : people} flip />
-              ) : (
-                <p className="lede" style={{ margin: 0 }}>
-                  Our {d.name.toLowerCase()} providers aren’t listed online yet. Call {MAIN_PHONE} or <Link href={`/book?care=${d.slug}`}>request an appointment</Link> and our care team will book you in.
-                </p>
-              )}
+              <TeamGrid people={browsing ? people.slice(0, 4) : people} flip />
             </div>
           ))}
           {staff.length ? (
