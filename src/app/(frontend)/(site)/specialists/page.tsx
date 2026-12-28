@@ -103,9 +103,11 @@ export default async function Specialists({ searchParams }: Props) {
       </section>
       <section className="section">
         <div className="wrap stack" style={{ gap: 72 }}>
-          <p className="muted" style={{ margin: 0 }} aria-live="polite">
-            {staffMode ? `${staff.length} staff member${staff.length === 1 ? '' : 's'}` : `${count} specialist${count === 1 ? '' : 's'} found`}
-          </p>
+          {staffMode || count || !groups.length ? (
+            <p className="muted" style={{ margin: 0 }} aria-live="polite">
+              {staffMode ? `${staff.length} staff member${staff.length === 1 ? '' : 's'}` : `${count} specialist${count === 1 ? '' : 's'} found`}
+            </p>
+          ) : null}
           {shown.map(({ d, people }) => (
             <div key={d.slug} className="stack" style={{ gap: 28 }}>
               <div className="section-head" style={{ marginBottom: 0 }}>
