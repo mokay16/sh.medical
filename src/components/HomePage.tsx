@@ -51,18 +51,22 @@ const RESOURCES: [string, string, string, string][] = [
 ]
 
 type Department = Awaited<ReturnType<typeof getDepartments>>[number]
+type Specialist = Awaited<ReturnType<typeof getSpecialists>>[number]
 
 /** The home page. A preview can draw "Who we are" and the "Our care" cards its own way and pass its own "How we care" points; without them, the standard ones show. */
 export async function HomePage({
   whoWeAre,
   careIntro,
   departmentCards,
+  team,
   pillars = PILLARS,
 }: {
   whoWeAre?: (departments: Department[]) => ReactNode
   /** Its own "Our care" headline and the sentence that goes with it. */
   careIntro?: { title: string; text: string }
   departmentCards?: (departments: Department[]) => ReactNode
+  /** Its own specialists section, shown above the patient stories instead of below them. */
+  team?: (specialists: Specialist[]) => ReactNode
   pillars?: Pillar[]
 }) {
   const [departments, specialists] = await Promise.all([getDepartments(), getSpecialists()])
@@ -297,66 +301,70 @@ export async function HomePage({
         </div>
       </section>
 
+      {team?.(specialists)}
+
       {/* Patient stories */}
       <section className="section" style={{ paddingBottom: 'clamp(24px, 3vw, 40px)' }}>
         <StoryCarousel stories={stories} allHref="/about#reviews" />
       </section>
 
       {/* Specialists */}
-      <section className="section">
-        <div className="wrap">
-          <div className="section-head">
-            <div>
-              <p className="eyebrow">Meet your specialists</p>
-              <h2 className="h2" style={{ fontSize: 'clamp(36px, 3.9vw, 56px)' }}>
-                Deep expertise. People you’ll be glad to see again.
-              </h2>
-            </div>
-            <Link className="btn btn--outline" href="/specialists">
-              Find a specialist
-            </Link>
-          </div>
-          <div className="spec-feature">
-            {lead ? (
-              <Link href={`/specialists/${lead.slug}`} className="spec-lead">
-                <Img media={media(lead.photo)} alt={lead.name} quality={90} sizes="(max-width: 900px) 100vw, 620px" />
-                <div className="stack" style={{ gap: 14, padding: 32 }}>
-                  <p className="eyebrow">ENT · Head &amp; neck surgery</p>
-                  <p className="serif" style={{ margin: 0, fontSize: 36, lineHeight: 1.08 }}>
-                    {lead.name}
-                  </p>
-                  <p className="muted" style={{ margin: 0 }}>
-                    Adult and pediatric ENT with a focus on sinus, ear and thyroid care. With the practice since 2001; Assistant Clinical Professor at
-                    UCSF.
-                  </p>
-                  <blockquote className="serif" style={{ margin: 0, fontSize: 20, lineHeight: 1.35 }}>
-                    “Dr. Jacob Johnson has been my ENT for over a decade, and there’s nobody better.”
-                  </blockquote>
-                  <span className="link-arrow" style={{ color: 'var(--teal)', display: 'inline-flex', gap: 8, alignItems: 'center' }}>
-                    View profile <Icon name="arrow_forward" size={18} className="ms--sm" />
-                  </span>
-                </div>
+      {team ? null : (
+        <section className="section">
+          <div className="wrap">
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">Meet your specialists</p>
+                <h2 className="h2" style={{ fontSize: 'clamp(36px, 3.9vw, 56px)' }}>
+                  Deep expertise. People you’ll be glad to see again.
+                </h2>
+              </div>
+              <Link className="btn btn--outline" href="/specialists">
+                Find a specialist
               </Link>
-            ) : null}
-            <div className="spec-grid">
-              {portraits.map((s) => (
-                <Link key={s!.id} href={`/specialists/${s!.slug}`} className="person">
-                  <Img media={media(s!.photo)} alt={s!.name} className="portrait" quality={90} sizes="(max-width: 680px) 50vw, 240px" />
-                  <span className="name" style={{ fontSize: 20 }}>
-                    {s!.name}
-                  </span>
-                  <span className="meta">{s!.role}</span>
+            </div>
+            <div className="spec-feature">
+              {lead ? (
+                <Link href={`/specialists/${lead.slug}`} className="spec-lead">
+                  <Img media={media(lead.photo)} alt={lead.name} quality={90} sizes="(max-width: 900px) 100vw, 620px" />
+                  <div className="stack" style={{ gap: 14, padding: 32 }}>
+                    <p className="eyebrow">ENT · Head &amp; neck surgery</p>
+                    <p className="serif" style={{ margin: 0, fontSize: 36, lineHeight: 1.08 }}>
+                      {lead.name}
+                    </p>
+                    <p className="muted" style={{ margin: 0 }}>
+                      Adult and pediatric ENT with a focus on sinus, ear and thyroid care. With the practice since 2001; Assistant Clinical Professor at
+                      UCSF.
+                    </p>
+                    <blockquote className="serif" style={{ margin: 0, fontSize: 20, lineHeight: 1.35 }}>
+                      “Dr. Jacob Johnson has been my ENT for over a decade, and there’s nobody better.”
+                    </blockquote>
+                    <span className="link-arrow" style={{ color: 'var(--teal)', display: 'inline-flex', gap: 8, alignItems: 'center' }}>
+                      View profile <Icon name="arrow_forward" size={18} className="ms--sm" />
+                    </span>
+                  </div>
                 </Link>
-              ))}
-              <Link href="/specialists" className="spec-count">
-                <span className="serif">{specialists.length}</span>
-                <span>ENT physicians, audiologists, allergists, therapists and speech-language pathologists</span>
-                <strong>See everyone →</strong>
-              </Link>
+              ) : null}
+              <div className="spec-grid">
+                {portraits.map((s) => (
+                  <Link key={s!.id} href={`/specialists/${s!.slug}`} className="person">
+                    <Img media={media(s!.photo)} alt={s!.name} className="portrait" quality={90} sizes="(max-width: 680px) 50vw, 240px" />
+                    <span className="name" style={{ fontSize: 20 }}>
+                      {s!.name}
+                    </span>
+                    <span className="meta">{s!.role}</span>
+                  </Link>
+                ))}
+                <Link href="/specialists" className="spec-count">
+                  <span className="serif">{specialists.length}</span>
+                  <span>ENT physicians, audiologists, allergists, therapists and speech-language pathologists</span>
+                  <strong>See everyone →</strong>
+                </Link>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* In-network insurance */}
       <section className="section" style={{ paddingTop: 0 }} aria-labelledby="ins-h">
