@@ -1304,32 +1304,62 @@ html:has(.hp-dialog[open]) {
   margin-top: 2px;
 }
 
-/* Option 3 · "Who we are": label above the text, full width, without the empty left column */
+/* Option 3 · "Who we are": the statement on the left, the four figures in one panel on the right */
 .home-2col .who {
-  padding-block: clamp(36px, 4vw, 56px) clamp(20px, 2vw, 28px);
+  padding-block: clamp(40px, 5vw, 72px) clamp(28px, 3vw, 44px);
+}
+.home-2col .who > .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
 }
 .home-2col .who-row {
   flex-direction: column;
-  gap: 14px;
+  gap: 18px;
 }
 .home-2col .who-label {
   width: auto;
   padding-top: 0;
 }
 .home-2col .who-text {
-  font-size: clamp(26px, 2.8vw, 40px);
+  font-size: clamp(26px, 2.5vw, 36px);
+  line-height: 1.24;
   text-wrap: pretty;
 }
+.home-2col .who-text em {
+  white-space: nowrap;
+}
+/* the 1px gaps show the panel's own color as hairlines between the figures */
 .home-2col .who-stats {
-  gap: 24px 32px;
-  margin: clamp(22px, 2.2vw, 32px) 0 0;
-  padding-top: clamp(22px, 2.2vw, 30px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--line);
+}
+.home-2col .who-stats > div {
+  padding: clamp(18px, 2vw, 28px);
+  background: var(--paper);
+}
+.home-2col .who-stats .stat {
+  font-size: clamp(38px, 3.4vw, 48px);
+}
+.home-2col .who-stats .stat span {
+  font-size: 0.55em;
 }
 .home-2col .who-stats p {
-  margin-top: 6px;
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.45;
+  text-wrap: balance;
 }
-@media (max-width: 600px) {
-  .home-2col .who-stats .stat {
-    font-size: 44px;
+@media (max-width: 900px) {
+  .home-2col .who > .wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
   }
 }
