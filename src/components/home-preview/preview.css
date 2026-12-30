@@ -1353,8 +1353,9 @@ html:has(.hp-dialog[open]) {
 .who-facts strong {
   display: block;
   margin-bottom: 4px;
-  font-size: 36px;
-  font-weight: 700;
+  font-family: var(--serif);
+  font-size: 42px;
+  font-weight: inherit;
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
   color: var(--teal);
@@ -1392,6 +1393,6 @@ html:has(.hp-dialog[open]) {
     padding: 0 14px;
   }
   .who-facts strong {
-    font-size: 28px;
+    font-size: 32px;
   }
 }
