@@ -1303,3 +1303,33 @@ html:has(.hp-dialog[open]) {
 .home-2col .pillar-quote figcaption {
   margin-top: 2px;
 }
+
+/* Option 3 · "Who we are": label above the text, full width, without the empty left column */
+.home-2col .who {
+  padding-block: clamp(36px, 4vw, 56px) clamp(20px, 2vw, 28px);
+}
+.home-2col .who-row {
+  flex-direction: column;
+  gap: 14px;
+}
+.home-2col .who-label {
+  width: auto;
+  padding-top: 0;
+}
+.home-2col .who-text {
+  font-size: clamp(26px, 2.8vw, 40px);
+  text-wrap: pretty;
+}
+.home-2col .who-stats {
+  gap: 24px 32px;
+  margin: clamp(22px, 2.2vw, 32px) 0 0;
+  padding-top: clamp(22px, 2.2vw, 30px);
+}
+.home-2col .who-stats p {
+  margin-top: 6px;
+}
+@media (max-width: 600px) {
+  .home-2col .who-stats .stat {
+    font-size: 44px;
+  }
+}
