@@ -5708,26 +5708,74 @@ html.motion .reveal.is-in {
   }
 
   /* Option 3's own sections */
+  /* Home: department cards two side by side, photo on top; the whole card is the link */
   .home-2col .pop-cards {
-    --photo: 100px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .home-2col .pop-card {
-    padding-block: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    padding: 0;
     border-radius: 18px;
+    overflow: hidden;
+  }
+  .home-2col .pop-card > img {
+    flex: none;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
   .home-2col .pop-card > div {
-    gap: 4px;
-    padding: 0 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
   }
   .home-2col .pop-card .h3 {
-    font-size: 19px !important;
+    font-size: 18px !important;
+    line-height: 1.15;
   }
   .home-2col .pop-card p {
     font-size: 14px;
+    line-height: 1.4;
   }
   .home-2col .pop-card .pop-label {
+    display: none;
+  }
+  .home-2col .pop-card .dept-btn,
+  .home-2col .pop-card .dept-btn:is(:hover, :focus-visible) {
+    position: static;
+    align-self: stretch;
+    justify-content: center;
+    min-height: 44px;
+    margin-top: auto;
+    padding: 4px 6px;
     font-size: 13px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+    transform: none;
+  }
+  .home-2col .pop-card .dept-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .home-2col .pop-card .arrow-dot,
+  .home-2col .pop-card .btn-swap > span:last-child {
+    display: none;
+  }
+  .home-2col .pop-card .btn-swap > span:first-child {
+    opacity: 1 !important;
+    transform: none !important;
   }
   .home-2col .story-carousel .story-quote {
     font-size: 21px !important;
@@ -5791,9 +5839,6 @@ html.motion .reveal.is-in {
   main a.card:has(> div > .cover) {
     grid-template-columns: 72px minmax(0, 1fr);
   }
-  .home-2col .pop-cards {
-    --photo: 72px;
-  }
   .dept-card .copy,
   .dept-card.flip .copy {
     padding: 10px;
@@ -5802,14 +5847,10 @@ html.motion .reveal.is-in {
     font-size: 16px !important;
   }
   .home-2col .pop-card > div {
-    padding: 0 10px;
+    padding: 10px;
   }
-  .home-2col .pop-card .dept-btn {
-    padding: 0 10px 0 40px;
-    font-size: 13px;
-  }
-  .home-2col .pop-card .dept-btn:is(:hover, :focus-visible) {
-    padding: 0 40px 0 10px;
+  .home-2col .pop-card .h3 {
+    font-size: 16px !important;
   }
 }
 
