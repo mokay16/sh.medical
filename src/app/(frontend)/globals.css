@@ -5299,3 +5299,504 @@ html.motion .reveal.is-in {
   }
 }
 
+
+/* ------------------------------------------------------------------
+   Phones: a smaller scale for text, spacing and cards.
+   Sizes follow large medical sites on a 390px screen (main title 32-42,
+   section titles 24-32, card titles 18-20, text 15-16). Fields stay at
+   16px so iPhones don't zoom in, and tap targets stay at 44px or more.
+   ------------------------------------------------------------------ */
+@media (max-width: 640px) {
+  :root {
+    --section: 44px;
+  }
+  body {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  /* Text */
+  .eyebrow {
+    font-size: 12px;
+  }
+  main .h1,
+  main .sp-banner-text .h1 {
+    font-size: 34px !important;
+    line-height: 1.1;
+  }
+  main .h2,
+  main .cta-3d .h2 {
+    font-size: 27px !important;
+    line-height: 1.14;
+  }
+  main .h3 {
+    font-size: 20px !important;
+    line-height: 1.2;
+  }
+  main .lede {
+    font-size: 16px !important;
+    line-height: 1.55;
+  }
+  main .stack > p.serif[style*='font-size'],
+  main .guide-empty > p.serif {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+  }
+  main .who-text {
+    font-size: 21px !important;
+    line-height: 1.32;
+  }
+  main .story-quote {
+    font-size: 21px;
+    line-height: 1.32;
+  }
+  .prose h2 {
+    font-size: 23px;
+    margin-top: 30px;
+  }
+  .prose p,
+  .prose li {
+    font-size: 16px;
+  }
+  .faq-q {
+    font-size: 18px;
+  }
+
+  /* Spacing between and inside sections */
+  .section-head {
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .section-head > div {
+    gap: 10px;
+  }
+  main .btn {
+    min-height: 46px;
+    padding-inline: 20px;
+    font-size: 15px;
+  }
+  .cta-3d .btn {
+    min-height: 48px;
+  }
+  .cta-3d-content {
+    gap: 20px;
+    padding: 28px 22px;
+  }
+  .card {
+    padding: 20px;
+  }
+  .glance,
+  .not-sure {
+    padding: 22px;
+    gap: 16px;
+    border-radius: 20px;
+  }
+  .checks li {
+    font-size: 15px;
+  }
+
+  /* Home: opening */
+  .home-hero--full .home-hero-photo {
+    height: calc(var(--hero-overlap) + 230px);
+    margin-bottom: 24px;
+  }
+  .home-hero--full .finder {
+    margin-top: 24px;
+  }
+  .finder {
+    gap: 10px;
+    padding: 18px;
+  }
+  .finder-title {
+    font-size: 19px;
+  }
+  .finder-field select {
+    min-height: 46px;
+  }
+
+  /* Home: figures */
+  .who-row {
+    gap: 12px;
+  }
+  .who-stats {
+    gap: 18px 20px;
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+  .who-stats .stat {
+    font-size: 34px;
+  }
+  .who-stats .stat span {
+    font-size: 20px;
+  }
+  .who-stats p {
+    font-size: 14px;
+  }
+
+  /* Home: department cards become short rows, photo on the left */
+  .dept-card,
+  .dept-card.flip {
+    grid-template-columns: 108px minmax(0, 1fr);
+    border-radius: 20px;
+    background: var(--teal);
+  }
+  .stack:has(> .dept-card) {
+    gap: 12px !important;
+  }
+  .dept-card::after,
+  .dept-card.flip::after {
+    content: none;
+  }
+  .dept-card > img,
+  .dept-card.flip > img {
+    position: static;
+    order: 0;
+    height: 0;
+    min-height: 100%;
+  }
+  .dept-card .copy,
+  .dept-card.flip .copy {
+    padding: 16px;
+    gap: 8px;
+  }
+  main .dept-card .h2 {
+    font-size: 20px !important;
+  }
+  .dept-card p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  .dept-card .dchips {
+    display: none;
+  }
+
+  /* Home: how we care */
+  .care-split {
+    gap: 24px;
+  }
+  .pillars li {
+    gap: 12px;
+    padding: 18px 0;
+  }
+  .pillars .num {
+    width: 28px;
+    font-size: 16px;
+  }
+  .pillars p {
+    margin-top: 6px;
+    font-size: 15px;
+  }
+  .pillar-quote blockquote {
+    font-size: 16px;
+  }
+
+  /* Specialists */
+  .person {
+    gap: 5px;
+  }
+  .person .portrait,
+  .person .mono {
+    border-radius: 16px;
+  }
+  main .person .name {
+    font-size: 17px !important;
+  }
+  .meta {
+    font-size: 13px;
+  }
+  .spec-lead {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr);
+    border-radius: 20px;
+  }
+  .spec-lead > img {
+    height: 0;
+    min-height: 100%;
+  }
+  .spec-lead > .stack {
+    gap: 8px !important;
+    padding: 16px !important;
+  }
+  main .spec-lead > .stack > p.serif {
+    font-size: 20px !important;
+  }
+  .spec-lead .muted {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  main .spec-lead blockquote {
+    font-size: 15px !important;
+  }
+  .spec-grid {
+    gap: 20px 14px;
+  }
+  .spec-count {
+    min-height: 0;
+    padding: 18px;
+    gap: 6px;
+    border-radius: 18px;
+  }
+  .spec-count .serif {
+    font-size: 34px;
+  }
+  .team-card {
+    grid-template-columns: 112px minmax(0, 1fr);
+    border-radius: 18px;
+  }
+  .team-card-img,
+  .team-card-img img {
+    height: 100%;
+    min-height: 150px;
+  }
+  .team-card-body {
+    gap: 5px;
+    padding: 14px 16px;
+  }
+  .team-card-name {
+    font-size: 19px;
+  }
+  .team-card-where {
+    font-size: 14px;
+  }
+
+  /* Home: locations */
+  .loc-band {
+    grid-template-columns: minmax(0, 1fr);
+    border-radius: 22px;
+  }
+  .loc-band > .stack {
+    gap: 18px;
+    padding: 26px 22px;
+  }
+  .loc-regions {
+    gap: 12px;
+  }
+  .loc-regions dd {
+    margin-top: 0;
+    font-size: 15px;
+  }
+  .loc-search {
+    gap: 8px;
+  }
+  .loc-search input {
+    min-height: 46px;
+    padding: 0 16px;
+  }
+  .loc-photo {
+    height: 160px;
+  }
+  .resource {
+    gap: 6px;
+    padding: 18px;
+    border-radius: 18px;
+  }
+  main .resource .serif {
+    font-size: 20px !important;
+  }
+
+  /* Locations page */
+  .region-head h2 {
+    font-size: 23px;
+    line-height: 1.2;
+  }
+  .region-head span {
+    white-space: nowrap;
+  }
+
+  .loc-photo-box {
+    aspect-ratio: 5 / 2;
+  }
+  .loc-card {
+    gap: 14px;
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .loc-card.with-photo > .stack {
+    gap: 7px !important;
+    padding: 0 16px 8px;
+  }
+  .loc-card h3 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+  .loc-card address {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .loc-card .acts {
+    gap: 0 14px;
+    padding-top: 2px;
+    font-size: 14px;
+  }
+
+  /* About */
+  .values {
+    gap: 10px;
+  }
+  .mini-review {
+    padding: 18px;
+    border-radius: 18px;
+  }
+  main .mini-review > .serif,
+  main .apart-grid .serif {
+    font-size: 19px !important;
+  }
+
+  /* Buttons that sit in pairs or inside small cards */
+  .btn-row {
+    gap: 10px;
+  }
+  main .btn {
+    padding-inline: 16px;
+  }
+  .dept-card .dept-btn {
+    --dot: 30px;
+    min-height: 44px;
+    padding: 0 14px 0 44px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .dept-card .dept-btn .arrow-dot {
+    width: 30px;
+    height: 30px;
+    left: 7px;
+  }
+  .dept-card .dept-btn:hover {
+    padding: 0 44px 0 14px;
+  }
+  .dept-card .dept-btn:hover .arrow-dot {
+    left: calc(100% - 37px);
+  }
+
+  /* Long pages of groups: closer together */
+  main .wrap.stack:is([style*='gap:72'], [style*='gap: 72'], [style*='gap:56'], [style*='gap: 56']) {
+    gap: 36px !important;
+  }
+  main .wrap.stack > .stack {
+    gap: 14px !important;
+  }
+  .stories > .stack,
+  .story-carousel > .stack {
+    gap: 14px !important;
+  }
+  .grid:has(> .resource) {
+    --cols: 2 !important;
+    gap: 12px;
+  }
+  .resource {
+    min-height: 0 !important;
+  }
+  .resource span {
+    font-size: 14px;
+  }
+
+  /* Option 3's own sections */
+  .home-2col .pop-cards {
+    --photo: 100px;
+    gap: 12px;
+  }
+  .home-2col .pop-card {
+    padding-block: 12px;
+    border-radius: 18px;
+  }
+  .home-2col .pop-card > div {
+    gap: 4px;
+    padding: 0 14px;
+  }
+  .home-2col .pop-card .h3 {
+    font-size: 19px !important;
+  }
+  .home-2col .pop-card p {
+    font-size: 14px;
+  }
+  .home-2col .pop-card .pop-label {
+    font-size: 13px;
+  }
+  .home-2col .story-carousel .story-quote {
+    font-size: 21px !important;
+  }
+  .home-2col .who-lede {
+    font-size: 16px !important;
+  }
+
+  /* Links are 44px tall already, so the footer needs no extra gaps */
+  .footer-cols {
+    gap: 24px;
+  }
+  .footer-col {
+    gap: 0;
+  }
+  .site-footer {
+    padding-block: 44px 28px;
+  }
+
+  /* Our care page: the same short rows as the home page */
+  main a.card:has(> div > .cover) {
+    display: grid;
+    grid-template-columns: 108px minmax(0, 1fr);
+  }
+  main a.card > div:has(> .cover) {
+    aspect-ratio: auto !important;
+  }
+  main a.card > div:has(> .cover) > span {
+    left: 8px !important;
+    bottom: 8px !important;
+    padding: 5px !important;
+    border-radius: 11px !important;
+  }
+  main a.card > div:has(> .cover) > span :is(img, .badge-placeholder) {
+    width: 34px !important;
+    height: 34px !important;
+  }
+  main a.card > div:has(> .cover) + .stack {
+    padding: 16px !important;
+    gap: 6px !important;
+  }
+
+  /* Department pages: photo cards and the band above them */
+  .tx-card {
+    min-height: 250px;
+  }
+  .section--dark[style*='padding-bottom'] {
+    padding-bottom: 28px !important;
+  }
+  .section--dark[style*='padding-bottom'] + .section {
+    padding-top: 28px !important;
+  }
+
+  .resource .serif {
+    line-height: 1.2;
+  }
+}
+
+/* The smallest phones: narrower photos so the buttons fit beside them */
+@media (max-width: 359px) {
+  .dept-card,
+  .dept-card.flip,
+  main a.card:has(> div > .cover) {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+  .home-2col .pop-cards {
+    --photo: 72px;
+  }
+  .dept-card .copy,
+  .dept-card.flip .copy {
+    padding: 14px 12px;
+  }
+  .home-2col .pop-card > div {
+    padding: 0 10px;
+  }
+  .dept-card .dept-btn,
+  .home-2col .pop-card .dept-btn {
+    padding: 0 10px 0 40px;
+    font-size: 13px;
+  }
+  .dept-card .dept-btn:hover,
+  .home-2col .pop-card .dept-btn:is(:hover, :focus-visible) {
+    padding: 0 40px 0 10px;
+  }
+}
