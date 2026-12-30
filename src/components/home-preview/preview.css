@@ -1442,35 +1442,6 @@ html:has(.hp-dialog[open]) {
   max-width: none;
   font-size: clamp(30px, 2.75vw, 42px);
 }
-.team-section .section-head > .wheel-side {
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 14px;
-}
-.wheel-controls {
-  display: flex;
-  gap: 8px;
-}
-.wheel-controls button {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--field);
-  border-radius: 50%;
-  background: var(--white);
-  color: var(--teal);
-  cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-.wheel-controls button:hover {
-  background: var(--teal);
-  color: #fff;
-}
-.wheel-controls button:first-child .ms {
-  transform: scaleX(-1);
-}
 .wheel {
   --w: 216px;
   --h: 262px;
@@ -1589,17 +1560,6 @@ html:has(.hp-dialog[open]) {
   .team-section .section-head {
     gap: 18px;
     margin-bottom: 24px;
-  }
-  .team-section .section-head > .wheel-side {
-    justify-content: space-between;
-    flex-wrap: nowrap;
-    width: 100%;
-    gap: 10px;
-  }
-  .wheel-side .btn {
-    padding-inline: 16px;
-    font-size: 15px;
-    white-space: nowrap;
   }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
 import Link from 'next/link'
-import { Icon } from '@/components/ui'
 
 export type TeamMember = { slug: string; name: string; role: string; photo: ReactNode }
 
@@ -21,17 +20,15 @@ const place = (d: number) => ({
 
 /**
  * An endless arc of portraits that glides along by itself. The three in the middle (and any under the mouse) are in color.
- * It eases to a stop while someone points at it, drags it, is using it with the keyboard or has paused it, and never starts with reduced motion.
+ * It eases to a stop while someone points at it, drags it, or is using it with the keyboard, and never starts with reduced motion.
  */
 export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: ReactNode; all: ReactNode }) {
   const n = people.length
   const root = useRef<HTMLDivElement>(null)
   const list = useRef<HTMLUListElement>(null)
   const [mid, setMid] = useState(0)
-  const [paused, setPaused] = useState(false)
-  const [reduced, setReduced] = useState(false)
   // The moving parts live outside React: they change on every frame.
-  const m = useRef({ at: 0, speed: 0, target: null as number | null, hover: false, focus: false, paused: false, still: false })
+  const m = useRef({ at: 0, speed: 0, target: null as number | null, hover: false, focus: false, still: false })
   const drag = useRef<{ x: number; from: number; step: number; moved: boolean; lastX: number; lastT: number; v: number } | null>(null)
 
   /** Steps from the middle, going round the shorter way */
@@ -39,10 +36,6 @@ export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: R
     const d = (((i - at) % n) + n) % n
     return d > n / 2 ? d - n : d
   }
-
-  useEffect(() => {
-    m.current.paused = paused
-  }, [paused])
 
   useEffect(() => {
     const el = root.current
@@ -53,7 +46,6 @@ export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: R
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
     const setMotion = () => {
       s.still = mq.matches
-      setReduced(mq.matches)
     }
     setMotion()
     mq.addEventListener('change', setMotion)
@@ -84,7 +76,7 @@ export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: R
           s.target = null
         }
       } else {
-        const want = s.still || s.paused || s.hover || s.focus || drag.current ? 0 : SPEED
+        const want = s.still || s.hover || s.focus || drag.current ? 0 : SPEED
         s.speed += (want - s.speed) * (1 - Math.exp(-dt * 4))
         if (want === 0 && s.speed < 0.002) s.speed = 0
         s.at += s.speed * dt
@@ -117,11 +109,6 @@ export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: R
       near.disconnect()
     }
   }, [])
-
-  const go = (by: number) => {
-    const s = m.current
-    s.target = Math.round(s.target ?? s.at) + by
-  }
 
   const onKeyDown = (e: KeyboardEvent) => {
     const by = { ArrowRight: 1, ArrowLeft: -1 }[e.key]
@@ -175,22 +162,7 @@ export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: R
     >
       <div className="wrap section-head">
         {head}
-        <div className="wheel-side">
-          <div className="wheel-controls">
-            <button type="button" aria-label="Previous specialist" onClick={() => go(-1)}>
-              <Icon name="arrow_forward" size={20} />
-            </button>
-            {reduced ? null : (
-              <button type="button" aria-label={paused ? 'Play' : 'Pause'} onClick={() => setPaused((p) => !p)}>
-                <Icon name={paused ? 'play_arrow' : 'pause'} size={20} />
-              </button>
-            )}
-            <button type="button" aria-label="Next specialist" onClick={() => go(1)}>
-              <Icon name="arrow_forward" size={20} />
-            </button>
-          </div>
-          {all}
-        </div>
+        {all}
       </div>
       <div
         className="wheel"
