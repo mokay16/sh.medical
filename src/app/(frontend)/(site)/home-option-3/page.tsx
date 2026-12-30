@@ -37,6 +37,12 @@ type Specialist = Awaited<ReturnType<typeof getSpecialists>>[number]
 const NOT_ON_HOME = ['jenna-cullinan-au-d']
 const FIRST = 'jacob-johnson-md'
 
+/** Long titles keep only their first part, so the label leaves the face clear. */
+function shortRole(role: string) {
+  const full = role.replace(/ · bio to come$/, '')
+  return full.length > 34 ? full.split(' · ')[0] : full
+}
+
 /** Everyone with a photo, with the fields of care spread evenly so neighbors differ, starting from FIRST. */
 function teamOrder(specialists: Specialist[]) {
   const groups = new Map<string, Specialist[]>()
@@ -116,7 +122,7 @@ export default function HomeOption3() {
               people={teamOrder(specialists).map((s) => ({
                 slug: s.slug,
                 name: s.name,
-                role: (s.role || '').replace(/ · bio to come$/, ''),
+                role: shortRole(s.role || ''),
                 photo: <Img media={media(s.photo)} alt="" quality={90} sizes="240px" />,
               }))}
             />

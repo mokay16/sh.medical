@@ -1428,10 +1428,11 @@ html:has(.hp-dialog[open]) {
 
 /* Option 3 · specialists: an arc of portraits that moves along by itself; the middle one is in color */
 .team-section {
-  padding-block: clamp(44px, 5vw, 72px) clamp(20px, 2vw, 28px);
+  padding-block: clamp(44px, 5vw, 72px) 8px;
   overflow-x: clip;
 }
 .team-section .section-head {
+  gap: 20px 32px;
   margin-bottom: 30px;
 }
 .team-section .section-head > div {
@@ -1439,7 +1440,7 @@ html:has(.hp-dialog[open]) {
 }
 .team-section .h2 {
   max-width: none;
-  font-size: clamp(30px, 3vw, 44px);
+  font-size: clamp(30px, 2.75vw, 42px);
 }
 .team-section .section-head > .wheel-side {
   flex-direction: row;
@@ -1475,7 +1476,8 @@ html:has(.hp-dialog[open]) {
   --h: 262px;
   --step: 238px;
   --drop: 16px;
-  height: calc(var(--h) + 4 * var(--drop) + 26px);
+  --rows: 3; /* how far down the last card in view sits */
+  height: calc(var(--h) + var(--rows) * var(--drop) + 20px);
   touch-action: pan-y;
   user-select: none;
 }
@@ -1567,6 +1569,7 @@ html:has(.hp-dialog[open]) {
     --h: 240px;
     --step: 212px;
     --drop: 14px;
+    --rows: 2;
   }
 }
 @media (max-width: 600px) {
@@ -1576,8 +1579,14 @@ html:has(.hp-dialog[open]) {
   }
   .team-section .section-head > .wheel-side {
     justify-content: space-between;
+    flex-wrap: nowrap;
     width: 100%;
     gap: 10px;
+  }
+  .wheel-side .btn {
+    padding-inline: 16px;
+    font-size: 15px;
+    white-space: nowrap;
   }
 }
 @media (prefers-reduced-motion: reduce) {
