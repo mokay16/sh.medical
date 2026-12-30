@@ -31,7 +31,7 @@ const PILLARS: Pillar[] = [
   ['Always advancing', 'New diagnostics and treatments through clinical research, plus whole-person wellness care.'],
 ]
 
-/** Option 3: the live home page with short, white department cards whose photo stands out past the card's edge. */
+/** Option 3: the live home page with short, teal department cards whose photo stands out past the card's edge. */
 export default function HomeOption3() {
   return (
     <div className="home-2col">
@@ -83,7 +83,10 @@ export default function HomeOption3() {
                   <h3 className="h3">{d.name}</h3>
                   <p>{SHORT[d.slug] || d.home?.summary}</p>
                   <Link href={`/care/${d.slug}`} className="dept-btn">
-                    Explore {d.home?.short}
+                    <span className="btn-swap">
+                      <span>Explore {d.home?.short}</span>
+                      <span aria-hidden="true">See more</span>
+                    </span>
                     <span className="arrow-dot">
                       <Icon name="arrow_forward" />
                     </span>

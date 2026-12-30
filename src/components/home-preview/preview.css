@@ -1079,15 +1079,12 @@ html:has(.hp-dialog[open]) {
   }
 }
 
-/* Option 3 · the live home page with white department cards; each photo stands out past the card's outer edge */
+/* Option 3 · the live home page with teal department cards; each photo stands out past the card's outer edge */
 .home-2col #care {
-  background: linear-gradient(180deg, var(--white) 0, var(--mist) 260px);
+  background: var(--white);
 }
 .home-2col #care .section-head {
   margin-bottom: 32px;
-}
-.home-2col #care .glance {
-  background: var(--white);
 }
 .pop-cards {
   --out: 30px;
@@ -1108,7 +1105,7 @@ html:has(.hp-dialog[open]) {
   margin-left: var(--out);
   padding-block: 20px;
   border-radius: 22px;
-  background: var(--white);
+  background: var(--teal);
   box-shadow: 0 14px 40px -18px rgb(28 72 75 / 0.35);
 }
 .pop-card > img {
@@ -1120,7 +1117,7 @@ html:has(.hp-dialog[open]) {
   margin-left: calc(-1 * var(--out));
   object-fit: cover;
   border-radius: 18px;
-  box-shadow: 0 14px 26px -8px rgb(40 105 109 / 0.6);
+  box-shadow: 0 14px 26px -8px rgb(12 38 40 / 0.6);
 }
 .pop-card > div {
   display: grid;
@@ -1132,22 +1129,24 @@ html:has(.hp-dialog[open]) {
   margin: 0;
   font-size: 16px;
   line-height: 1.5;
-  color: var(--muted);
+  color: var(--on-dark);
 }
 .pop-card .pop-label {
   font-size: 14px;
+  color: var(--sea);
 }
 .pop-card .h3 {
+  color: #fff;
   font-size: 25px;
 }
-/* the current home page's button (its arrow slides across on hover), sized and colored for the white cards */
+/* the current home page's button: its arrow slides across on hover, and here the words change to "See more" as it goes */
 .pop-card .dept-btn {
   --dot: 36px;
+  --side: 20px;
+  --far: 54px;
   min-height: 48px;
   margin-top: 8px;
-  padding: 0 20px 0 54px;
-  background: var(--teal);
-  color: #fff;
+  padding: 0 var(--side) 0 var(--far);
   font-size: 15px;
   white-space: nowrap;
 }
@@ -1155,34 +1154,56 @@ html:has(.hp-dialog[open]) {
   width: var(--dot);
   height: var(--dot);
   left: 6px;
-  background: #fff;
 }
-.pop-card .dept-btn:hover {
-  padding: 0 54px 0 20px;
-  background: #1f5659;
-  color: #fff;
+.pop-card .dept-btn:is(:hover, :focus-visible) {
+  padding: 0 var(--far) 0 var(--side);
 }
-.pop-card .dept-btn:hover .arrow-dot {
+.pop-card .dept-btn:is(:hover, :focus-visible) .arrow-dot {
   left: calc(100% - var(--dot) - 6px);
   background: var(--accent);
 }
-.pop-card .dept-btn .arrow-dot,
-.pop-card .dept-btn .arrow-dot .ms {
-  color: var(--teal);
-}
-.pop-card .dept-btn:hover .arrow-dot,
-.pop-card .dept-btn:hover .arrow-dot .ms {
+.pop-card .dept-btn:is(:hover, :focus-visible) .arrow-dot,
+.pop-card .dept-btn:is(:hover, :focus-visible) .arrow-dot .ms {
   color: var(--on-accent);
+}
+/* both labels share one spot, so the button keeps its width */
+.btn-swap {
+  display: grid;
+}
+.btn-swap > span {
+  grid-area: 1 / 1;
+  text-align: center;
+  transition:
+    opacity 0.25s ease,
+    transform 0.45s ease-in-out;
+}
+.btn-swap > span:last-child,
+.dept-btn:is(:hover, :focus-visible) .btn-swap > span:first-child {
+  opacity: 0;
+}
+.btn-swap > span:last-child {
+  transform: translateX(14px);
+}
+.dept-btn:is(:hover, :focus-visible) .btn-swap > span:first-child {
+  transform: translateX(-14px);
+}
+.dept-btn:is(:hover, :focus-visible) .btn-swap > span:last-child {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.12s, 0s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-swap > span {
+    transition: none;
+  }
 }
 @media (max-width: 600px) {
   .pop-card .dept-btn {
     --dot: 32px;
+    --side: 14px;
+    --far: 46px;
     min-height: 44px;
-    padding: 0 14px 0 46px;
     font-size: 14px;
-  }
-  .pop-card .dept-btn:hover {
-    padding: 0 46px 0 14px;
   }
 }
 /* right column: mirrored, photo out to the right */
