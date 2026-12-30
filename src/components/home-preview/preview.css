@@ -1323,12 +1323,12 @@ html:has(.hp-dialog[open]) {
   white-space: nowrap;
 }
 .who-lede {
-  max-width: 620px;
+  max-width: 760px;
   margin: 16px 0 0;
   font-size: 18px;
   line-height: 1.6;
   color: var(--muted);
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 .who-facts {
   display: flex;
