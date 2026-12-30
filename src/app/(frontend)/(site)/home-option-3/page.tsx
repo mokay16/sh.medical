@@ -73,6 +73,7 @@ export default function HomeOption3() {
             </div>
           </section>
         )}
+        careTitle="Find the care you need."
         departmentCards={(departments) => (
           <ul className="pop-cards">
             {departments.map((d) => (
