@@ -5936,6 +5936,18 @@ html:has(.mobile-menu[open]) {
   .site-header .menu-toggle {
     color: var(--ink);
   }
+  /* Home: the hero has its own Book button, so the bar's appears once that one has scrolled away */
+  .site-header .header-book {
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease,
+      visibility 0.25s;
+  }
+  body:has(.home-hero--full) .site-header:not([data-past-hero]) .header-book {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-6px);
+  }
   .site-header[data-stuck] .menu-toggle,
   body:has(.home-hero--full, .sp-banner) .site-header:not([data-stuck]) .menu-toggle,
   .dept-header .menu-toggle {
