@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { HomePage, type Pillar } from '@/components/HomePage'
+import { CountUp } from '@/components/home-preview/CountUp'
 import { PreviewSwitch } from '@/components/home-preview/shared'
 import { Icon, Img } from '@/components/ui'
 import { media } from '@/lib/content'
@@ -40,24 +41,35 @@ export default function HomeOption3() {
           <section className="who-calm" aria-labelledby="who-h">
             <div className="wrap">
               <p className="eyebrow">Who we are</p>
-              <h2 id="who-h" className="h2">
-                One team for your care, <em>since 1940.</em>
-              </h2>
-              <p className="who-lede">
-                Dr. Meyer Schindler founded us as a family ENT practice in San Francisco. Today our ENT doctors, audiologists, allergists and therapists care for
-                you together.
-              </p>
-              <ul className="who-facts">
-                <li>
-                  <strong>{departments.length}</strong> specialties
-                </li>
-                <li>
-                  <strong>10</strong> Bay Area offices
-                </li>
-                <li>
-                  <strong>4.9 / 5</strong> patient rating
-                </li>
-              </ul>
+              <div>
+                <h2 id="who-h" className="h2">
+                  One team for your care, <em>since 1940.</em>
+                </h2>
+                <p className="who-lede">
+                  Dr. Meyer Schindler founded us as a family ENT practice in San Francisco. Today our ENT doctors, audiologists, allergists and therapists care
+                  for you together.
+                </p>
+                <ul className="who-facts">
+                  <li>
+                    <strong>
+                      <CountUp value={departments.length} />
+                    </strong>{' '}
+                    specialties
+                  </li>
+                  <li>
+                    <strong>
+                      <CountUp value={10} />
+                    </strong>{' '}
+                    Bay Area offices
+                  </li>
+                  <li>
+                    <strong>
+                      <CountUp value={4.9} decimals={1} /> / 5
+                    </strong>{' '}
+                    patient rating
+                  </li>
+                </ul>
+              </div>
             </div>
           </section>
         )}

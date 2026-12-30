@@ -1304,12 +1304,19 @@ html:has(.hp-dialog[open]) {
   margin-top: 2px;
 }
 
-/* Option 3 · "Who we are": one short headline, one quiet sentence, one small line of facts */
+/* Option 3 · "Who we are": label on the left, as on the current home page; headline, one sentence and three figures beside it */
 .who-calm {
-  padding-block: clamp(48px, 5.5vw, 80px) clamp(32px, 3.5vw, 52px);
+  padding-block: clamp(44px, 5vw, 72px) clamp(32px, 3.5vw, 52px);
+}
+.who-calm .wrap {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 14px clamp(24px, 5vw, 72px);
+}
+.who-calm .eyebrow {
+  padding-top: clamp(12px, 1.4vw, 20px);
 }
 .who-calm .h2 {
-  margin-top: 16px;
   font-size: clamp(36px, 3.9vw, 56px);
   text-wrap: balance;
 }
@@ -1327,15 +1334,15 @@ html:has(.hp-dialog[open]) {
 }
 .who-facts {
   display: flex;
-  flex-wrap: wrap;
-  margin: 26px 0 0;
+  margin: 28px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 16px;
+  font-size: 17px;
+  line-height: 1.4;
   color: var(--muted);
 }
 .who-facts li {
-  padding: 0 24px;
+  padding: 0 clamp(24px, 3.2vw, 48px);
 }
 .who-facts li:first-child {
   padding-left: 0;
@@ -1344,21 +1351,47 @@ html:has(.hp-dialog[open]) {
   border-left: 1px solid var(--field);
 }
 .who-facts strong {
-  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
   color: var(--teal);
+  white-space: nowrap;
+}
+/* while counting, the running number is drawn over the final one, which keeps its space */
+.count-up {
+  position: relative;
+  display: inline-block;
+}
+.count-up[data-now] > span {
+  opacity: 0;
+}
+.count-up[data-now]::after {
+  content: attr(data-now);
+  content: attr(data-now) / '';
+  position: absolute;
+  inset: 0;
+  text-align: right;
+}
+@media (max-width: 900px) {
+  .who-calm .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .who-calm .eyebrow {
+    padding-top: 0;
+  }
 }
 @media (max-width: 600px) {
   .who-facts {
-    flex-wrap: nowrap;
     font-size: 14px;
-    line-height: 1.4;
   }
   .who-facts li {
     flex: 1 1 auto;
     padding: 0 14px;
   }
   .who-facts strong {
-    display: block;
-    font-size: 18px;
+    font-size: 28px;
   }
 }
