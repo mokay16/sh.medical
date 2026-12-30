@@ -1455,8 +1455,7 @@ a.card:hover {
   flex: none;
 }
 .dept-short,
-.btn-phone,
-.dept-dots {
+.btn-phone {
   display: none;
 }
 /* the arrow starts on the left and slides to the right on hover */
@@ -5710,32 +5709,16 @@ html.motion .reveal.is-in {
   }
 
   /* Option 3's own sections */
-  /* Home: departments one card at a time, to swipe. A white card on teal, its photo rising above the top edge,
-     the dots just below the photo; the whole card is the link. */
-  .dept-slider {
-    --side: 24px; /* white either side of the photo */
-    --photo-h: calc((100vw - 2 * var(--gutter) - 2 * var(--side)) / 1.6);
-    position: relative;
+  /* Home: departments two side by side. White cards on teal, each photo rising above its card's top edge;
+     the whole card is the link. */
+  .home-2col .pop-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
     margin: 0 calc(-1 * var(--gutter)) 28px;
-    padding-top: 28px;
+    padding: 28px var(--gutter) 32px;
     background: linear-gradient(155deg, #3b8587, var(--teal) 45%, #174a4d);
   }
-  .home-2col .pop-cards {
-    display: flex;
-    gap: 14px;
-    margin: 0;
-    padding: 0 var(--gutter) 36px;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: var(--gutter);
-    scrollbar-width: none;
-  }
-  .home-2col .pop-cards::-webkit-scrollbar {
-    display: none;
-  }
   .home-2col .pop-card {
-    flex: 0 0 100%;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -5743,55 +5726,50 @@ html.motion .reveal.is-in {
     padding: 0;
     background: none;
     box-shadow: none;
-    scroll-snap-align: start;
-    scroll-snap-stop: always;
     isolation: isolate;
   }
   .home-2col .pop-card::before {
     content: '';
     position: absolute;
-    inset: 64px 0 0;
+    inset: 34px 0 0;
     z-index: -1;
-    border-radius: 24px;
+    border-radius: 20px;
     background: #fff;
-    box-shadow: 0 16px 28px -16px rgb(8 34 36 / 0.6);
+    box-shadow: 0 14px 24px -16px rgb(8 34 36 / 0.6);
   }
   .home-2col .pop-card > img {
     flex: none;
-    width: calc(100% - 2 * var(--side));
-    height: var(--photo-h);
+    width: calc(100% - 20px);
+    height: auto;
     min-height: 0;
-    margin: 0 var(--side);
-    border-radius: 18px;
+    aspect-ratio: 4 / 3;
+    margin: 0 10px;
+    border-radius: 14px;
     background: var(--mist);
-    box-shadow: 0 16px 28px -12px rgb(28 72 75 / 0.55);
+    box-shadow: 0 12px 20px -10px rgb(28 72 75 / 0.55);
   }
   .home-2col .pop-card > div {
     flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
-    padding: 56px 24px 26px;
+    gap: 6px;
+    padding: 16px 10px 14px;
     text-align: center;
   }
   .home-2col .pop-card .h3 {
     color: var(--ink);
-    font-size: 23px !important;
+    font-size: 17px !important;
     line-height: 1.15;
     text-wrap: balance;
   }
   .home-2col .pop-card p {
-    font-size: 15px;
-    line-height: 1.5;
+    font-size: 13px;
+    line-height: 1.4;
     color: var(--muted);
     text-wrap: balance;
   }
-  .home-2col .pop-card .pop-label {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--teal);
-  }
+  .home-2col .pop-card .pop-label,
   .home-2col .pop-card .dept-long,
   .home-2col .pop-card .btn-swap,
   .home-2col .pop-card .arrow-dot {
@@ -5806,56 +5784,22 @@ html.motion .reveal.is-in {
     position: static;
     align-self: center;
     justify-content: center;
-    min-height: 46px;
+    min-height: 44px;
     margin-top: auto;
-    padding: 0 32px;
+    padding: 0 clamp(14px, 5vw, 20px);
     background: var(--accent);
     color: var(--on-accent);
-    font-size: 15px;
+    font-size: 13px;
     box-shadow: 0 12px 22px -12px rgb(120 88 0 / 0.65);
     transform: none;
   }
-  .home-2col .pop-card p + .dept-btn {
-    margin-top: auto;
-  }
   .home-2col .pop-card .dept-short {
-    margin-bottom: 12px;
+    margin-bottom: 6px;
   }
   .home-2col .pop-card .dept-btn::after {
     content: '';
     position: absolute;
     inset: 0;
-  }
-  .dept-dots {
-    position: absolute;
-    top: calc(28px + var(--photo-h) + 16px);
-    left: 0;
-    right: 0;
-    display: flex;
-    justify-content: center;
-  }
-  .dept-dots button {
-    display: grid;
-    place-items: center;
-    min-width: 24px;
-    height: 32px;
-    padding: 0 4px;
-    border: 0;
-    background: none;
-    cursor: pointer;
-  }
-  .dept-dots span {
-    width: 9px;
-    height: 9px;
-    border-radius: 9px;
-    background: #7f9798;
-    transition:
-      width 0.25s ease,
-      background-color 0.25s ease;
-  }
-  .dept-dots [aria-current] span {
-    width: 26px;
-    background: var(--teal);
   }
   .home-2col .story-carousel .story-quote {
     font-size: 21px !important;
