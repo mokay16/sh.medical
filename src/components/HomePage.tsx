@@ -59,6 +59,7 @@ export async function HomePage({
   careIntro,
   departmentCards,
   team,
+  locationsFirst,
   visitLinks = true,
   pillars = PILLARS,
 }: {
@@ -68,6 +69,8 @@ export async function HomePage({
   departmentCards?: (departments: Department[]) => ReactNode
   /** Its own specialists section, shown above the patient stories instead of below them. */
   team?: (specialists: Specialist[]) => ReactNode
+  /** Show the locations above the insurance plans instead of below them */
+  locationsFirst?: boolean
   /** The "Everything you need before and after your visit" cards */
   visitLinks?: boolean
   pillars?: Pillar[]
@@ -93,6 +96,39 @@ export async function HomePage({
   const portraits = ['terri-gallagher-au-d', 'angela-smith-pt-mspt', 'carey-philliposian-au-d', 'jeffrey-lampert-au-d']
     .map((slug) => specialists.find((s) => s.slug === slug))
     .filter((s) => s && s.photo)
+
+  const locations = (
+    <section className="section" style={{ paddingTop: 0 }}>
+      <div className="wrap">
+        <div className="loc-band">
+          <div className="stack" style={{ gap: 28 }}>
+            <p className="eyebrow">Locations</p>
+            <h2 className="h2" style={{ fontSize: 'clamp(36px, 3.9vw, 56px)' }}>
+              Ten offices, close to home.
+            </h2>
+            <dl className="loc-regions">
+              {REGIONS.map(([r, list]) => (
+                <div key={r}>
+                  <dt>{r}</dt>
+                  <dd>{list}</dd>
+                </div>
+              ))}
+            </dl>
+            <form action="/locations" className="loc-search">
+              <label htmlFor="home-zip" className="visually-hidden">
+                ZIP code or city
+              </label>
+              <input id="home-zip" name="q" inputMode="text" placeholder="Enter your ZIP code or city" />
+              <button className="btn btn--clay" type="submit">
+                Find nearest
+              </button>
+            </form>
+          </div>
+          <Image src="/images/golden-gate.jpg" alt="The Golden Gate Bridge over the blue bay, with San Francisco beyond" width={1568} height={1046} sizes="(max-width: 960px) 100vw, 640px" style={{ objectPosition: '30% center' }} className="loc-photo" />
+        </div>
+      </div>
+    </section>
+  )
 
   return (
     <>
@@ -369,6 +405,8 @@ export async function HomePage({
         </section>
       )}
 
+      {locationsFirst ? locations : null}
+
       {/* In-network insurance */}
       <section className="section" style={{ paddingTop: 0 }} aria-labelledby="ins-h">
         <div className="wrap">
@@ -388,36 +426,7 @@ export async function HomePage({
       </section>
 
       {/* Locations */}
-      <section className="section" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <div className="loc-band">
-            <div className="stack" style={{ gap: 28 }}>
-              <p className="eyebrow">Locations</p>
-              <h2 className="h2" style={{ fontSize: 'clamp(36px, 3.9vw, 56px)' }}>
-                Ten offices, close to home.
-              </h2>
-              <dl className="loc-regions">
-                {REGIONS.map(([r, list]) => (
-                  <div key={r}>
-                    <dt>{r}</dt>
-                    <dd>{list}</dd>
-                  </div>
-                ))}
-              </dl>
-              <form action="/locations" className="loc-search">
-                <label htmlFor="home-zip" className="visually-hidden">
-                  ZIP code or city
-                </label>
-                <input id="home-zip" name="q" inputMode="text" placeholder="Enter your ZIP code or city" />
-                <button className="btn btn--clay" type="submit">
-                  Find nearest
-                </button>
-              </form>
-            </div>
-            <Image src="/images/golden-gate.jpg" alt="The Golden Gate Bridge over the blue bay, with San Francisco beyond" width={1568} height={1046} sizes="(max-width: 960px) 100vw, 640px" style={{ objectPosition: '30% center' }} className="loc-photo" />
-          </div>
-        </div>
-      </section>
+      {locationsFirst ? null : locations}
 
       {/* Before your visit */}
       {visitLinks ? (
