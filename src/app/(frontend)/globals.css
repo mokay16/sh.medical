@@ -5709,7 +5709,7 @@ html.motion .reveal.is-in {
   }
 
   /* Option 3's own sections */
-  /* Home: departments two side by side. White cards with a soft shadow, each photo rising above its card's top edge;
+  /* Home: departments two side by side. White cards with a teal outline, each photo rising above its card's top edge;
      the whole card is the link. */
   .home-2col .pop-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -5735,7 +5735,7 @@ html.motion .reveal.is-in {
     border-radius: 20px;
     background: #fff;
     box-shadow:
-      0 0 0 1px rgb(28 72 75 / 0.1),
+      inset 0 0 0 1.5px var(--teal),
       0 14px 28px -14px rgb(28 72 75 / 0.35);
   }
   .home-2col .pop-card > img {
