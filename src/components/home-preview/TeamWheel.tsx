@@ -2,8 +2,9 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
 import Link from 'next/link'
+import { Icon } from '@/components/ui'
 
-export type TeamMember = { slug: string; name: string; role: string; photo: ReactNode }
+export type TeamMember = { slug: string; name: string; role: string; photo: ReactNode; fullRole: string; offices: string[] }
 
 /** Cards that pass the middle each second */
 const SPEED = 0.19
@@ -20,6 +21,7 @@ const place = (d: number) => ({
 
 /**
  * An endless arc of portraits that glides along by itself. The three in the middle (and any under the mouse) are in color.
+ * Pointing at a card turns it over to show the person's role and offices.
  * It eases to a stop while someone points at it, drags it, or is using it with the keyboard, and never starts with reduced motion.
  */
 export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: ReactNode; all: ReactNode }) {
@@ -198,10 +200,28 @@ export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: R
                   if (e.currentTarget.matches(':focus-visible')) m.current.target = Math.round(m.current.at + from(i, m.current.at))
                 }}
               >
-                {p.photo}
-                <span className="wheel-label">
-                  <span className="wheel-name">{p.name}</span>
-                  <span className="wheel-role">{p.role}</span>
+                <span className="wheel-flip">
+                  <span className="wheel-front">
+                    {p.photo}
+                    <span className="wheel-label">
+                      <span className="wheel-name">{p.name}</span>
+                      <span className="wheel-role">{p.role}</span>
+                    </span>
+                  </span>
+                  {/* Repeats the front with more detail; the link is already named by the front */}
+                  <span className="wheel-back" aria-hidden="true">
+                    <span className="wheel-back-name">{p.name}</span>
+                    <span className="wheel-back-role">{p.fullRole}</span>
+                    {p.offices.length ? (
+                      <span className="wheel-back-where">
+                        <Icon name="location_on" size={18} />
+                        <span>{p.offices.join(' · ')}</span>
+                      </span>
+                    ) : null}
+                    <span className="wheel-back-go">
+                      View profile <Icon name="arrow_forward" size={18} />
+                    </span>
+                  </span>
                 </span>
               </Link>
             </li>

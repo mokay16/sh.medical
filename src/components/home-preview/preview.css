@@ -1492,13 +1492,73 @@ html:has(.hp-dialog[open]) {
   position: relative;
   display: block;
   height: 100%;
-  overflow: hidden;
   border-radius: 20px;
-  background: var(--mist);
-  box-shadow: 0 1px 2px rgb(28 72 75 / 0.12);
   color: #fff;
   text-decoration: none;
-  transition: transform 0.35s ease, box-shadow 0.6s ease;
+  perspective: 1000px;
+}
+/* the link itself stays still, so the mouse never falls off the edge of a turning card */
+.wheel-flip {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.4, 0.1, 0.2, 1);
+}
+.wheel-front,
+.wheel-back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  box-shadow: 0 1px 2px rgb(28 72 75 / 0.12);
+  transition: box-shadow 0.6s ease;
+}
+.wheel-front {
+  background: var(--mist);
+}
+.wheel-back {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 18px 16px 16px;
+  background: var(--teal);
+  transform: rotateY(180deg);
+}
+.wheel-back-name {
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.15;
+}
+.wheel-back-role {
+  display: -webkit-box;
+  flex-shrink: 0;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--on-dark);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+}
+.wheel-back-where {
+  display: flex;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--sea);
+}
+.wheel-back-go {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  margin-top: auto;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
 }
 .wheel-card img {
   width: 100%;
@@ -1507,7 +1567,7 @@ html:has(.hp-dialog[open]) {
   object-position: 50% 20%;
   filter: grayscale(var(--gray));
 }
-.wheel li[data-mid] .wheel-card {
+.wheel li[data-mid] :is(.wheel-front, .wheel-back) {
   box-shadow: 0 22px 36px -18px rgb(28 72 75 / 0.7);
 }
 .wheel-card:hover img,
@@ -1516,7 +1576,16 @@ html:has(.hp-dialog[open]) {
 }
 .wheel-card:hover {
   color: #fff;
-  transform: translateY(-6px);
+}
+/* a short wait before turning, so cards don't flip as the mouse just passes over */
+@media (hover: hover) and (pointer: fine) {
+  .wheel-card:hover .wheel-flip {
+    transform: rotateY(180deg);
+    transition-delay: 0.09s;
+  }
+}
+.wheel-card:focus-visible .wheel-flip {
+  transform: rotateY(180deg);
 }
 .wheel-card:focus-visible {
   outline: 3px solid var(--teal);
@@ -1555,6 +1624,16 @@ html:has(.hp-dialog[open]) {
     --drop: 14px;
     --rows: 2;
   }
+  .wheel-back {
+    gap: 5px;
+    padding: 14px 13px 13px;
+  }
+  .wheel-back-name {
+    font-size: 18px;
+  }
+  .wheel-back-role {
+    font-size: 13px;
+  }
 }
 @media (max-width: 600px) {
   .team-section .section-head {
@@ -1563,7 +1642,7 @@ html:has(.hp-dialog[open]) {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .wheel-card {
+  .wheel-flip {
     transition: none;
   }
 }

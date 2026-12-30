@@ -4,7 +4,8 @@ import { HomePage, type Pillar } from '@/components/HomePage'
 import { CountUp } from '@/components/home-preview/CountUp'
 import { TeamWheel } from '@/components/home-preview/TeamWheel'
 import { Icon, Img } from '@/components/ui'
-import { getSpecialists, media } from '@/lib/content'
+import { docs, getSpecialists, media } from '@/lib/content'
+import type { Office } from '@/payload-types'
 import '@/components/home-preview/preview.css'
 
 /** The home page's "How we care" points, in fewer words. */
@@ -108,6 +109,8 @@ export default function Home() {
                 slug: s.slug,
                 name: s.name,
                 role: shortRole(s.role || ''),
+                fullRole: (s.role || '').replace(/ · bio to come$/, ''),
+                offices: docs<Office>(s.offices).map((o) => o.name),
                 photo: <Img media={media(s.photo)} alt="" quality={90} sizes="240px" />,
               }))}
             />
