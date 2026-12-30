@@ -36,6 +36,31 @@ export default function HomeOption3() {
     <div className="home-2col">
       <HomePage
         pillars={PILLARS}
+        whoWeAre={(departments) => (
+          <section className="who-calm" aria-labelledby="who-h">
+            <div className="wrap">
+              <p className="eyebrow">Who we are</p>
+              <h2 id="who-h" className="h2">
+                One team for your care, <em>since 1940.</em>
+              </h2>
+              <p className="who-lede">
+                Dr. Meyer Schindler founded us as a family ENT practice in San Francisco. Today our ENT doctors, audiologists, allergists and therapists care for
+                you together.
+              </p>
+              <ul className="who-facts">
+                <li>
+                  <strong>{departments.length}</strong> specialties
+                </li>
+                <li>
+                  <strong>10</strong> Bay Area offices
+                </li>
+                <li>
+                  <strong>4.9 / 5</strong> patient rating
+                </li>
+              </ul>
+            </div>
+          </section>
+        )}
         departmentCards={(departments) => (
           <ul className="pop-cards">
             {departments.map((d) => (

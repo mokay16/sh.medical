@@ -1304,62 +1304,64 @@ html:has(.hp-dialog[open]) {
   margin-top: 2px;
 }
 
-/* Option 3 · "Who we are": the statement on the left, the four figures in one panel on the right */
-.home-2col .who {
-  padding-block: clamp(40px, 5vw, 72px) clamp(28px, 3vw, 44px);
+/* Option 3 · "Who we are": one short headline, one quiet sentence, one small line of facts */
+.who-calm {
+  padding-block: clamp(48px, 5.5vw, 80px) clamp(32px, 3.5vw, 52px);
+  text-align: center;
 }
-.home-2col .who > .wrap {
+.who-calm .wrap {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(32px, 5vw, 72px);
+  justify-items: center;
 }
-.home-2col .who-row {
-  flex-direction: column;
-  gap: 18px;
-}
-.home-2col .who-label {
-  width: auto;
-  padding-top: 0;
-}
-.home-2col .who-text {
-  font-size: clamp(26px, 2.5vw, 36px);
-  line-height: 1.24;
-  text-wrap: pretty;
-}
-.home-2col .who-text em {
-  white-space: nowrap;
-}
-/* the 1px gaps show the panel's own color as hairlines between the figures */
-.home-2col .who-stats {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 24px;
-  background: var(--line);
-}
-.home-2col .who-stats > div {
-  padding: clamp(18px, 2vw, 28px);
-  background: var(--paper);
-}
-.home-2col .who-stats .stat {
-  font-size: clamp(38px, 3.4vw, 48px);
-}
-.home-2col .who-stats .stat span {
-  font-size: 0.55em;
-}
-.home-2col .who-stats p {
-  margin-top: 10px;
-  font-size: 15px;
-  line-height: 1.45;
+.who-calm .h2 {
+  margin-top: 16px;
+  font-size: clamp(32px, 3.4vw, 48px);
   text-wrap: balance;
 }
-@media (max-width: 900px) {
-  .home-2col .who > .wrap {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 26px;
+.who-calm .h2 em {
+  color: var(--teal);
+  white-space: nowrap;
+}
+.who-lede {
+  max-width: 620px;
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.who-facts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  color: var(--muted);
+}
+.who-facts li {
+  padding: 0 24px;
+}
+.who-facts li + li {
+  border-left: 1px solid var(--field);
+}
+.who-facts strong {
+  font-weight: 600;
+  color: var(--teal);
+}
+@media (max-width: 600px) {
+  .who-facts {
+    flex-wrap: nowrap;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .who-facts li {
+    flex: 1;
+    padding: 0 12px;
+  }
+  .who-facts strong {
+    display: block;
+    font-size: 18px;
   }
 }

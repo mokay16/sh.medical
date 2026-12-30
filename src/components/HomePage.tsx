@@ -52,8 +52,16 @@ const RESOURCES: [string, string, string, string][] = [
 
 type Department = Awaited<ReturnType<typeof getDepartments>>[number]
 
-/** The home page. A preview can draw the "Our care" cards its own way and pass its own "How we care" points; without them, the standard ones show. */
-export async function HomePage({ departmentCards, pillars = PILLARS }: { departmentCards?: (departments: Department[]) => ReactNode; pillars?: Pillar[] }) {
+/** The home page. A preview can draw "Who we are" and the "Our care" cards its own way and pass its own "How we care" points; without them, the standard ones show. */
+export async function HomePage({
+  whoWeAre,
+  departmentCards,
+  pillars = PILLARS,
+}: {
+  whoWeAre?: (departments: Department[]) => ReactNode
+  departmentCards?: (departments: Department[]) => ReactNode
+  pillars?: Pillar[]
+}) {
   const [departments, specialists] = await Promise.all([getDepartments(), getSpecialists()])
   // Featured stories first, then every department's patient reviews (skipping repeats).
   const featured: Story[] = [
@@ -150,35 +158,39 @@ export async function HomePage({ departmentCards, pillars = PILLARS }: { departm
       </section>
 
       {/* Who we are */}
-      <section className="section who">
-        <div className="wrap">
-          <div className="who-row">
-            <p className="eyebrow who-label">Who we are</p>
-            <p className="serif who-text">
-              We began as a family ENT practice in San Francisco in 1940. Today our ENT doctors, audiologists, allergists and therapists care for you{' '}
-              <em>as one team</em>, so every part of your care connects.
-            </p>
-          </div>
-          <div className="who-stats">
-            {(
-              [
-                ['1940', '', 'Founded in San Francisco by Dr. Meyer Schindler'],
-                [String(departments.length), '', 'Specialties, from ENT to dermatology'],
-                ['10', '', 'Offices from Sonoma to Mountain View'],
-                ['4.9', ' / 5', 'Average rating from patient reviews'],
-              ] as const
-            ).map(([big, suffix, small]) => (
-              <div key={small}>
-                <div className="serif stat">
-                  {big}
-                  {suffix ? <span>{suffix}</span> : null}
+      {whoWeAre ? (
+        whoWeAre(departments)
+      ) : (
+        <section className="section who">
+          <div className="wrap">
+            <div className="who-row">
+              <p className="eyebrow who-label">Who we are</p>
+              <p className="serif who-text">
+                We began as a family ENT practice in San Francisco in 1940. Today our ENT doctors, audiologists, allergists and therapists care for you{' '}
+                <em>as one team</em>, so every part of your care connects.
+              </p>
+            </div>
+            <div className="who-stats">
+              {(
+                [
+                  ['1940', '', 'Founded in San Francisco by Dr. Meyer Schindler'],
+                  [String(departments.length), '', 'Specialties, from ENT to dermatology'],
+                  ['10', '', 'Offices from Sonoma to Mountain View'],
+                  ['4.9', ' / 5', 'Average rating from patient reviews'],
+                ] as const
+              ).map(([big, suffix, small]) => (
+                <div key={small}>
+                  <div className="serif stat">
+                    {big}
+                    {suffix ? <span>{suffix}</span> : null}
+                  </div>
+                  <p>{small}</p>
                 </div>
-                <p>{small}</p>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Departments */}
       <section className="section" id="care" style={{ paddingTop: 'clamp(32px, 4vw, 56px)' }}>
