@@ -1307,15 +1307,10 @@ html:has(.hp-dialog[open]) {
 /* Option 3 · "Who we are": one short headline, one quiet sentence, one small line of facts */
 .who-calm {
   padding-block: clamp(48px, 5.5vw, 80px) clamp(32px, 3.5vw, 52px);
-  text-align: center;
-}
-.who-calm .wrap {
-  display: grid;
-  justify-items: center;
 }
 .who-calm .h2 {
   margin-top: 16px;
-  font-size: clamp(32px, 3.4vw, 48px);
+  font-size: clamp(36px, 3.9vw, 56px);
   text-wrap: balance;
 }
 .who-calm .h2 em {
@@ -1328,12 +1323,11 @@ html:has(.hp-dialog[open]) {
   font-size: 18px;
   line-height: 1.6;
   color: var(--muted);
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 .who-facts {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   margin: 26px 0 0;
   padding: 0;
   list-style: none;
@@ -1342,6 +1336,9 @@ html:has(.hp-dialog[open]) {
 }
 .who-facts li {
   padding: 0 24px;
+}
+.who-facts li:first-child {
+  padding-left: 0;
 }
 .who-facts li + li {
   border-left: 1px solid var(--field);
@@ -1357,8 +1354,8 @@ html:has(.hp-dialog[open]) {
     line-height: 1.4;
   }
   .who-facts li {
-    flex: 1;
-    padding: 0 12px;
+    flex: 1 1 auto;
+    padding: 0 14px;
   }
   .who-facts strong {
     display: block;
