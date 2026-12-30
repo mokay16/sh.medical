@@ -5709,6 +5709,32 @@ html.motion .reveal.is-in {
   }
 
   /* Option 3's own sections */
+  /* Home: "Not sure where to start?", a compact box with its buttons side by side */
+  .home-2col .not-sure {
+    gap: 12px;
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .home-2col .not-sure > .stack {
+    gap: 4px !important;
+  }
+  .home-2col .not-sure .serif {
+    font-size: 20px !important;
+  }
+  .home-2col .not-sure .muted {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .home-2col .not-sure .btn-row {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .home-2col .not-sure .btn {
+    min-height: 44px;
+    padding-inline: clamp(8px, 3.6vw, 16px);
+    font-size: clamp(13px, 3.6vw, 14px);
+    white-space: nowrap;
+  }
   /* Home: departments two side by side. Teal cards with white text, each photo rising above its card's top edge;
      the whole card is the link. */
   .home-2col .pop-cards {
@@ -5859,6 +5885,15 @@ html.motion .reveal.is-in {
 
 /* The smallest phones: narrower photos so the buttons fit beside them */
 @media (max-width: 359px) {
+  .home-2col .not-sure {
+    padding: 14px;
+  }
+  .home-2col .not-sure .serif {
+    font-size: 19px !important;
+  }
+  .home-2col .not-sure .btn {
+    padding-inline: 9px;
+  }
   main a.card:has(> div > .cover) {
     grid-template-columns: 72px minmax(0, 1fr);
   }
