@@ -114,42 +114,45 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="wrap">
-        <div className="footer-top">
-          <div className="stack" style={{ width: 320, gap: 16 }}>
-            <Image src="/brand/sh-medical-logo-white.png" alt="SH Medical" width={144} height={144} />
-            <p className="muted" style={{ color: 'var(--on-dark)', margin: 0, fontSize: 15 }}>
-              Comprehensive care for the senses since 1940.
-            </p>
-            <p className="footer-contact">
-              <a href={tel(MAIN_PHONE)}>{MAIN_PHONE}</a>
-              <span>Fax {MAIN_FAX}</span>
-              <a href={`mailto:${MAIN_EMAIL}`}>{MAIN_EMAIL}</a>
-            </p>
+        <div className="footer-main">
+          <div className="footer-brand">
+            <Image src="/brand/sh-medical-logo-white.png" alt="SH Medical" width={112} height={112} />
+            <p>Comprehensive care for the senses since 1940.</p>
             <SocialLinks className="footer-social" />
           </div>
-          <div className="footer-cols">
-            <div className="footer-col">
-              <p className="eyebrow">Patients</p>
-              <Link href="/book">Book an appointment</Link>
-              <a href={MYCHART_URL}>MyChart</a>
-              <Link href="/patients">Patient information</Link>
-            </div>
-            <div className="footer-col">
-              <p className="eyebrow">SH Medical</p>
-              <Link href="/care">Our care</Link>
-              <Link href="/specialists">Specialists</Link>
-              <Link href="/locations">Locations</Link>
-              <Link href="/contact">Contact us</Link>
-            </div>
+          <div className="footer-col">
+            <p className="eyebrow">Patients</p>
+            <Link href="/book">Book an appointment</Link>
+            <a href={MYCHART_URL}>MyChart</a>
+            <Link href="/patients#insurance">Insurance</Link>
+            <Link href="/patients#records">Medical records</Link>
+            <Link href="/faq">FAQs</Link>
+          </div>
+          <div className="footer-col">
+            <p className="eyebrow">SH Medical</p>
+            <Link href="/about">Our story</Link>
+            <Link href="/care">Our care</Link>
+            <Link href="/specialists">Specialists</Link>
+            <Link href="/locations">Locations</Link>
+          </div>
+          <div className="footer-col">
+            <p className="eyebrow">Policies</p>
+            <Link href="/policies#privacy">Privacy policy</Link>
+            <Link href="/policies#privacy-practices">Notice of Privacy Practices</Link>
+            <Link href="/policies#accessibility">Accessibility</Link>
+            <Link href="/policies#disclaimer">Site disclaimer</Link>
+          </div>
+          <div className="footer-col">
+            <p className="eyebrow">Contact</p>
+            <a href={tel(MAIN_PHONE)}>{MAIN_PHONE}</a>
+            <span>Fax {MAIN_FAX}</span>
+            <a href={`mailto:${MAIN_EMAIL}`}>{MAIN_EMAIL}</a>
+            <Link href="/contact">Contact us</Link>
           </div>
         </div>
         <div className="footer-bottom">
-          <div>
-            © {new Date().getFullYear()} SH Medical. This site gives general information, not medical advice. If this is a medical emergency, call 911.
-          </div>
-          <nav aria-label="Legal" className="footer-legal">
-            <Link href="/policies">Privacy &amp; policies</Link>
-          </nav>
+          <div>© {new Date().getFullYear()} SH Medical. All rights reserved.</div>
+          <div>This site gives general information, not medical advice. If this is a medical emergency, call 911.</div>
         </div>
       </div>
     </footer>
