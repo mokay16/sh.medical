@@ -1426,7 +1426,7 @@ html:has(.hp-dialog[open]) {
   }
 }
 
-/* Option 3 · specialists: an arc of portraits that moves along by itself; the middle one is in color */
+/* Option 3 · specialists: an arc of portraits that moves along by itself; the middle three are in color */
 .team-section {
   padding-block: clamp(44px, 5vw, 72px) 8px;
   overflow-x: clip;

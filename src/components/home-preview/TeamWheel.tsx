@@ -7,7 +7,7 @@ import { Icon } from '@/components/ui'
 export type TeamMember = { slug: string; name: string; role: string; photo: ReactNode }
 
 /** Cards that pass the middle each second */
-const SPEED = 0.26
+const SPEED = 0.19
 /** Cards drawn on each side of the middle; the rest wait, hidden, for their turn */
 const SIDE = 6
 
@@ -15,12 +15,12 @@ const SIDE = 6
 const place = (d: number) => ({
   '--d': d.toFixed(4),
   '--rise': Math.min(4, Math.sqrt(d * d + 0.2) - Math.sqrt(0.2)).toFixed(4),
-  '--gray': Math.min(1, Math.max(0, (Math.abs(d) - 0.2) / 0.55)).toFixed(3),
+  '--gray': Math.min(1, Math.max(0, (Math.abs(d) - 1.2) / 0.55)).toFixed(3),
   visibility: Math.abs(d) > SIDE ? 'hidden' : 'visible',
 })
 
 /**
- * An endless arc of portraits that glides along by itself. The one in the middle (or under the mouse) is in color.
+ * An endless arc of portraits that glides along by itself. The three in the middle (and any under the mouse) are in color.
  * It eases to a stop while someone points at it, drags it, is using it with the keyboard or has paused it, and never starts with reduced motion.
  */
 export function TeamWheel({ people, head, all }: { people: TeamMember[]; head: ReactNode; all: ReactNode }) {
