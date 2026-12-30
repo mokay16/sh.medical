@@ -73,7 +73,10 @@ export default function HomeOption3() {
             </div>
           </section>
         )}
-        careTitle="Find the care you need."
+        careIntro={{
+          title: 'Specialists for you.',
+          text: 'We care for how you hear, breathe, speak, sleep & more. Every department has its own specialists, and they all work as one team. Start anywhere and we’ll connect the rest.',
+        }}
         departmentCards={(departments) => (
           <ul className="pop-cards">
             {departments.map((d) => (

@@ -55,13 +55,13 @@ type Department = Awaited<ReturnType<typeof getDepartments>>[number]
 /** The home page. A preview can draw "Who we are" and the "Our care" cards its own way and pass its own "How we care" points; without them, the standard ones show. */
 export async function HomePage({
   whoWeAre,
-  careTitle,
+  careIntro,
   departmentCards,
   pillars = PILLARS,
 }: {
   whoWeAre?: (departments: Department[]) => ReactNode
-  /** A short "Our care" headline that stands alone, without the sentence beside it. */
-  careTitle?: string
+  /** Its own "Our care" headline and the sentence that goes with it. */
+  careIntro?: { title: string; text: string }
   departmentCards?: (departments: Department[]) => ReactNode
   pillars?: Pillar[]
 }) {
@@ -202,12 +202,12 @@ export async function HomePage({
             <div>
               <p className="eyebrow">Our care</p>
               <h2 className="h2" style={{ fontSize: 'clamp(36px, 3.9vw, 56px)' }}>
-                {careTitle || <>Specialists for how you hear, breathe, speak, sleep &amp; more.</>}
+                {careIntro?.title || <>Specialists for how you hear, breathe, speak, sleep &amp; more.</>}
               </h2>
             </div>
-            {careTitle ? null : (
-              <p className="lede">Every department has its own specialists, and they all work as one team. Start anywhere and we’ll connect the rest.</p>
-            )}
+            <p className="lede">
+              {careIntro?.text || 'Every department has its own specialists, and they all work as one team. Start anywhere and we’ll connect the rest.'}
+            </p>
           </div>
           {departmentCards ? (
             departmentCards(departments)
