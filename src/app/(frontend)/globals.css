@@ -6178,6 +6178,51 @@ html:has(.mobile-menu[data-shown]) {
     padding: 0 12px 0 14px;
   }
 }
+@media (max-width: 640px) {
+  /* Closing call to action on phones: a compact card, both buttons in one row when they fit */
+  main .cta-3d {
+    padding-block: 44px 32px;
+  }
+  main .cta-3d .cta-3d-card {
+    border-radius: 20px;
+  }
+  main .cta-3d .cta-3d-content {
+    gap: 14px;
+    padding: 18px 16px;
+  }
+  main .cta-3d .cta-3d-content > .stack {
+    gap: 6px !important;
+  }
+  main .cta-3d .h2 {
+    padding-right: 56px;
+    font-size: 22px !important;
+  }
+  main .cta-3d .lede {
+    font-size: 14px !important;
+    line-height: 1.45;
+  }
+  main .cta-3d .btn-row {
+    width: 100%;
+    gap: 8px;
+  }
+  main .cta-3d .btn {
+    flex: 1 1 auto;
+    min-height: 44px;
+    padding-inline: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  main .cta-3d .cta-3d-tool {
+    width: 84px;
+    top: -52px;
+  }
+}
+@media (max-width: 385px) {
+  main .cta-3d .btn {
+    padding-inline: 5px;
+    font-size: 13px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .mobile-menu,
   .mobile-menu .mobile-menu-panel,
