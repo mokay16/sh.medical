@@ -3,6 +3,7 @@ import Link from 'next/link'
 import type { Department } from '@/payload-types'
 import { MYCHART_URL, deptOffices, media, sitePages, tel } from '@/lib/content'
 import type { Office } from '@/payload-types'
+import { MobileMenu } from './MobileMenu'
 import { NavLinks } from './NavLinks'
 import { SH_SOCIAL, SocialLinks, type SocialAccount } from './SiteChrome'
 import { Icon } from './ui'
@@ -41,7 +42,7 @@ const DEPT_SOCIAL: Record<string, SocialAccount[]> = {
 }
 
 export function DeptHeader({ d }: { d: Department }) {
-  const pages = sitePages(d)
+  const items = sitePages(d).map((p) => ({ href: p.href, label: p.label, exact: p.key === 'home' }))
   return (
     <>
       <div className="utility utility--dept">
@@ -80,11 +81,29 @@ export function DeptHeader({ d }: { d: Department }) {
           <NavLinks
             label={d.brand}
             className="dept-nav"
-            items={pages.map((p) => ({ href: p.href, label: p.label, exact: p.key === 'home' }))}
+            items={items}
           />
-          <Link className="btn btn--clay" href={`/book?care=${d.slug}`}>
-            Book a visit
+          <Link className="btn btn--clay header-book" href={`/book?care=${d.slug}`}>
+            <span className="book-long">Book a visit</span>
+            <span className="book-short">Book</span>
           </Link>
+          <MobileMenu label={`${d.brand} menu`}>
+            <NavLinks label={d.brand} className="mobile-menu-nav" items={items} />
+            <div className="mobile-menu-more">
+              <Link href="/">SH Medical home</Link>
+              <Link href="/care">All departments</Link>
+              <a href={MYCHART_URL}>Patient portal (MyChart)</a>
+            </div>
+            <div className="mobile-menu-actions">
+              <Link className="btn btn--clay" href={`/book?care=${d.slug}`}>
+                Book a visit
+              </Link>
+              <a className="mobile-menu-call" href={tel(d.phone)}>
+                <Icon name="call" size={20} />
+                Call {d.phone}
+              </a>
+            </div>
+          </MobileMenu>
         </div>
       </header>
     </>

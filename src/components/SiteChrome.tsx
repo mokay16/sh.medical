@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { OpenNow } from './OpenNow'
 import Link from 'next/link'
+import { MobileMenu } from './MobileMenu'
 import { NavLinks } from './NavLinks'
 import { StickyHeader } from './StickyHeader'
 import { MAIN_EMAIL, MAIN_FAX, MAIN_PHONE, MYCHART_URL, tel } from '@/lib/content'
@@ -50,6 +51,14 @@ export function SocialLinks({ className, accounts = SH_SOCIAL, owner = 'SH Medic
   )
 }
 
+const MAIN_NAV = [
+  { href: '/care', label: 'Care' },
+  { href: '/specialists', label: 'Find a specialist' },
+  { href: '/locations', label: 'Locations' },
+  { href: '/patients', label: 'Patients' },
+  { href: '/about', label: 'About' },
+]
+
 export function SiteHeader() {
   return (
     <>
@@ -93,17 +102,31 @@ export function SiteHeader() {
           <NavLinks
             label="Main"
             className="site-nav"
-            items={[
-              { href: '/care', label: 'Care' },
-              { href: '/specialists', label: 'Find a specialist' },
-              { href: '/locations', label: 'Locations' },
-              { href: '/patients', label: 'Patients' },
-              { href: '/about', label: 'About' },
-            ]}
+            items={MAIN_NAV}
           />
-          <Link className="btn btn--clay" href="/book">
-            Book an appointment
+          <Link className="btn btn--clay header-book" href="/book">
+            <span className="book-long">Book an appointment</span>
+            <span className="book-short">Book a visit</span>
           </Link>
+          <MobileMenu label="Main menu">
+            <NavLinks label="Main" className="mobile-menu-nav" items={MAIN_NAV} />
+            <div className="mobile-menu-more">
+              <a href={MYCHART_URL}>Patient portal (MyChart)</a>
+              <Link href="/patients#records">Medical records</Link>
+              <Link href="/patients#insurance">Insurance</Link>
+              <Link href="/contact">Contact us</Link>
+              <Link href="/search">Search</Link>
+            </div>
+            <div className="mobile-menu-actions">
+              <Link className="btn btn--clay" href="/book">
+                Book an appointment
+              </Link>
+              <a className="mobile-menu-call" href={tel(MAIN_PHONE)}>
+                <Icon name="call" size={20} />
+                Call {MAIN_PHONE}
+              </a>
+            </div>
+          </MobileMenu>
         </div>
       </StickyHeader>
     </>
