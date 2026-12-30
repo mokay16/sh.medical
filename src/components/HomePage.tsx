@@ -119,7 +119,7 @@ export async function HomePage({
               <label htmlFor="home-zip" className="visually-hidden">
                 ZIP code or city
               </label>
-              <input id="home-zip" name="q" inputMode="text" placeholder="Enter your ZIP code or city" />
+              <input id="home-zip" name="q" inputMode="text" placeholder="ZIP code or city" />
               <button className="btn btn--clay" type="submit">
                 Find nearest
               </button>

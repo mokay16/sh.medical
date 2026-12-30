@@ -6135,6 +6135,49 @@ html:has(.mobile-menu[data-shown]) {
     font-size: 16px;
   }
 }
+@media (max-width: 640px) {
+  /* Home: locations on phones. The photo opens the section and fades into the teal; each region is one line */
+  .home-2col .section .loc-band .loc-photo {
+    order: -1;
+    height: 180px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent 94%);
+    mask-image: linear-gradient(to bottom, #000 30%, transparent 94%);
+  }
+  .home-2col .section .loc-band > .stack {
+    position: relative;
+    gap: 12px !important;
+    margin-top: -20px;
+    padding-top: 0;
+    padding-bottom: 24px;
+  }
+  .home-2col .section .loc-band .h2 {
+    margin-top: -6px;
+    font-size: 25px !important;
+  }
+  .home-2col .section .loc-regions {
+    display: block;
+  }
+  .home-2col .section .loc-regions > div {
+    display: grid;
+    grid-template-columns: 98px minmax(0, 1fr);
+    gap: 10px;
+    padding: 4px 0;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .home-2col .section .loc-regions dd {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .home-2col .section .loc-search input,
+  .home-2col .section .loc-search .btn {
+    min-height: 44px;
+  }
+  .home-2col .section .loc-search input {
+    padding: 0 12px 0 14px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .mobile-menu,
   .mobile-menu .mobile-menu-panel,
