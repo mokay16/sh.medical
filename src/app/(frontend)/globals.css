@@ -5811,33 +5811,42 @@ html.motion .reveal.is-in {
   margin: 0;
   padding: 0;
   border: 0;
-  background: transparent;
+  /* a light shade, so the page behind stays recognisable */
+  background: rgb(18 38 40 / 0);
   color: #fff;
-  overflow: hidden;
+  /* clip, not hidden: focusing the close button would otherwise scroll the panel in and skip the slide */
+  overflow: clip;
+  transition: background-color 0.3s ease;
+}
+.mobile-menu[data-shown] {
+  background: rgb(18 38 40 / 0.4);
 }
 .mobile-menu::backdrop {
-  background: rgb(18 38 40 / 0.55);
+  background: transparent;
 }
 .mobile-menu-panel {
   display: flex;
   flex-direction: column;
-  width: min(100%, 400px);
+  /* 60% of the screen; the rest still shows the page */
+  width: min(60%, 400px);
   height: 100%;
   margin-left: auto;
-  padding: 12px 24px max(24px, env(safe-area-inset-bottom));
+  padding: 12px clamp(16px, 5vw, 24px) max(24px, env(safe-area-inset-bottom));
   background: var(--teal);
   overflow-y: auto;
   overscroll-behavior: contain;
+  transform: translateX(100%);
+  /* sliding out */
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.6, 1);
+  will-change: transform;
 }
-.mobile-menu[open] .mobile-menu-panel {
-  animation: menu-in 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+.mobile-menu[data-shown] .mobile-menu-panel {
+  transform: none;
+  box-shadow: -18px 0 40px -20px rgb(0 0 0 / 0.45);
+  /* sliding in: quick to start, settling gently */
+  transition: transform 0.45s cubic-bezier(0.32, 0.72, 0, 1);
 }
-@keyframes menu-in {
-  from {
-    transform: translateX(100%);
-  }
-}
-html:has(.mobile-menu[open]) {
+html:has(.mobile-menu[data-shown]) {
   overflow: hidden;
 }
 .mobile-menu-top {
@@ -5988,13 +5997,38 @@ html:has(.mobile-menu[open]) {
     font-size: 18px !important;
   }
 }
+@media (max-width: 480px) {
+  /* the narrower side menu */
+  .mobile-menu-nav a {
+    font-size: 17px;
+  }
+  .mobile-menu-more a {
+    font-size: 15px;
+  }
+  .mobile-menu-actions .btn {
+    padding-inline: 8px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+  .mobile-menu-call {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+}
 @media (max-width: 359px) {
+  .mobile-menu-actions .btn,
+  .mobile-menu-call {
+    font-size: 14px;
+    gap: 6px;
+  }
   .dept-brand .name {
     font-size: 16px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .mobile-menu[open] .mobile-menu-panel {
-    animation: none;
+  .mobile-menu,
+  .mobile-menu .mobile-menu-panel,
+  .mobile-menu[data-shown] .mobile-menu-panel {
+    transition: none;
   }
 }
