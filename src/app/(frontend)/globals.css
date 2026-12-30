@@ -3909,6 +3909,9 @@ body:has(.home-hero--full, .sp-banner) .site-header:not([data-stuck]) :focus-vis
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px 20px;
   }
+}
+/* Matches the 44px links on small screens, so the rows line up */
+@media (max-width: 900px) {
   .footer-main .footer-col {
     gap: 0;
   }
