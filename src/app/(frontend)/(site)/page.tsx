@@ -1,4 +1,4 @@
-import { DEPT_SHORT } from '@/lib/dept-short'
+import { DEPT_PHONE, DEPT_SHORT } from '@/lib/dept-short'
 import Link from 'next/link'
 import { HomePage, type Pillar } from '@/components/HomePage'
 import { CountUp } from '@/components/home-preview/CountUp'
@@ -124,8 +124,13 @@ export default function Home() {
                 <div>
                   <p className="pop-label">{d.brand}</p>
                   <h3 className="h3">{d.name}</h3>
-                  <p>{DEPT_SHORT[d.slug] || d.home?.summary}</p>
+                  {/* Phones: a few words and one short button label */}
+                  <p className={DEPT_PHONE[d.slug] ? 'dept-long' : undefined}>{DEPT_SHORT[d.slug] || d.home?.summary}</p>
+                  {DEPT_PHONE[d.slug] ? <p className="dept-short">{DEPT_PHONE[d.slug]}</p> : null}
                   <Link href={`/care/${d.slug}`} className="dept-btn">
+                    <span className="btn-phone">
+                      Explore more<span className="visually-hidden">: {d.name}</span>
+                    </span>
                     <span className="btn-swap">
                       <span>Explore {d.home?.short}</span>
                       <span aria-hidden="true">See more</span>

@@ -1454,7 +1454,8 @@ a.card:hover {
   background: var(--accent);
   flex: none;
 }
-.dept-short {
+.dept-short,
+.btn-phone {
   display: none;
 }
 /* the arrow starts on the left and slides to the right on hover */
@@ -5740,12 +5741,20 @@ html.motion .reveal.is-in {
     padding: 12px;
   }
   .home-2col .pop-card .h3 {
-    font-size: 18px !important;
+    font-size: 17px !important;
     line-height: 1.15;
   }
   .home-2col .pop-card p {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.4;
+  }
+  .home-2col .pop-card .dept-long,
+  .home-2col .pop-card .btn-swap {
+    display: none;
+  }
+  .home-2col .pop-card .dept-short,
+  .home-2col .pop-card .btn-phone {
+    display: block;
   }
   .home-2col .pop-card .pop-label {
     display: none;
@@ -5769,13 +5778,8 @@ html.motion .reveal.is-in {
     position: absolute;
     inset: 0;
   }
-  .home-2col .pop-card .arrow-dot,
-  .home-2col .pop-card .btn-swap > span:last-child {
+  .home-2col .pop-card .arrow-dot {
     display: none;
-  }
-  .home-2col .pop-card .btn-swap > span:first-child {
-    opacity: 1 !important;
-    transform: none !important;
   }
   .home-2col .story-carousel .story-quote {
     font-size: 21px !important;

@@ -11,3 +11,17 @@ export const DEPT_SHORT: Record<string, string> = {
   surgery: 'Safe, personal surgical care, from your first consultation through recovery.',
   wellness: 'Wearable sensors and medical guidance that turn your data into lasting changes.',
 }
+
+/** A few words per department, for the narrow cards on phones. */
+export const DEPT_PHONE: Record<string, string> = {
+  ent: 'Ear, sinus and thyroid care for all ages.',
+  audiology: 'Hearing tests, hearing aids and follow-up care.',
+  allergy: 'Care for allergies, asthma and eczema.',
+  sleep: 'Sleep tests and care for snoring and apnea.',
+  voice: 'Therapy and surgery for voice and swallowing.',
+  balance: 'Testing and therapy for dizziness and vertigo.',
+  'facial-plastics': 'Natural-looking surgery and injectables.',
+  dermatology: 'Care for skin conditions and cosmetic concerns.',
+  surgery: 'Personal care, from consultation to recovery.',
+  wellness: 'Wearable sensors and medical guidance.',
+}
