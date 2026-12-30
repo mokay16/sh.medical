@@ -29,7 +29,10 @@ export function TeamRow({ people }: { people: TeamMember[] }) {
           <button type="button" aria-expanded={p.slug === open} aria-controls={`team-${p.slug}`} onClick={() => setOpen(p.slug)}>
             {p.photo}
             <span className="team-label">
-              <span className="team-name">{p.name}</span>
+              <span className="team-name">
+                {p.name.split(', ')[0]}
+                <span className="team-cred">{p.name.slice(p.name.split(', ')[0].length)}</span>
+              </span>
               <span className="team-role">{p.role}</span>
             </span>
             <Icon name="expand_more" size={24} className="team-chevron" />
@@ -40,8 +43,11 @@ export function TeamRow({ people }: { people: TeamMember[] }) {
               <p className="team-info-name serif">{p.name}</p>
               <p>{p.text}</p>
               {p.quote ? <blockquote className="serif">“{p.quote}”</blockquote> : null}
-              <Link href={`/specialists/${p.slug}`} aria-label={`View ${p.name}’s profile`}>
-                View profile <Icon name="arrow_forward" size={18} />
+              <Link href={`/specialists/${p.slug}`}>
+                <span>
+                  View profile<span className="visually-hidden">: {p.name}</span>
+                </span>
+                <Icon name="arrow_forward" size={18} />
               </Link>
             </div>
           </div>

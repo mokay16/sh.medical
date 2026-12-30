@@ -1433,7 +1433,11 @@ html:has(.hp-dialog[open]) {
 .team-section .section-head {
   margin-bottom: 26px;
 }
+.team-section .section-head > div {
+  max-width: none;
+}
 .team-section .h2 {
+  max-width: none;
   font-size: clamp(30px, 3vw, 44px);
 }
 .team-row {
@@ -1590,11 +1594,13 @@ html:has(.hp-dialog[open]) {
     font-size: 16px;
   }
   .team-label {
-    padding-inline: 11px;
+    padding-inline: 8px;
   }
   .team-name {
-    font-size: 16px;
-    overflow-wrap: anywhere;
+    font-size: 15px;
+  }
+  .team-cred {
+    display: none;
   }
 }
 /* phones and small tablets: a short list that opens in place */
