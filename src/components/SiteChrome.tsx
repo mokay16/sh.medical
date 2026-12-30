@@ -141,6 +141,7 @@ export function SiteFooter() {
             <Link href="/policies#privacy-practices">Notice of Privacy Practices</Link>
             <Link href="/policies#accessibility">Accessibility</Link>
             <Link href="/policies#disclaimer">Site disclaimer</Link>
+            <Link href="/statement-of-non-discrimination">Non-discrimination</Link>
           </div>
           <div className="footer-col">
             <p className="eyebrow">Contact</p>

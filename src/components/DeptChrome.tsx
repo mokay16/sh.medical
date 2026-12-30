@@ -160,6 +160,7 @@ export function DeptFooter({ d }: { d: Department }) {
           </div>
           <nav aria-label="Legal" className="footer-legal">
             <Link href="/policies">Privacy &amp; policies</Link>
+            <Link href="/statement-of-non-discrimination">Non-discrimination</Link>
           </nav>
         </div>
       </div>
