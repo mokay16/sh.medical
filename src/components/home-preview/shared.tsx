@@ -200,7 +200,7 @@ export function Resources() {
 }
 
 /** Review aid only: jump between the live home page and the two options. */
-export function PreviewSwitch({ current }: { current: 1 | 2 }) {
+export function PreviewSwitch({ current }: { current: 1 | 2 | 3 }) {
   return (
     <nav className="hp-switch" aria-label="Home page previews">
       <Link href="/">Current</Link>
@@ -209,6 +209,9 @@ export function PreviewSwitch({ current }: { current: 1 | 2 }) {
       </Link>
       <Link href="/home-option-2" aria-current={current === 2 ? 'page' : undefined}>
         Option 2
+      </Link>
+      <Link href="/home-option-3" aria-current={current === 3 ? 'page' : undefined}>
+        Option 3
       </Link>
     </nav>
   )
