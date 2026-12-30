@@ -2,10 +2,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { HomePage, type Pillar } from '@/components/HomePage'
 import { CountUp } from '@/components/home-preview/CountUp'
-import { TeamRow } from '@/components/home-preview/TeamRow'
+import { TeamWheel } from '@/components/home-preview/TeamWheel'
 import { PreviewSwitch } from '@/components/home-preview/shared'
 import { Icon, Img } from '@/components/ui'
-import { media } from '@/lib/content'
+import { getSpecialists, media } from '@/lib/content'
 import '@/components/home-preview/preview.css'
 
 export const metadata: Metadata = { title: 'Home page preview, option 3', robots: { index: false, follow: false } }
@@ -32,18 +32,24 @@ const PILLARS: Pillar[] = [
   ['Always advancing', 'New diagnostics and treatments through clinical research, plus whole-person wellness care.'],
 ]
 
-/** The featured specialists, in order: a line about each, from their own bios. */
-const TEAM: { slug: string; text: string; quote?: string }[] = [
-  {
-    slug: 'jacob-johnson-md',
-    text: 'Focuses on sinus, ear and thyroid care. With the practice since 2001; Assistant Clinical Professor at UCSF.',
-    quote: 'Dr. Jacob Johnson has been my ENT for over a decade, and there’s nobody better.',
-  },
-  { slug: 'terri-gallagher-au-d', text: 'Specializes in diagnostic hearing evaluations and the full range of hearing aids. With San Francisco Audiology since 1994.' },
-  { slug: 'angela-smith-pt-mspt', text: 'Specializes in treating dizziness, vertigo and imbalance. A physical therapist since 1996.' },
-  { slug: 'carey-philliposian-au-d', text: 'Cares for children and adults, with more than 20 years in audiology.' },
-  { slug: 'jeffrey-lampert-au-d', text: 'More than 30 years of experience in hearing healthcare.' },
-]
+type Specialist = Awaited<ReturnType<typeof getSpecialists>>[number]
+/** Left off the home page on request; still on Find a specialist. */
+const NOT_ON_HOME = ['jenna-cullinan-au-d']
+const FIRST = 'jacob-johnson-md'
+
+/** Everyone with a photo, with the fields of care spread evenly so neighbors differ, starting from FIRST. */
+function teamOrder(specialists: Specialist[]) {
+  const groups = new Map<string, Specialist[]>()
+  for (const s of specialists) {
+    if (!s.photo || NOT_ON_HOME.includes(s.slug)) continue
+    const role = s.role || ''
+    const field = /audiolog|hearing/i.test(role) ? 'hearing' : /allerg/i.test(role) ? 'allergy' : /ENT|otolaryng|surg/i.test(role) ? 'ent' : 'other'
+    groups.set(field, [...(groups.get(field) || []), s])
+  }
+  const spread = [...groups.values()].flatMap((g) => g.map((s, i) => ({ s, at: (i + 0.5) / g.length }))).sort((a, b) => a.at - b.at)
+  const start = Math.max(0, spread.findIndex((x) => x.s.slug === FIRST))
+  return [...spread.slice(start), ...spread.slice(0, start)].map((x) => x.s)
+}
 
 /** Option 3: the live home page with short, teal department cards whose photo stands out past the card's edge. */
 export default function HomeOption3() {
@@ -93,25 +99,27 @@ export default function HomeOption3() {
         }}
         team={(specialists) => (
           <section className="team-section" aria-labelledby="team-h">
-            <div className="wrap">
-              <div className="section-head">
+            <TeamWheel
+              head={
                 <div>
                   <p className="eyebrow">Meet your specialists</p>
                   <h2 id="team-h" className="h2">
                     Deep expertise. People you’ll be glad to see again.
                   </h2>
                 </div>
+              }
+              all={
                 <Link className="btn btn--outline" href="/specialists">
                   See all {specialists.length} specialists
                 </Link>
-              </div>
-              <TeamRow
-                people={TEAM.flatMap((t) => {
-                  const s = specialists.find((x) => x.slug === t.slug)
-                  return s?.photo ? [{ ...t, name: s.name, role: s.role || '', photo: <Img media={media(s.photo)} alt="" quality={90} sizes="340px" /> }] : []
-                })}
-              />
-            </div>
+              }
+              people={teamOrder(specialists).map((s) => ({
+                slug: s.slug,
+                name: s.name,
+                role: (s.role || '').replace(/ · bio to come$/, ''),
+                photo: <Img media={media(s.photo)} alt="" quality={90} sizes="240px" />,
+              }))}
+            />
           </section>
         )}
         departmentCards={(departments) => (

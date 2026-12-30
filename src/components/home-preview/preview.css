@@ -1426,12 +1426,13 @@ html:has(.hp-dialog[open]) {
   }
 }
 
-/* Option 3 · specialists: a row of portraits, one open at a time */
+/* Option 3 · specialists: an arc of portraits that moves along by itself; the middle one is in color */
 .team-section {
-  padding-block: clamp(44px, 5vw, 72px) clamp(28px, 3vw, 40px);
+  padding-block: clamp(44px, 5vw, 72px) clamp(20px, 2vw, 28px);
+  overflow-x: clip;
 }
 .team-section .section-head {
-  margin-bottom: 26px;
+  margin-bottom: 30px;
 }
 .team-section .section-head > div {
   max-width: none;
@@ -1440,263 +1441,150 @@ html:has(.hp-dialog[open]) {
   max-width: none;
   font-size: clamp(30px, 3vw, 44px);
 }
-.team-row {
+.team-section .section-head > .wheel-side {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+.wheel-controls {
   display: flex;
-  gap: 12px;
-  height: 400px;
+  gap: 8px;
+}
+.wheel-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--field);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--teal);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.wheel-controls button:hover {
+  background: var(--teal);
+  color: #fff;
+}
+.wheel-controls button:first-child .ms {
+  transform: scaleX(-1);
+}
+.wheel {
+  --w: 216px;
+  --h: 262px;
+  --step: 238px;
+  --drop: 16px;
+  height: calc(var(--h) + 4 * var(--drop) + 26px);
+  touch-action: pan-y;
+  user-select: none;
+}
+.wheel ul {
+  position: relative;
+  height: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.team-row > li {
-  --info: 340px;
-  display: flex;
-  flex: 1 1 0;
-  min-width: 0;
-  overflow: hidden;
-  border-radius: 24px;
-  background: var(--mist);
-  transition: flex 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.team-row > li[data-open] {
-  flex: 1.9 1 var(--info);
-}
-.team-row button {
-  position: relative;
-  flex: 1 1 0;
-  min-width: 0;
-  padding: 0;
-  border: 0;
-  overflow: hidden;
-  background: none;
-  color: inherit;
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-.team-row li[data-open] button {
-  cursor: default;
-}
-.team-row button:focus-visible {
-  outline: 3px solid var(--teal);
-  outline-offset: -3px;
-}
-.team-row button > img {
+.wheel li {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: calc(50% - var(--w) / 2);
+  width: var(--w);
+  height: var(--h);
+  transform: translate(calc(var(--d) * var(--step)), calc(var(--rise) * var(--drop)));
+  transition: transform 0.9s cubic-bezier(0.45, 0.05, 0.2, 1);
+}
+/* waiting its turn: hidden while it moves round to the other end */
+.wheel li[data-far] {
+  visibility: hidden;
+  transition: none;
+}
+.wheel-card {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--mist);
+  box-shadow: 0 1px 2px rgb(28 72 75 / 0.12);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.35s ease, box-shadow 0.6s ease;
+}
+.wheel-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 50% 20%;
+  filter: grayscale(1);
+  transition: filter 0.6s ease;
 }
-.team-label {
-  position: absolute;
-  inset: auto 0 0;
-  display: grid;
-  padding: 72px 14px 16px;
-  background: linear-gradient(transparent, rgb(12 34 36 / 0.88) 62%);
+.wheel li[data-mid] .wheel-card {
+  box-shadow: 0 22px 36px -18px rgb(28 72 75 / 0.7);
+}
+.wheel li[data-mid] img,
+.wheel-card:hover img,
+.wheel-card:focus-visible img {
+  filter: none;
+}
+.wheel-card:hover {
   color: #fff;
-  transition: opacity 0.3s ease;
+  transform: translateY(-6px);
 }
-.team-name {
-  font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.2;
+.wheel-card:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
 }
-.team-role,
-.team-chevron {
-  display: none;
+.wheel-label {
+  position: absolute;
+  inset: auto 8px 8px;
+  display: grid;
+  gap: 2px;
+  padding: 9px 12px 10px;
+  border: 1px solid rgb(255 255 255 / 0.35);
+  border-radius: 13px;
+  background: rgb(22 48 50 / 0.72);
+  backdrop-filter: blur(8px);
 }
-.team-row li[data-open] .team-label {
-  opacity: 0;
+.wheel-name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
 }
-.team-info {
-  flex: 0 0 auto;
-  width: 0;
+.wheel-role {
+  display: -webkit-box;
   overflow: hidden;
-  visibility: hidden;
-  transition:
-    width 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0s linear 0.55s;
-}
-.team-row li[data-open] .team-info {
-  width: var(--info);
-  visibility: visible;
-  transition:
-    width 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0s;
-}
-.team-info > div {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 12px;
-  box-sizing: border-box;
-  width: var(--info);
-  height: 100%;
-  padding: 24px 28px;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-.team-row li[data-open] .team-info > div {
-  opacity: 1;
-  transition: opacity 0.35s ease 0.25s;
-}
-.team-info p {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.5;
-  color: var(--slate);
-}
-.team-info .team-info-role {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--teal);
-}
-.team-info .team-info-name {
-  font-size: 30px;
-  line-height: 1.1;
-  color: var(--ink);
-}
-.team-info blockquote {
-  margin: 0;
-  font-size: 18px;
+  font-size: 13px;
   line-height: 1.35;
-  color: var(--ink);
+  color: #e6efed;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
-.team-info a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  font-weight: 600;
-  color: var(--teal);
-}
-@media (min-width: 901px) and (max-width: 1200px) {
-  .team-row {
-    height: 380px;
-  }
-  .team-row > li {
-    --info: 280px;
-  }
-  .team-info > div {
-    padding: 18px 20px;
-    gap: 9px;
-  }
-  .team-info p {
-    font-size: 15px;
-  }
-  .team-info .team-info-name {
-    font-size: 25px;
-  }
-  .team-info blockquote {
-    font-size: 16px;
-  }
-  .team-label {
-    padding-inline: 8px;
-  }
-  .team-name {
-    font-size: 15px;
-  }
-  .team-cred {
-    display: none;
-  }
-}
-/* phones and small tablets: a short list that opens in place */
 @media (max-width: 900px) {
-  .team-row {
-    flex-direction: column;
+  .wheel {
+    --w: 196px;
+    --h: 240px;
+    --step: 212px;
+    --drop: 14px;
+  }
+}
+@media (max-width: 600px) {
+  .team-section .section-head {
+    gap: 18px;
+    margin-bottom: 24px;
+  }
+  .team-section .section-head > .wheel-side {
+    justify-content: space-between;
+    width: 100%;
     gap: 10px;
-    height: auto;
-  }
-  .team-row > li,
-  .team-row > li[data-open] {
-    flex: none;
-    flex-direction: column;
-    border-radius: 20px;
-  }
-  .team-row button {
-    display: flex;
-    flex: none;
-    align-items: center;
-    gap: 14px;
-    padding: 10px 14px 10px 10px;
-  }
-  .team-row button > img {
-    position: static;
-    flex: none;
-    width: 68px;
-    height: 68px;
-    border-radius: 14px;
-    transition:
-      width 0.4s ease,
-      height 0.4s ease;
-  }
-  .team-row li[data-open] button > img {
-    width: 104px;
-    height: 124px;
-  }
-  .team-label,
-  .team-row li[data-open] .team-label {
-    position: static;
-    flex: 1;
-    min-width: 0;
-    gap: 2px;
-    padding: 0;
-    background: none;
-    color: var(--ink);
-    opacity: 1;
-  }
-  .team-name {
-    font-size: 20px;
-  }
-  .team-role {
-    display: block;
-    font-size: 14px;
-    line-height: 1.4;
-    color: var(--slate);
-  }
-  .team-chevron {
-    display: inline-block;
-    color: var(--teal);
-    transition: transform 0.3s ease;
-  }
-  .team-row li[data-open] .team-chevron {
-    transform: rotate(180deg);
-  }
-  .team-info,
-  .team-row li[data-open] .team-info {
-    display: grid;
-    grid-template-rows: 0fr;
-    width: auto;
-    transition:
-      grid-template-rows 0.4s ease,
-      visibility 0.4s;
-  }
-  .team-row li[data-open] .team-info {
-    grid-template-rows: 1fr;
-  }
-  .team-info > div {
-    width: auto;
-    height: auto;
-    min-height: 0;
-    overflow: hidden;
-    gap: 8px;
-    padding: 0 16px;
-  }
-  .team-row li[data-open] .team-info > div {
-    padding-block: 4px 8px;
-  }
-  .team-info .team-info-role,
-  .team-info .team-info-name {
-    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .team-row *,
-  .team-row > li {
-    transition: none !important;
+  .wheel li,
+  .wheel-card,
+  .wheel-card img {
+    transition: none;
   }
 }
 
