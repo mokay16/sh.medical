@@ -69,6 +69,8 @@ export function MobileMenu({ label, children }: { label: string; children: React
           close()
         }}
         onClose={(e) => {
+          // This event arrives a moment late; ignore it if the menu has already been opened again
+          if (e.currentTarget.open) return
           clearTimeout(timer.current)
           delete e.currentTarget.dataset.shown
           setOpen(false)
