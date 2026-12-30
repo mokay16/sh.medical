@@ -564,6 +564,11 @@ a:hover {
   color: var(--on-dark-2);
 }
 
+.footer-bottom--center {
+  justify-content: center;
+  text-align: center;
+}
+
 /* Department header */
 .dept-bar {
   background: var(--paper);

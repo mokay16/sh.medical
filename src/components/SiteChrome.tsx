@@ -151,9 +151,8 @@ export function SiteFooter() {
             <Link href="/contact">Contact us</Link>
           </div>
         </div>
-        <div className="footer-bottom">
+        <div className="footer-bottom footer-bottom--center">
           <div>© {new Date().getFullYear()} SH Medical. All rights reserved.</div>
-          <div>This site gives general information, not medical advice. If this is a medical emergency, call 911.</div>
         </div>
       </div>
     </footer>
