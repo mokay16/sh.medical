@@ -1,3 +1,4 @@
+import { DEPT_SHORT } from '@/lib/dept-short'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { HomePage, type Pillar } from '@/components/HomePage'
@@ -9,20 +10,6 @@ import { getSpecialists, media } from '@/lib/content'
 import '@/components/home-preview/preview.css'
 
 export const metadata: Metadata = { title: 'Home page preview, option 3', robots: { index: false, follow: false } }
-
-/** One short line per department, cut down from the fuller summaries in the CMS. */
-const SHORT: Record<string, string> = {
-  ent: 'Adult and pediatric ENT care, from sinus trouble to thyroid and ear surgery.',
-  audiology: 'Hearing tests, personalized hearing aids and care that continues after your fitting.',
-  allergy: 'Testing and treatment for allergies, asthma and eczema, for children and adults.',
-  sleep: 'Simple sleep testing, even at home, and treatment for snoring and sleep apnea.',
-  voice: 'Therapy and surgery for voice, swallowing and airway conditions.',
-  balance: 'Testing and specialized therapy for dizziness, vertigo and imbalance.',
-  'facial-plastics': 'Natural-looking results, from reconstructive surgery to injectables.',
-  dermatology: 'Expert care for medical skin conditions and cosmetic concerns.',
-  surgery: 'Safe, personal surgical care, from your first consultation through recovery.',
-  wellness: 'Wearable sensors and medical guidance that turn your data into lasting changes.',
-}
 
 /** The home page's "How we care" points, in fewer words. */
 const PILLARS: Pillar[] = [
@@ -138,7 +125,7 @@ export default function HomeOption3() {
                 <div>
                   <p className="pop-label">{d.brand}</p>
                   <h3 className="h3">{d.name}</h3>
-                  <p>{SHORT[d.slug] || d.home?.summary}</p>
+                  <p>{DEPT_SHORT[d.slug] || d.home?.summary}</p>
                   <Link href={`/care/${d.slug}`} className="dept-btn">
                     <span className="btn-swap">
                       <span>Explore {d.home?.short}</span>

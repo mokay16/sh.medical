@@ -1454,6 +1454,9 @@ a.card:hover {
   background: var(--accent);
   flex: none;
 }
+.dept-short {
+  display: none;
+}
 /* the arrow starts on the left and slides to the right on hover */
 .dept-btn {
   position: relative;
@@ -5428,15 +5431,19 @@ html.motion .reveal.is-in {
     font-size: 14px;
   }
 
-  /* Home: department cards become short rows, photo on the left */
+  /* Home: department cards sit two side by side, photo on top; the whole card is the link */
+  .stack:has(> .dept-card) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px !important;
+  }
   .dept-card,
   .dept-card.flip {
-    grid-template-columns: 108px minmax(0, 1fr);
-    border-radius: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
     background: var(--teal);
-  }
-  .stack:has(> .dept-card) {
-    gap: 12px !important;
   }
   .dept-card::after,
   .dept-card.flip::after {
@@ -5446,24 +5453,32 @@ html.motion .reveal.is-in {
   .dept-card.flip > img {
     position: static;
     order: 0;
-    height: 0;
-    min-height: 100%;
+    flex: none;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
   }
   .dept-card .copy,
   .dept-card.flip .copy {
-    padding: 16px;
-    gap: 8px;
+    position: static;
+    flex: 1;
+    justify-content: flex-start;
+    padding: 12px;
+    gap: 6px;
   }
   main .dept-card .h2 {
-    font-size: 20px !important;
+    font-size: 18px !important;
+    line-height: 1.15;
   }
   .dept-card p {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    overflow: hidden;
-    font-size: 15px;
-    line-height: 1.45;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .dept-card .dept-long {
+    display: none;
+  }
+  .dept-card .dept-short {
+    display: block;
   }
   .dept-card .dchips {
     display: none;
@@ -5648,23 +5663,26 @@ html.motion .reveal.is-in {
   main .btn {
     padding-inline: 16px;
   }
-  .dept-card .dept-btn {
-    --dot: 30px;
+  .dept-card .dept-btn,
+  .dept-card .dept-btn:hover {
+    position: static;
+    align-self: stretch;
+    justify-content: center;
     min-height: 44px;
-    padding: 0 14px 0 44px;
-    font-size: 14px;
-    white-space: nowrap;
+    margin-top: auto;
+    padding: 4px 6px;
+    font-size: 13px;
+    line-height: 1.2;
+    text-align: center;
+    transform: none;
+  }
+  .dept-card .dept-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
   }
   .dept-card .dept-btn .arrow-dot {
-    width: 30px;
-    height: 30px;
-    left: 7px;
-  }
-  .dept-card .dept-btn:hover {
-    padding: 0 44px 0 14px;
-  }
-  .dept-card .dept-btn:hover .arrow-dot {
-    left: calc(100% - 37px);
+    display: none;
   }
 
   /* Long pages of groups: closer together */
@@ -5770,8 +5788,6 @@ html.motion .reveal.is-in {
 
 /* The smallest phones: narrower photos so the buttons fit beside them */
 @media (max-width: 359px) {
-  .dept-card,
-  .dept-card.flip,
   main a.card:has(> div > .cover) {
     grid-template-columns: 72px minmax(0, 1fr);
   }
@@ -5780,17 +5796,18 @@ html.motion .reveal.is-in {
   }
   .dept-card .copy,
   .dept-card.flip .copy {
-    padding: 14px 12px;
+    padding: 10px;
+  }
+  main .dept-card .h2 {
+    font-size: 16px !important;
   }
   .home-2col .pop-card > div {
     padding: 0 10px;
   }
-  .dept-card .dept-btn,
   .home-2col .pop-card .dept-btn {
     padding: 0 10px 0 40px;
     font-size: 13px;
   }
-  .dept-card .dept-btn:hover,
   .home-2col .pop-card .dept-btn:is(:hover, :focus-visible) {
     padding: 0 40px 0 10px;
   }

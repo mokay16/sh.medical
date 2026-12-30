@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import Image from 'next/image'
 import { HeroPhoto } from '@/components/HeroPhoto'
+import { DEPT_SHORT } from '@/lib/dept-short'
 import Link from 'next/link'
 import { CtaBand } from '@/components/sections'
 import { InsuranceMarquee } from '@/components/InsuranceNetwork'
@@ -266,12 +267,14 @@ export async function HomePage({
                 <div className="stack" style={{ gap: 24 }}>
                   {departments.map((d, i) => (
                     <section key={d.slug} id={`dept-${d.slug}`} aria-labelledby={`dept-${d.slug}-h`} className={`dept-card${i % 2 ? ' flip' : ''}`}>
-                      <Img media={media(d.home?.photo)} sizes="(max-width: 900px) 130vw, 680px" position={d.home?.photoPosition} />
+                      <Img media={media(d.home?.photo)} sizes="(max-width: 640px) 50vw, (max-width: 900px) 130vw, 680px" position={d.home?.photoPosition} />
                       <div className="copy">
                         <h3 id={`dept-${d.slug}-h`} className="h2">
                           {d.name}
                         </h3>
-                        <p>{d.home?.summary}</p>
+                        {/* Phones show the short line; wider screens the full summary */}
+                        <p className={DEPT_SHORT[d.slug] ? 'dept-long' : undefined}>{d.home?.summary}</p>
+                        {DEPT_SHORT[d.slug] ? <p className="dept-short">{DEPT_SHORT[d.slug]}</p> : null}
                         <ul className="dchips">
                           {d.home?.chips?.map((c) => (
                             <li key={c}>{c}</li>
