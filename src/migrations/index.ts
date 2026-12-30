@@ -42,6 +42,7 @@ import * as migration_20261228_120000_framed_provider_photos from './20261228_12
 import * as migration_20261228_140000_provider_photos_match_jacob from './20261228_140000_provider_photos_match_jacob';
 import * as migration_20261228_160000_angela_chang_photo from './20261228_160000_angela_chang_photo';
 import * as migration_20261230_120000_michelle_joseph_photo from './20261230_120000_michelle_joseph_photo';
+import * as migration_20261230_180000_audiology_corrections from './20261230_180000_audiology_corrections';
 
 export const migrations = [
   {
@@ -263,5 +264,10 @@ export const migrations = [
     up: migration_20261230_120000_michelle_joseph_photo.up,
     down: migration_20261230_120000_michelle_joseph_photo.down,
     name: '20261230_120000_michelle_joseph_photo',
+  },
+  {
+    up: migration_20261230_180000_audiology_corrections.up,
+    down: migration_20261230_180000_audiology_corrections.down,
+    name: '20261230_180000_audiology_corrections',
   },
 ];

@@ -2307,7 +2307,7 @@
      ],
      [
       "Videonystagmography (VNG)",
-      "Tracks how your eyes respond to moving dots, head and body movements, and air or water in the ears.",
+      "Tracks how your eyes respond to moving dots, head and body movements, and air or water in the ears. Our technician, Luis Fernandez, performs the test, and Michelle Weaver, Au.D., handles the report.",
       "ba-tx-vng",
       "center 35%",
       "Adult Male Patient Wearing VR Headset in Hospital"
@@ -2392,7 +2392,8 @@
     "eyebrow": "Your balance team",
     "heading": "Specialized care for dizziness and vertigo",
     "members": [
-     "angela-smith-pt-mspt"
+     "angela-smith-pt-mspt",
+     "michelle-weaver-au-d"
     ]
    },
    "reviews": [],
@@ -4801,7 +4802,7 @@
    "role": "Doctor of audiology",
    "title": null,
    "offices": [
-    "marin",
+    "walnut",
     "phill"
    ],
    "photo": "specialist-rosana-amaro-au-d-headshot",
@@ -4843,7 +4844,7 @@
   {
    "slug": "michelle-weaver-au-d",
    "name": "Michelle Weaver, Au.D.",
-   "role": "Doctor of audiology",
+   "role": "Doctor of audiology · Vestibular provider",
    "title": null,
    "offices": [],
    "photo": "specialist-michelle-weaver-au-d-headshot",
