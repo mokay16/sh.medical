@@ -74,7 +74,7 @@ export default function HomeOption3() {
           </section>
         )}
         careIntro={{
-          title: 'Specialists for you.',
+          title: 'Our departments.',
           text: 'We care for how you hear, breathe, speak, sleep & more. Every department has its own specialists, and they all work as one team. Start anywhere and we’ll connect the rest.',
         }}
         departmentCards={(departments) => (
