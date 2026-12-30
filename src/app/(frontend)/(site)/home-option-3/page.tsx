@@ -74,8 +74,8 @@ export default function HomeOption3() {
           </section>
         )}
         careIntro={{
-          title: 'Our departments.',
-          text: 'We care for how you hear, breathe, speak, sleep & more. Every department has its own specialists, and they all work as one team. Start anywhere and we’ll connect the rest.',
+          title: 'We’re here for you.',
+          text: 'Trouble hearing, breathing, speaking or sleeping? Choose a department below. Our specialists will listen, look for the cause and talk you through your options.',
         }}
         departmentCards={(departments) => (
           <ul className="pop-cards">
