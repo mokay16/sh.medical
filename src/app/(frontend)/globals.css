@@ -5709,14 +5709,13 @@ html.motion .reveal.is-in {
   }
 
   /* Option 3's own sections */
-  /* Home: departments two side by side. White cards on teal, each photo rising above its card's top edge;
+  /* Home: departments two side by side. White cards with a soft shadow, each photo rising above its card's top edge;
      the whole card is the link. */
   .home-2col .pop-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px 12px;
-    margin: 0 calc(-1 * var(--gutter)) 28px;
-    padding: 28px var(--gutter) 32px;
-    background: linear-gradient(155deg, #3b8587, var(--teal) 45%, #174a4d);
+    gap: 24px 12px;
+    margin: 0 0 32px;
+    padding: 0;
   }
   .home-2col .pop-card {
     display: flex;
@@ -5735,7 +5734,9 @@ html.motion .reveal.is-in {
     z-index: -1;
     border-radius: 20px;
     background: #fff;
-    box-shadow: 0 14px 24px -16px rgb(8 34 36 / 0.6);
+    box-shadow:
+      0 0 0 1px rgb(28 72 75 / 0.1),
+      0 14px 28px -14px rgb(28 72 75 / 0.35);
   }
   .home-2col .pop-card > img {
     flex: none;
