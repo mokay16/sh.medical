@@ -158,7 +158,9 @@ export function DeptFooter({ d }: { d: Department }) {
             <Image src="/brand/sh-medical-logo-white.png" alt="SH Medical" width={36} height={36} />
             {d.brand} is a division of SH Medical. If this is a medical emergency, call 911.
           </div>
-          <div>Privacy · Non-discrimination · Accessibility</div>
+          <nav aria-label="Legal" className="footer-legal">
+            <Link href="/policies">Privacy &amp; policies</Link>
+          </nav>
         </div>
       </div>
     </footer>

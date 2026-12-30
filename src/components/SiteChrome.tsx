@@ -3,7 +3,7 @@ import { OpenNow } from './OpenNow'
 import Link from 'next/link'
 import { NavLinks } from './NavLinks'
 import { StickyHeader } from './StickyHeader'
-import { MAIN_EMAIL, MAIN_FAX, MAIN_PHONE, MYCHART_URL, getDepartments, tel } from '@/lib/content'
+import { MAIN_EMAIL, MAIN_FAX, MAIN_PHONE, MYCHART_URL, tel } from '@/lib/content'
 import { Icon } from './ui'
 
 export type SocialAccount = { name: 'Facebook' | 'Instagram' | 'X'; href: string }
@@ -110,8 +110,7 @@ export function SiteHeader() {
   )
 }
 
-export async function SiteFooter() {
-  const departments = await getDepartments()
+export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="wrap">
@@ -130,29 +129,17 @@ export async function SiteFooter() {
           </div>
           <div className="footer-cols">
             <div className="footer-col">
-              <p className="eyebrow">Care</p>
-              {departments.map((d) => (
-                <Link key={d.slug} href={`/care/${d.slug}`}>
-                  {d.name}
-                </Link>
-              ))}
-            </div>
-            <div className="footer-col">
               <p className="eyebrow">Patients</p>
               <Link href="/book">Book an appointment</Link>
-              <Link href="/find-care">Find the right care</Link>
-              <Link href="/faq">FAQs</Link>
               <a href={MYCHART_URL}>MyChart</a>
-              <Link href="/patients#insurance">Insurance</Link>
-              <Link href="/patients#records">Medical records</Link>
+              <Link href="/patients">Patient information</Link>
             </div>
             <div className="footer-col">
-              <p className="eyebrow">About</p>
-              <Link href="/about">Our story</Link>
+              <p className="eyebrow">SH Medical</p>
+              <Link href="/care">Our care</Link>
               <Link href="/specialists">Specialists</Link>
               <Link href="/locations">Locations</Link>
               <Link href="/contact">Contact us</Link>
-              <Link href="/search">Search</Link>
             </div>
           </div>
         </div>
@@ -161,9 +148,7 @@ export async function SiteFooter() {
             © {new Date().getFullYear()} SH Medical. This site gives general information, not medical advice. If this is a medical emergency, call 911.
           </div>
           <nav aria-label="Legal" className="footer-legal">
-            <Link href="/privacy">Privacy</Link>
-            <Link href="/terms">Terms</Link>
-            <Link href="/accessibility">Accessibility</Link>
+            <Link href="/policies">Privacy &amp; policies</Link>
           </nav>
         </div>
       </div>
