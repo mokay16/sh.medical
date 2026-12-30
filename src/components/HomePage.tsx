@@ -169,7 +169,7 @@ export async function HomePage({
           {/* Art-directed: a wide crop with the pair right of the headline on desktop, a centred crop on phones */}
           <HeroPhoto
             desktop="/images/home-hero.jpg"
-            mobile="/images/home-hero-mobile.jpg"
+            mobile="/images/home-hero-mobile-tall.jpg"
             alt="A smiling grandfather in a green T-shirt with his young grandson hugging him from behind, outdoors in the sun"
           />
         </div>

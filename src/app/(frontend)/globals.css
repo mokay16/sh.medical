@@ -3036,21 +3036,17 @@ body:has(.home-hero--full, .sp-banner) .site-header:not([data-stuck]) :focus-vis
     left: auto;
     right: auto;
     width: 100%;
-    height: calc(var(--hero-overlap) + 280px);
+    height: max(calc(var(--hero-overlap) + 280px), 52vw);
     margin: 0 0 32px;
     z-index: 0;
   }
-  /* the photo starts below the header so the whole family shows in the band */
-  .home-hero--full .home-hero-photo {
-    background: #0f2d30;
-  }
+  /* The photo fills the space behind the header. The phone crop has extra trees at the top (28vw of it above
+     the boy's hair), so this keeps both faces just below the logo and menu at every width. */
   .home-hero--full .home-hero-photo img {
-    top: var(--hero-overlap) !important;
-    height: calc(100% - var(--hero-overlap)) !important;
-    object-position: 50% 45%;
+    object-position: 50% min(0px, calc(105px - 28vw));
   }
   .home-hero--full .home-hero-photo::after {
-    background: linear-gradient(180deg, rgb(28 42 42 / 0.55) 0, rgb(28 42 42 / 0) 200px);
+    background: linear-gradient(180deg, rgb(15 45 48 / 0.7) 0, rgb(15 45 48 / 0.5) 80px, rgb(15 45 48 / 0) 190px);
   }
   .home-hero--full .home-h1,
   .home-hero--full .home-hero-copy .lede,
