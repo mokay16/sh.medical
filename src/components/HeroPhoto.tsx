@@ -14,7 +14,7 @@ export function HeroPhoto({ desktop, mobile, alt }: Props) {
   const { srcSet: desktopSet, ...img } = getImageProps({ ...common, src: desktop }).props
   return (
     <picture>
-      <source media="(max-width: 900px)" srcSet={mobileSet} sizes="100vw" />
+      <source media="(max-width: 900px)" srcSet={mobileSet} sizes="(max-width: 640px) 156vw, 100vw" />
       <source media="(min-width: 901px)" srcSet={desktopSet} sizes="100vw" />
       <img {...img} alt={alt} style={{ ...img.style, objectFit: 'cover' }} />
     </picture>

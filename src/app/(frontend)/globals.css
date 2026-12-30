@@ -3025,49 +3025,56 @@ body:has(.home-hero--full, .sp-banner) .site-header:not([data-stuck]) :focus-vis
   :root {
     --hero-overlap: 97px;
   }
+  /* The photo sits behind the header, headline and buttons, fading into dark teal under the text.
+     --photo is the photo's height: the boy's hair is 29% down it and the grandfather's chin 61% down,
+     so with the hair 108px from the top the text can start 34% of the height below that, clear of both faces. */
   .home-hero--full {
+    --photo: 150vw;
     padding-top: 0;
+    padding-bottom: 40px;
     min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
+  }
+  .home-hero--full .home-hero-copy,
+  .home-hero--full .home-hero-photo {
+    grid-area: 1 / 1;
+  }
+  .home-hero--full .home-hero-copy {
+    align-self: end;
+    gap: 14px;
+    padding-top: calc(108px + var(--photo) * 0.34);
+    padding-bottom: 32px;
+  }
+  .home-hero--full .home-h1 {
+    text-wrap: balance;
   }
   .home-hero--full .home-hero-photo {
     position: relative;
-    order: -1;
-    left: auto;
-    right: auto;
+    order: 0;
     width: 100%;
-    height: max(calc(var(--hero-overlap) + 280px), 52vw);
-    margin: 0 0 32px;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: #0f2d30;
     z-index: 0;
   }
-  /* The photo fills the space behind the header. The phone crop has extra trees at the top (28vw of it above
-     the boy's hair), so this keeps both faces just below the logo and menu at every width. */
   .home-hero--full .home-hero-photo img {
-    object-position: 50% min(0px, calc(105px - 28vw));
+    top: calc(108px - var(--photo) * 0.294) !important;
+    height: var(--photo) !important;
+    object-position: 50% 0;
   }
   .home-hero--full .home-hero-photo::after {
-    background: linear-gradient(180deg, rgb(15 45 48 / 0.7) 0, rgb(15 45 48 / 0.5) 80px, rgb(15 45 48 / 0) 190px);
-  }
-  .home-hero--full .home-h1,
-  .home-hero--full .home-hero-copy .lede,
-  .home-hero--full .home-hero-copy .eyebrow {
-    text-shadow: none;
-  }
-  .home-hero--full .home-hero-copy .eyebrow {
-    color: var(--clay);
-  }
-  .home-hero--full .home-h1 {
-    color: var(--ink);
-  }
-  .home-hero--full .home-h1 em {
-    color: var(--teal);
-  }
-  .home-hero--full .home-hero-copy .lede {
-    color: var(--muted);
-  }
-  .home-hero--full .btn--outline {
-    color: var(--ink);
-    box-shadow: inset 0 0 0 1.5px var(--ink);
+    background:
+      linear-gradient(180deg, rgb(15 45 48 / 0.7) 0, rgb(15 45 48 / 0.45) 80px, rgb(15 45 48 / 0) 170px),
+      linear-gradient(
+        180deg,
+        rgb(15 45 48 / 0) calc(108px + var(--photo) * 0.18),
+        rgb(15 45 48 / 0.72) calc(108px + var(--photo) * 0.36),
+        rgb(15 45 48 / 0.9) calc(108px + var(--photo) * 0.52),
+        #0f2d30 calc(108px + var(--photo) * 0.69)
+      );
   }
   .home-hero--full .finder {
     margin-top: 40px;
@@ -5380,9 +5387,13 @@ html.motion .reveal.is-in {
   }
 
   /* Home: opening */
-  .home-hero--full .home-hero-photo {
-    height: calc(var(--hero-overlap) + 230px);
-    margin-bottom: 24px;
+  .home-hero--full .home-h1 {
+    font-size: 30px;
+    line-height: 1.1;
+  }
+  .home-hero--full .home-hero-copy .lede {
+    font-size: 15px !important;
+    line-height: 1.5;
   }
   .home-hero--full .finder {
     margin-top: 24px;
@@ -5952,6 +5963,17 @@ html:has(.mobile-menu[open]) {
   }
   .dept-header .header-book {
     min-height: 44px;
+  }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .home-hero--full {
+    --photo: 97vw;
+  }
+  .home-hero--full .home-h1 {
+    font-size: 44px;
+  }
+  .home-hero--full .home-hero-copy .lede {
+    font-size: 18px !important;
   }
 }
 @media (max-width: 359px) {
