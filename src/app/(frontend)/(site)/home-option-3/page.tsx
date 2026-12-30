@@ -1,15 +1,50 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import { HomePage } from '@/components/HomePage'
 import { PreviewSwitch } from '@/components/home-preview/shared'
-import Home from '../page'
+import { Img } from '@/components/ui'
+import { media } from '@/lib/content'
 import '@/components/home-preview/preview.css'
 
 export const metadata: Metadata = { title: 'Home page preview, option 3', robots: { index: false, follow: false } }
 
-/** Option 3: the live home page itself, with the department cards in two columns (styles in preview.css). */
+/** One short line per department, cut down from the fuller summaries in the CMS. */
+const SHORT: Record<string, string> = {
+  ent: 'Adult and pediatric ENT care, from sinus trouble to thyroid and ear surgery.',
+  audiology: 'Hearing tests, personalized hearing aids and care that continues after your fitting.',
+  allergy: 'Testing and treatment for allergies, asthma and eczema, for children and adults.',
+  sleep: 'Simple sleep testing, even at home, and treatment for snoring and sleep apnea.',
+  voice: 'Therapy and surgery for voice, swallowing and airway conditions.',
+  balance: 'Testing and specialized therapy for dizziness, vertigo and imbalance.',
+  'facial-plastics': 'Natural-looking results, from reconstructive surgery to injectables.',
+  dermatology: 'Expert care for medical skin conditions and cosmetic concerns.',
+  surgery: 'Safe, personal surgical care, from your first consultation through recovery.',
+  wellness: 'Wearable sensors and medical guidance that turn your data into lasting changes.',
+}
+
+/** Option 3: the live home page with short, white department cards whose photo stands out past the card's edge. */
 export default function HomeOption3() {
   return (
     <div className="home-2col">
-      <Home />
+      <HomePage
+        departmentCards={(departments) => (
+          <ul className="pop-cards">
+            {departments.map((d) => (
+              <li key={d.slug} id={`dept-${d.slug}`} className="pop-card">
+                <Img media={media(d.home?.photo)} sizes="(max-width: 600px) 200px, 420px" position={d.home?.photoPosition} />
+                <div>
+                  <p className="pop-label">{d.brand}</p>
+                  <h3 className="h3">{d.name}</h3>
+                  <p>{SHORT[d.slug] || d.home?.summary}</p>
+                  <Link href={`/care/${d.slug}`} className="pop-btn">
+                    Explore {d.home?.short}
+                  </Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+      />
       <PreviewSwitch current={3} />
     </div>
   )
