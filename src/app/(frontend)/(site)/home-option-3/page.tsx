@@ -75,7 +75,7 @@ export default function HomeOption3() {
         )}
         careIntro={{
           title: 'We’re here for you.',
-          text: 'Our departments work as one team to help you feel better.',
+          text: 'Trouble hearing, breathing, speaking or sleeping? Our departments work as one team to help you feel better.',
         }}
         departmentCards={(departments) => (
           <ul className="pop-cards">
