@@ -1595,3 +1595,81 @@ html:has(.hp-dialog[open]) {
   font-size: 16px;
   line-height: 1.5;
 }
+
+/* Option 3 · locations, condensed: wider text side, one-line title, regions in two rows */
+.home-2col .loc-band {
+  border-radius: 28px;
+}
+.home-2col .loc-band > .stack {
+  gap: 20px !important;
+  justify-content: center;
+  padding: clamp(24px, 2.8vw, 40px);
+}
+.home-2col .loc-band .h2 {
+  margin-top: -8px;
+  font-size: clamp(30px, 2.8vw, 40px) !important;
+}
+.home-2col .loc-regions {
+  gap: 14px 24px;
+}
+.home-2col .loc-regions dd {
+  margin-top: 1px;
+  font-size: 15px;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.home-2col .loc-search input,
+.home-2col .loc-search .btn {
+  min-height: 48px;
+}
+@media (min-width: 961px) {
+  .home-2col .loc-band {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  }
+  /* San Francisco, the longest list, takes two of the three columns */
+  .home-2col .loc-regions {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr) minmax(0, 1.1fr);
+  }
+  .home-2col .loc-regions > :first-child {
+    grid-column: span 2;
+  }
+  /* the text sets the height; the photo fills it */
+  .home-2col .loc-photo {
+    height: 0;
+    min-height: 100%;
+  }
+}
+@media (max-width: 960px) {
+  /* never wider than the screen, whatever the search row needs */
+  .home-2col .loc-band {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-2col .loc-photo {
+    height: 170px;
+  }
+  .home-2col .loc-regions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .home-2col .loc-band .h2 {
+    font-size: 28px !important;
+  }
+  .home-2col .loc-search {
+    gap: 8px;
+  }
+  .home-2col .loc-search input {
+    padding: 0 16px;
+    font-size: 16px;
+    text-overflow: ellipsis;
+  }
+  .home-2col .loc-search .btn {
+    padding-inline: 16px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+  .home-2col .loc-regions > :nth-child(1),
+  .home-2col .loc-regions > :nth-child(4) {
+    grid-column: 1 / -1;
+  }
+}
