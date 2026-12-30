@@ -1155,6 +1155,7 @@ html:has(.hp-dialog[open]) {
   width: var(--dot);
   height: var(--dot);
   left: 6px;
+  background: #fff;
 }
 .pop-card .dept-btn:hover {
   padding: 0 54px 0 20px;
@@ -1163,6 +1164,15 @@ html:has(.hp-dialog[open]) {
 }
 .pop-card .dept-btn:hover .arrow-dot {
   left: calc(100% - var(--dot) - 6px);
+  background: var(--accent);
+}
+.pop-card .dept-btn .arrow-dot,
+.pop-card .dept-btn .arrow-dot .ms {
+  color: var(--teal);
+}
+.pop-card .dept-btn:hover .arrow-dot,
+.pop-card .dept-btn:hover .arrow-dot .ms {
+  color: var(--on-accent);
 }
 @media (max-width: 600px) {
   .pop-card .dept-btn {
