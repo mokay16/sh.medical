@@ -1161,3 +1161,10 @@ html:has(.hp-dialog[open]) {
     font-size: 24px;
   }
 }
+/* no jump buttons, and the cards follow closely after the intro */
+.home-2col .dept-jump {
+  display: none;
+}
+.home-2col #care .section-head {
+  margin-bottom: 28px;
+}
