@@ -1,5 +1,6 @@
 import { DEPT_PHONE, DEPT_SHORT } from '@/lib/dept-short'
 import Link from 'next/link'
+import { DeptSlider } from '@/components/DeptSlider'
 import { HomePage, type Pillar } from '@/components/HomePage'
 import { CountUp } from '@/components/home-preview/CountUp'
 import { TeamWheel } from '@/components/home-preview/TeamWheel'
@@ -117,10 +118,10 @@ export default function Home() {
           </section>
         )}
         departmentCards={(departments) => (
-          <ul className="pop-cards">
+          <DeptSlider names={departments.map((d) => d.name)}>
             {departments.map((d) => (
               <li key={d.slug} id={`dept-${d.slug}`} className="pop-card">
-                <Img media={media(d.home?.photo)} sizes="(max-width: 600px) 200px, 420px" position={d.home?.photoPosition} />
+                <Img media={media(d.home?.photo)} sizes="(max-width: 640px) 85vw, 420px" position={d.home?.photoPosition} />
                 <div>
                   <p className="pop-label">{d.brand}</p>
                   <h3 className="h3">{d.name}</h3>
@@ -142,7 +143,7 @@ export default function Home() {
                 </div>
               </li>
             ))}
-          </ul>
+          </DeptSlider>
         )}
       />
     </div>

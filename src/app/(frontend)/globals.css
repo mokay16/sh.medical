@@ -1455,7 +1455,8 @@ a.card:hover {
   flex: none;
 }
 .dept-short,
-.btn-phone {
+.btn-phone,
+.dept-dots {
   display: none;
 }
 /* the arrow starts on the left and slides to the right on hover */
@@ -5709,77 +5710,152 @@ html.motion .reveal.is-in {
   }
 
   /* Option 3's own sections */
-  /* Home: department cards two side by side, photo on top; the whole card is the link */
+  /* Home: departments one card at a time, to swipe. A white card on teal, its photo rising above the top edge,
+     the dots just below the photo; the whole card is the link. */
+  .dept-slider {
+    --side: 24px; /* white either side of the photo */
+    --photo-h: calc((100vw - 2 * var(--gutter) - 2 * var(--side)) / 1.6);
+    position: relative;
+    margin: 0 calc(-1 * var(--gutter)) 28px;
+    padding-top: 28px;
+    background: linear-gradient(155deg, #3b8587, var(--teal) 45%, #174a4d);
+  }
   .home-2col .pop-cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    display: flex;
+    gap: 14px;
+    margin: 0;
+    padding: 0 var(--gutter) 36px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+  .home-2col .pop-cards::-webkit-scrollbar {
+    display: none;
   }
   .home-2col .pop-card {
+    flex: 0 0 100%;
     display: flex;
     flex-direction: column;
     align-items: stretch;
     margin: 0;
     padding: 0;
-    border-radius: 18px;
-    overflow: hidden;
+    background: none;
+    box-shadow: none;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    isolation: isolate;
+  }
+  .home-2col .pop-card::before {
+    content: '';
+    position: absolute;
+    inset: 64px 0 0;
+    z-index: -1;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0 16px 28px -16px rgb(8 34 36 / 0.6);
   }
   .home-2col .pop-card > img {
     flex: none;
-    width: 100%;
-    height: auto;
+    width: calc(100% - 2 * var(--side));
+    height: var(--photo-h);
     min-height: 0;
-    aspect-ratio: 4 / 3;
-    margin: 0;
-    border-radius: 0;
-    box-shadow: none;
+    margin: 0 var(--side);
+    border-radius: 18px;
+    background: var(--mist);
+    box-shadow: 0 16px 28px -12px rgb(28 72 75 / 0.55);
   }
   .home-2col .pop-card > div {
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 12px;
+    align-items: center;
+    gap: 8px;
+    padding: 56px 24px 26px;
+    text-align: center;
   }
   .home-2col .pop-card .h3 {
-    font-size: 17px !important;
+    color: var(--ink);
+    font-size: 23px !important;
     line-height: 1.15;
+    text-wrap: balance;
   }
   .home-2col .pop-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--muted);
+    text-wrap: balance;
+  }
+  .home-2col .pop-card .pop-label {
     font-size: 13px;
-    line-height: 1.4;
+    font-weight: 600;
+    color: var(--teal);
   }
   .home-2col .pop-card .dept-long,
-  .home-2col .pop-card .btn-swap {
+  .home-2col .pop-card .btn-swap,
+  .home-2col .pop-card .arrow-dot {
     display: none;
   }
   .home-2col .pop-card .dept-short,
   .home-2col .pop-card .btn-phone {
     display: block;
   }
-  .home-2col .pop-card .pop-label {
-    display: none;
-  }
   .home-2col .pop-card .dept-btn,
   .home-2col .pop-card .dept-btn:is(:hover, :focus-visible) {
     position: static;
-    align-self: stretch;
+    align-self: center;
     justify-content: center;
-    min-height: 44px;
+    min-height: 46px;
     margin-top: auto;
-    padding: 4px 6px;
-    font-size: 13px;
-    line-height: 1.2;
-    text-align: center;
-    white-space: normal;
+    padding: 0 32px;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-size: 15px;
+    box-shadow: 0 12px 22px -12px rgb(120 88 0 / 0.65);
     transform: none;
+  }
+  .home-2col .pop-card p + .dept-btn {
+    margin-top: auto;
+  }
+  .home-2col .pop-card .dept-short {
+    margin-bottom: 12px;
   }
   .home-2col .pop-card .dept-btn::after {
     content: '';
     position: absolute;
     inset: 0;
   }
-  .home-2col .pop-card .arrow-dot {
-    display: none;
+  .dept-dots {
+    position: absolute;
+    top: calc(28px + var(--photo-h) + 16px);
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+  }
+  .dept-dots button {
+    display: grid;
+    place-items: center;
+    min-width: 24px;
+    height: 32px;
+    padding: 0 4px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  .dept-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 9px;
+    background: #7f9798;
+    transition:
+      width 0.25s ease,
+      background-color 0.25s ease;
+  }
+  .dept-dots [aria-current] span {
+    width: 26px;
+    background: var(--teal);
   }
   .home-2col .story-carousel .story-quote {
     font-size: 21px !important;
@@ -5848,12 +5924,6 @@ html.motion .reveal.is-in {
     padding: 10px;
   }
   main .dept-card .h2 {
-    font-size: 16px !important;
-  }
-  .home-2col .pop-card > div {
-    padding: 10px;
-  }
-  .home-2col .pop-card .h3 {
     font-size: 16px !important;
   }
 }
