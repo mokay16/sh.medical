@@ -29,7 +29,8 @@ const NEAR: [string, string][] = [
   ['East Bay', 'East Bay'],
   ['North Bay', 'North Bay'],
 ]
-const PILLARS: [title: string, text: string, quote?: string][] = [
+export type Pillar = [title: string, text: string, quote?: string]
+const PILLARS: Pillar[] = [
   ['One team around you', 'ENT physicians, audiologists and allergists practice together, so a hearing test, a sinus scan and an allergy plan become one connected plan.'],
   ['Time to understand your options', 'We walk you through every treatment choice, so you decide with confidence.', '“I felt that I was given all the time I needed.”'],
   ['Close to home', 'Ten offices across San Francisco, the Peninsula, the South Bay, the East Bay and the North Bay, open weekdays 8am–5pm.'],
@@ -51,8 +52,8 @@ const RESOURCES: [string, string, string, string][] = [
 
 type Department = Awaited<ReturnType<typeof getDepartments>>[number]
 
-/** The home page. `departmentCards` lets a preview draw the "Our care" cards its own way; without it, the standard cards show. */
-export async function HomePage({ departmentCards }: { departmentCards?: (departments: Department[]) => ReactNode }) {
+/** The home page. A preview can draw the "Our care" cards its own way and pass its own "How we care" points; without them, the standard ones show. */
+export async function HomePage({ departmentCards, pillars = PILLARS }: { departmentCards?: (departments: Department[]) => ReactNode; pillars?: Pillar[] }) {
   const [departments, specialists] = await Promise.all([getDepartments(), getSpecialists()])
   // Featured stories first, then every department's patient reviews (skipping repeats).
   const featured: Story[] = [
@@ -260,7 +261,7 @@ export async function HomePage({ departmentCards }: { departmentCards?: (departm
             <Image src="/images/how-we-care.jpg" alt="A woman walks along a fallen log in a redwood forest, arms outstretched" width={891} height={594} sizes="(max-width: 960px) 100vw, 560px" style={{ width: '100%', height: 'auto', borderRadius: 28 }} />
           </div>
           <ol className="pillars">
-            {PILLARS.map(([t, d, quote], i) => (
+            {pillars.map(([t, d, quote], i) => (
               <li key={t}>
                 <span className="serif num">{String(i + 1).padStart(2, '0')}</span>
                 <div>

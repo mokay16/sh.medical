@@ -1095,7 +1095,7 @@ html:has(.hp-dialog[open]) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 26px 28px;
-  margin: 0 0 32px;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -1249,4 +1249,205 @@ html:has(.hp-dialog[open]) {
   #dept-facial-plastics.pop-card > img {
     object-position: 22% 50% !important;
   }
+}
+
+/* Option 3 · the cards as slides: four at a time, one at a time on phones */
+.pop-slider {
+  --edge: 24px;
+  margin: 0 calc(-1 * var(--edge)) 28px;
+}
+.pop-track {
+  position: relative;
+  display: flex;
+  padding-block: 16px 40px;
+  margin-block: -16px -14px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.pop-track::-webkit-scrollbar {
+  display: none;
+}
+.pop-track > .pop-cards {
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  padding-inline: var(--edge);
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.pop-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.pop-nav[hidden] {
+  display: none;
+}
+.pop-arrow {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 8px 20px -10px rgb(28 72 75 / 0.6);
+  color: var(--teal);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.pop-arrow:first-child .ms {
+  transform: scaleX(-1);
+}
+.pop-arrow:not([aria-disabled='true']):hover {
+  background: var(--teal);
+  color: #fff;
+}
+.pop-arrow[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
+}
+.pop-dots {
+  display: flex;
+}
+.pop-dots button {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  height: 32px;
+  padding: 0 6px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.pop-dots button::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #6f9a9c;
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+.pop-dots button[aria-current]::before {
+  width: 30px;
+  background: var(--teal);
+}
+/* the last slide has two cards, so they fill its height with larger photos */
+@media (min-width: 901px) {
+  .pop-card:first-child:nth-last-child(2),
+  .pop-card:first-child:nth-last-child(2) + .pop-card {
+    --photo: 270px;
+  }
+  .pop-card:first-child:nth-last-child(2) .h3,
+  .pop-card:first-child:nth-last-child(2) + .pop-card .h3 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+  .pop-card:first-child:nth-last-child(2),
+  .pop-card:first-child:nth-last-child(2) + .pop-card {
+    --photo: 200px;
+  }
+}
+@media (max-width: 900px) {
+  .pop-slider {
+    --edge: var(--gutter);
+  }
+  .pop-track > .pop-cards {
+    display: contents;
+  }
+  .pop-track .pop-card {
+    --out: 10px;
+    --photo: clamp(116px, 32vw, 260px);
+    flex: 0 0 calc(100% - 2 * var(--edge) - var(--out));
+    box-sizing: border-box;
+    margin: 0 var(--edge) 0 calc(var(--edge) + var(--out));
+    scroll-margin-left: calc(var(--edge) + var(--out));
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  .pop-nav {
+    gap: 4px;
+  }
+}
+/* as a slide arrives: photo first, then the text line by line */
+@media (prefers-reduced-motion: no-preference) {
+  .pop-track[data-anim] .pop-card > img {
+    transition: opacity 0.5s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .pop-track[data-anim] .pop-card > div > * {
+    transition: opacity 0.45s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+  }
+  .pop-track[data-anim][data-seen] .pop-card[data-on] > div > :nth-child(1) {
+    transition-delay: 0.12s;
+  }
+  .pop-track[data-anim][data-seen] .pop-card[data-on] > div > :nth-child(2) {
+    transition-delay: 0.19s;
+  }
+  .pop-track[data-anim][data-seen] .pop-card[data-on] > div > :nth-child(3) {
+    transition-delay: 0.26s;
+  }
+  .pop-track[data-anim][data-seen] .pop-card[data-on] > div > :nth-child(4) {
+    transition-delay: 0.33s, 0.33s, 0s;
+  }
+  .pop-track[data-anim]:not([data-seen]) .pop-card > img,
+  .pop-track[data-anim] .pop-card:not([data-on]) > img {
+    opacity: 0;
+    transform: translateX(46px) scale(0.92);
+  }
+  .pop-track[data-anim]:not([data-seen]) .pop-card > div > *,
+  .pop-track[data-anim] .pop-card:not([data-on]) > div > * {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+
+/* Option 3 · "How we care", shorter */
+@media (min-width: 961px) {
+  .home-2col .care-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.home-2col .section--dark {
+  padding-block: clamp(44px, 5vw, 72px);
+}
+.home-2col .care-split {
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+}
+.home-2col .care-split > .stack {
+  gap: 20px !important;
+}
+.home-2col .care-split img {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 50% 55%;
+}
+.home-2col .pillars li {
+  gap: 16px;
+  padding: 18px 0;
+}
+.home-2col .pillars li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.home-2col .pillars li:last-child {
+  padding-bottom: 0;
+}
+.home-2col .pillars .h3 {
+  font-size: 24px;
+}
+.home-2col .pillars p {
+  margin-top: 4px;
+}
+.home-2col .pillar-quote {
+  margin-top: 10px;
+}
+.home-2col .pillar-quote blockquote {
+  font-size: 17px;
+}
+.home-2col .pillar-quote figcaption {
+  margin-top: 2px;
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { HomePage } from '@/components/HomePage'
+import { HomePage, type Pillar } from '@/components/HomePage'
+import { CardSlider } from '@/components/home-preview/CardSlider'
 import { PreviewSwitch } from '@/components/home-preview/shared'
 import { Img } from '@/components/ui'
 import { media } from '@/lib/content'
@@ -22,27 +23,42 @@ const SHORT: Record<string, string> = {
   wellness: 'Wearable sensors and medical guidance that turn your data into lasting changes.',
 }
 
+/** The home page's "How we care" points, in fewer words. */
+const PILLARS: Pillar[] = [
+  ['One team around you', 'ENT, audiology and allergy specialists build one connected plan.'],
+  ['Time to understand your options', 'We walk you through every choice.', '“I felt that I was given all the time I needed.”'],
+  ['Close to home', 'Ten offices across the Bay Area, open weekdays 8am–5pm.'],
+  ['Always advancing', 'New diagnostics and treatments through clinical research, plus whole-person wellness care.'],
+]
+/** Cards per slide on wide screens; phones show one at a time. */
+const PER_SLIDE = 4
+
 /** Option 3: the live home page with short, white department cards whose photo stands out past the card's edge. */
 export default function HomeOption3() {
   return (
     <div className="home-2col">
       <HomePage
+        pillars={PILLARS}
         departmentCards={(departments) => (
-          <ul className="pop-cards">
-            {departments.map((d) => (
-              <li key={d.slug} id={`dept-${d.slug}`} className="pop-card">
-                <Img media={media(d.home?.photo)} sizes="(max-width: 600px) 200px, 420px" position={d.home?.photoPosition} />
-                <div>
-                  <p className="pop-label">{d.brand}</p>
-                  <h3 className="h3">{d.name}</h3>
-                  <p>{SHORT[d.slug] || d.home?.summary}</p>
-                  <Link href={`/care/${d.slug}`} className="pop-btn">
-                    Explore {d.home?.short}
-                  </Link>
-                </div>
-              </li>
+          <CardSlider label="Departments">
+            {Array.from({ length: Math.ceil(departments.length / PER_SLIDE) }, (_, n) => (
+              <ul key={n} className="pop-cards">
+                {departments.slice(n * PER_SLIDE, (n + 1) * PER_SLIDE).map((d) => (
+                  <li key={d.slug} id={`dept-${d.slug}`} className="pop-card">
+                    <Img media={media(d.home?.photo)} sizes="(max-width: 600px) 200px, 420px" position={d.home?.photoPosition} />
+                    <div>
+                      <p className="pop-label">{d.brand}</p>
+                      <h3 className="h3">{d.name}</h3>
+                      <p>{SHORT[d.slug] || d.home?.summary}</p>
+                      <Link href={`/care/${d.slug}`} className="pop-btn">
+                        Explore {d.home?.short}
+                      </Link>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             ))}
-          </ul>
+          </CardSlider>
         )}
       />
       <PreviewSwitch current={3} />
