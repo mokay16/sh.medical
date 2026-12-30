@@ -5786,8 +5786,8 @@ html.motion .reveal.is-in {
     min-height: 44px;
     margin-top: auto;
     padding: 0 clamp(14px, 5vw, 20px);
-    background: var(--accent);
-    color: var(--on-accent);
+    background: #fff;
+    color: var(--ink);
     font-size: 13px;
     box-shadow: 0 10px 18px -12px rgb(8 34 36 / 0.7);
     transform: none;
