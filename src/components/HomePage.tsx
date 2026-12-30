@@ -59,6 +59,7 @@ export async function HomePage({
   careIntro,
   departmentCards,
   team,
+  visitLinks = true,
   pillars = PILLARS,
 }: {
   whoWeAre?: (departments: Department[]) => ReactNode
@@ -67,6 +68,8 @@ export async function HomePage({
   departmentCards?: (departments: Department[]) => ReactNode
   /** Its own specialists section, shown above the patient stories instead of below them. */
   team?: (specialists: Specialist[]) => ReactNode
+  /** The "Everything you need before and after your visit" cards */
+  visitLinks?: boolean
   pillars?: Pillar[]
 }) {
   const [departments, specialists] = await Promise.all([getDepartments(), getSpecialists()])
@@ -417,24 +420,26 @@ export async function HomePage({
       </section>
 
       {/* Before your visit */}
-      <section id="resources" className="section" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <h2 className="h2" style={{ marginBottom: 40 }}>
-            Everything you need before and after your visit
-          </h2>
-          <div className="grid" style={{ ['--cols' as string]: 4 }}>
-            {RESOURCES.map(([icon, t, d, href]) => (
-              <a key={t} href={href} className="resource" style={{ minHeight: 210 }}>
-                <Icon name={icon} size={32} />
-                <span className="serif" style={{ fontSize: 26, color: 'var(--ink)' }}>
-                  {t}
-                </span>
-                <span>{d}</span>
-              </a>
-            ))}
+      {visitLinks ? (
+        <section id="resources" className="section" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <h2 className="h2" style={{ marginBottom: 40 }}>
+              Everything you need before and after your visit
+            </h2>
+            <div className="grid" style={{ ['--cols' as string]: 4 }}>
+              {RESOURCES.map(([icon, t, d, href]) => (
+                <a key={t} href={href} className="resource" style={{ minHeight: 210 }}>
+                  <Icon name={icon} size={32} />
+                  <span className="serif" style={{ fontSize: 26, color: 'var(--ink)' }}>
+                    {t}
+                  </span>
+                  <span>{d}</span>
+                </a>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      ) : null}
 
       <CtaBand
         heading="Ready when *you* are."

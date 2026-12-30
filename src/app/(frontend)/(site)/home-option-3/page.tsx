@@ -63,6 +63,7 @@ export default function HomeOption3() {
     <div className="home-2col">
       <HomePage
         pillars={PILLARS}
+        visitLinks={false}
         whoWeAre={(departments) => (
           <section className="who-calm" aria-labelledby="who-h">
             <div className="wrap">
