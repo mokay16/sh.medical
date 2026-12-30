@@ -57,7 +57,7 @@ export async function getHomeData() {
     }
   }
   const lead = specialists.find((s) => s.slug === 'jacob-johnson-md')
-  const portraits = ['terri-gallagher-au-d', 'angela-smith-pt-mspt', 'carey-philliposian-au-d', 'jeffrey-lampert-au-d', 'jenna-cullinan-au-d']
+  const portraits = ['terri-gallagher-au-d', 'angela-smith-pt-mspt', 'carey-philliposian-au-d', 'jeffrey-lampert-au-d']
     .map((slug) => specialists.find((s) => s.slug === slug))
     .filter((s) => s && s.photo)
 

@@ -2002,6 +2002,8 @@ a.card:hover {
   align-content: start;
 }
 .spec-count {
+  /* two cells wide, so four portraits and this card fill the grid */
+  grid-column: span 2;
   background: var(--mist);
   border-radius: 22px;
   padding: 24px;
